@@ -608,7 +608,7 @@
    "desc": "PC 파일 이름과 문서 속 글자를 치는 대로 찾는 검색기",
    "features": [
     "치는 대로 바로 — 웹 검색처럼 관련도 순 결과",
-    "한글·워드·엑셀·PPT·PDF 문서 속 글자, 캡처·스캔 속 글자까지 (띄어쓴 그대로)",
+    "한글·워드·엑셀·PPT·PDF 문서 속 글자, 캡처·스캔 속 글자까지 — 그림은 찾은 자리에 형광펜",
     "고속 색인(관리자 승인 한 번)·네이버 MYBOX 같은 클라우드 드라이브도 이름 검색"
    ],
    "detect": {
@@ -621,6 +621,22 @@
     "regVersion": "HKCU\\Software\\FeatherFind|Version"
    },
    "versions": [
+    {
+     "version": "0.2.2",
+     "date": "2026-12-08",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 4677632,
+     "sha256": "43daa76c6fa9b5202b7865fce390f17f9bd3475268ccd6b3efa796d5d960a78b",
+     "drive": "1Ec6q0WMfvh9tm1TgHCrtH0W14HUyQz_G",
+     "notes": [
+      "그림 속 글자로 찾은 결과에 작은 그림을 띄우고 검색어 자리에 형광펜",
+      "마우스를 올리면 그림 전체와 깃털 캡처 정보(앱·창 제목·주소·찍은 때)"
+     ]
+    },
     {
      "version": "0.2.1",
      "date": "2026-12-08",
@@ -816,6 +832,21 @@
     "exe": "%LOCALAPPDATA%\\Programs\\FeatherCapture\\FeatherCapture.exe"
    },
    "versions": [
+    {
+     "version": "0.1.5",
+     "date": "2026-12-08",
+     "type": "exe",
+     "args": [
+      "/quiet"
+     ],
+     "size": 5392896,
+     "sha256": "05f85b58b1efdaa99ce82bc55ddda85ee068ec432bc3a1b74b115edfe03304bc",
+     "drive": "1uRENvAbiFYV3wKigA1ISYwtCkQG5L1EO",
+     "notes": [
+      "깃털파인더(옛 깃털 찾기) 이름 반영",
+      "깃털파인더에서 캡처 결과에 형광펜·찍은 정보가 보임"
+     ]
+    },
     {
      "version": "0.1.4",
      "date": "2026-12-07",

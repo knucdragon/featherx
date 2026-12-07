@@ -7,8 +7,20 @@
    "name": "깃털 런처",
    "icon": "🪶",
    "self": true,
-   "desc": "깃털x PC 프로그램 설치·업데이트",
+   "desc": "깃털x PC 프로그램 설치·업데이트·새 버전 알림",
    "versions": [
+    {
+     "version": "0.2.0",
+     "date": "2026-12-07",
+     "type": "nsis",
+     "args": [
+      "/P",
+      "/R"
+     ],
+     "size": 2688710,
+     "sha256": "c468c1aace19ad160b6cf178bf4cb1571c7096d60fafdb6d2e1b1c6b878888af",
+     "drive": "1gb9IWipYE2NyRik-LlSMLK3eLZno3h_h"
+    },
     {
      "version": "0.1.0",
      "date": "2026-12-07",

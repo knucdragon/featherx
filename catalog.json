@@ -499,6 +499,21 @@
    },
    "versions": [
     {
+     "version": "0.2.21",
+     "date": "2026-12-07",
+     "type": "exe",
+     "args": [
+      "/quiet"
+     ],
+     "size": 4439040,
+     "sha256": "787923198237b3059fb85702a8147a5eaef26757c067a44c12f4cfcca67ce31f",
+     "drive": "1ri-jTmUfH4eWDFl_nzUUH0zqPmmtoKAa",
+     "notes": [
+      "깃털집이 있으면 퀵메뉴에서 바로 풀기·압축",
+      "EGG·ALZ·7Z·RAR도 퀵메뉴로 풂"
+     ]
+    },
+    {
      "version": "0.2.20",
      "date": "2026-12-07",
      "type": "exe",

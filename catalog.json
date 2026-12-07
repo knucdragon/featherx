@@ -306,6 +306,50 @@
    ]
   },
   {
+   "id": "feather-calendar",
+   "name": "깃털 캘린더",
+   "icon": "🗓️",
+   "desc": "바탕 화면에 붙어 있는 업무용 달력",
+   "features": [
+    "일정·할 일·날짜 메모·형광펜을 달력 한 장에",
+    "마감 7·3·1일 전 단계 알림, 일정 겹침 경고",
+    "PC 여러 대 자동 동기화, 회의 화면 공유 때 가림 모드"
+   ],
+   "detect": {
+    "names": [
+     "깃털 캘린더",
+     "FeatherCalendar"
+    ],
+    "exe": "%LOCALAPPDATA%\\Programs\\FeatherCalendar\\FeatherCalendar.exe"
+   },
+   "versions": [
+    {
+     "version": "0.1.10",
+     "date": "2026-12-07",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 60510208,
+     "sha256": "b2aa812b37354887079fe49d54771eb978fb0d7e4e7457fd2252db1114224ade",
+     "drive": "1OVa5PGrUOSu6-YqWzSdT2w4XSuvPdJIN"
+    },
+    {
+     "version": "0.1.9",
+     "date": "2026-12-07",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 60547072,
+     "sha256": "3ffe8b26195735c5b602ffe43a7eef9f023ae33f5af00a208af32c07656e6096",
+     "drive": "1vJqhAJL-tRDVp-N3HPj_kbHWTZm3eziJ"
+    }
+   ]
+  },
+  {
    "id": "photo-resizer",
    "name": "사진 크기 조절기",
    "icon": "📷",

@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E%F0%9F%AA%B6%3C/text%3E%3C/svg%3E">
+<title>깃털x 프로그램</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+/* VOICE 가족에게 건네는 작은 제품 카탈로그 — 다정하지만 군더더기 없이
+   IDEA 하늘에 떠 있는 깃털 한 장: 가벼움이 곧 제품 철학
+   PICTURE 첫 화면 오른쪽을 채우는 큰 깃털(스크립트로 깃가지를 한 올씩 그림), 멀리 작은 깃털 둘
+   COLOUR 하늘 파랑 #2F62F5 띠 + 흰 바탕, 산호 #FF6A3D 강조, 밤에는 #0D1430
+   TYPE 페이퍼로지(제목) + 프리텐다드(본문) + 토스페이스(아이콘)
+   LAYOUT 노트북: 깃털이 오른쪽 위로 넘쳐 나가고 제목은 왼쪽 아래 / 휴대폰: 제목, 깃털, 버튼 순 */
+@font-face{font-family:Paperlogy;src:url(fonts/paperlogy-8ExtraBold.woff2) format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:Paperlogy;src:url(fonts/paperlogy-6SemiBold.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:Paperlogy;src:url(fonts/paperlogy-4Regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Tossface;src:url(fonts/tossface-sub.woff2) format("woff2");font-display:block}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1022);--ink:light-dark(#121826,#e8edf8);--mute:light-dark(#596377,#9ba7c0);--line:light-dark(#e2e8f3,#232e4d);--soft:light-dark(#eef3ff,#121a35);--card:light-dark(#ffffff,#141d3a);--sky:light-dark(#2f62f5,#16235a);--sky2:light-dark(#4b7cff,#1d2d6e);--blue:light-dark(#2f62f5,#7ea2ff);--coral:light-dark(#e8552b,#ff8a66);--coralbg:light-dark(#fff0ea,#3a1d16)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Pretendard Variable",Pretendard,-apple-system,"Malgun Gothic",sans-serif;overflow-x:clip;word-break:keep-all}
+h1,h2,h3{font-family:Paperlogy,"Pretendard Variable",sans-serif;letter-spacing:-.02em;line-height:1.12;margin:0;text-wrap:balance}
+.tf{font-family:Tossface,"Apple Color Emoji","Segoe UI Emoji",sans-serif;font-style:normal;font-weight:400;line-height:1}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:14px;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:pointer;white-space:nowrap}
+.btn:focus-visible,.old:focus-visible,nav a:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:20px;min-height:64px;padding:0 max(5vw,16px);flex-wrap:wrap}
+.logo{font-family:Paperlogy;font-weight:800;font-size:22px;text-decoration:none;display:flex;align-items:center;gap:8px}
+.top nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
+.top nav a{padding:10px 12px;border-radius:10px;text-decoration:none;font-weight:600;color:var(--mute)}
+.top nav a:hover{background:var(--soft);color:var(--ink)}
+@media(max-width:600px){.top .wrap{gap:4px 12px;padding-block:8px}.top nav{margin-left:0;width:100%;justify-content:space-between}.top nav a{padding:8px 6px;font-size:15px}}
+</style>
+<header class="top"><div class="wrap">
+  <a class="logo" href="#top"><i class="tf">🪶</i>깃털x</a>
+  <nav aria-label="바로 가기"><a href="#philosophy">개발 철학</a><a href="#programs">프로그램</a><a href="#install">설치 방법</a><a href="https://drive.google.com/drive/folders/10khDnwyRGecS0rFdaZIUWvt1YLF-LKYJ" target="_blank" rel="noopener">드라이브 폴더</a></nav>
+</div></header>
+
+<style>
+.hero{background:linear-gradient(160deg,var(--sky2),var(--sky) 60%);color:#fff;position:relative;overflow:hidden;padding-block:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:end;min-height:min(78svh,640px);gap:24px}
+.hero-txt{padding-block:clamp(40px,7vw,96px);position:relative;z-index:2}
+.hero h1{font-size:clamp(36px,5.4vw,60px);font-weight:800}
+.hero p.lead{font-size:clamp(16px,1.6vw,18px);max-width:34em;margin:20px 0 0;color:#e7eeff}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 0;padding:0;list-style:none}
+.stats li{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:8px 16px;font-weight:600;white-space:nowrap}
+.stats b{font-family:Paperlogy;font-weight:800;font-size:19px;margin-left:4px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn.w{background:#fff;color:#1d47c9}.btn.w:hover{background:#eaf0ff}
+.btn.g{background:rgba(255,255,255,.12);color:#fff;border:1.5px solid rgba(255,255,255,.55)}.btn.g:hover{background:rgba(255,255,255,.22)}
+.fig{position:relative;height:100%;min-height:420px;align-self:stretch}
+.fig svg{position:absolute;inset:-6% -18% -2% -8%;width:126%;height:108%;overflow:visible}
+.float{animation:drift 7s ease-in-out infinite;transform-origin:50% 60%;transform-box:view-box}
+@keyframes drift{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-14px) rotate(-2.2deg)}}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr);min-height:0;gap:0}.hero-txt{padding-bottom:0}.fig{min-height:250px;order:2}.fig svg{inset:-4% -10% 0 -10%;width:120%;height:104%}.cta{order:3;padding-bottom:40px;margin-top:0}}
+</style>
+<section class="band hero" id="top">
+  <div class="wrap">
+    <div class="hero-txt">
+      <h1>깃털처럼 가볍게,<br>기능은 그대로</h1>
+      <p class="lead">창용이 우리 가족을 위해 직접 만든 프로그램 모음. ‘내려받기’를 누르면 구글 드라이브가 열리고, 그 자리에서 설치 파일을 받을 수 있음.</p>
+      <ul class="stats" id="stats"><li>PC 프로그램<b>4</b></li><li>만드는 중<b>2</b></li></ul>
+      <div class="cta">
+        <a class="btn w" href="#programs"><i class="tf">⬇️</i>프로그램 내려받기</a>
+        <a class="btn g" href="https://drive.google.com/drive/folders/10khDnwyRGecS0rFdaZIUWvt1YLF-LKYJ" target="_blank" rel="noopener"><i class="tf">📂</i>드라이브 폴더 열기</a>
+      </div>
+    </div>
+    <div class="fig" aria-hidden="true"><svg id="feather" viewBox="0 0 600 600" preserveAspectRatio="xMidYMax meet"></svg></div>
+  </div>
+</section>
+
+<style>
+.sec-h{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:12px 48px;align-items:end;margin-bottom:36px}
+.sec-h h2{font-size:clamp(30px,3.8vw,44px);font-weight:800}
+.sec-h p{margin:0;color:var(--mute);font-size:17px;max-width:40em}
+.motto{display:inline-block;margin-top:14px;padding:6px 14px;border-radius:999px;background:var(--coralbg);color:var(--coral);font-weight:700;font-size:15px}
+.ph{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.pc{border:1px solid var(--line);border-radius:22px;padding:26px 24px 22px;background:var(--card);display:flex;flex-direction:column;gap:10px}
+.pc .tf{font-size:40px}
+.pc h3{font-size:22px;font-weight:800}
+.pc p{margin:0;color:var(--mute)}
+.pc .ex{margin-top:auto;padding-top:12px;border-top:1px dashed var(--line);font-size:15px;color:var(--ink)}
+.pc .ex b{color:var(--blue);font-weight:700}
+@media(max-width:980px){.ph{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.ph{grid-template-columns:minmax(0,1fr)}.sec-h{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="philosophy"><div class="wrap">
+  <div class="sec-h">
+    <div><h2>깃털x가 지키는<br>여섯 가지</h2><span class="motto">반디소프트를 넘어서는 그날까지</span></div>
+    <p>무거운 프로그램은 쓰다 보면 느려지고, 광고는 끝없이 늘어남. 깃털x는 매일 쓰는 프로그램을 가족이 믿고 쓸 수 있게, 아래 여섯 가지를 기준으로 만들고 고침.</p>
+  </div>
+  <div class="ph">
+    <article class="pc"><i class="tf">🪶</i><h3>가볍게</h3><p>꼭 필요한 기능만 남기고 무게는 덜어냄. 오래 켜 두어도 메모리가 불어나지 않게 설계.</p><div class="ex"><b>깃털 플레이어</b> 설치 파일 3.4MB, 광고·팝업 없이 바로 재생</div></article>
+    <article class="pc"><i class="tf">⚡</i><h3>빠르게</h3><p>켜는 순간, 넘기는 순간이 기준. 기존 프로그램보다 먼저 열리지 않으면 다시 만듦.</p><div class="ex"><b>깃털 PDF</b> 평소엔 보기 화면으로 빠르게 열고, 편집은 ‘편집하기’를 누를 때만</div></article>
+    <article class="pc"><i class="tf">💎</i><h3>덜어내도 품질은 그대로</h3><p>가벼워지려고 화질·호환성·파일 안전을 내주지 않음. 이 셋은 타협 대상이 아님.</p><div class="ex"><b>깃털뷰</b> 다 열린 뒤 화질 열화 없음 · <b>깃털 탐색기</b> 파일 손실 절대 금지</div></article>
+    <article class="pc"><i class="tf">🛡️</i><h3>광고 없이, 내 정보는 내 손에</h3><p>광고·추적은 기본으로 막고, 필요 없는 권한은 처음부터 요청하지 않음.</p><div class="ex"><b>깃털 브라우저</b> 깃털 방패로 광고·추적 차단 · <b>깃털 플레이어</b> 광고 없음</div></article>
+    <article class="pc"><i class="tf">🏠</i><h3>가족이 먼저 써 봄</h3><p>가족이 매일 쓰면서 불편한 점을 바로 고침. 어려운 말은 풀어 쓰고, 큰 글씨도 대응.</p><div class="ex"><b>깃털 브라우저</b> 나눠 주는 설치본엔 개인 즐겨찾기·메일 정보가 들어가지 않게 확인</div></article>
+    <article class="pc"><i class="tf">🎨</i><h3>하나의 얼굴</h3><p>모든 깃털x 프로그램은 같은 글꼴과 아이콘을 씀. 처음 켜도 익숙한 화면.</p><div class="ex"><b>페이퍼로지</b> 제목 · <b>프리텐다드</b> 본문 · <b>토스페이스</b> 아이콘</div></article>
+  </div>
+</div></section>
+
+<style>
+.progs{background:var(--soft)}
+.tabnote{color:var(--mute);margin:-14px 0 22px;font-size:15px;display:flex;align-items:center;gap:8px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+@media(min-width:1180px){.grid.pcg{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.grid,.grid.pcg{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px;display:flex;flex-direction:column;gap:14px}
+.card.soon{background:transparent;border:1.5px dashed color-mix(in srgb,var(--mute) 45%,transparent)}
+.ch{display:flex;gap:14px;align-items:center}
+.ic{flex:none;width:60px;height:60px;border-radius:18px;background:var(--soft);display:grid;place-items:center;font-size:34px}
+.ch h3{font-size:22px;font-weight:600;display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
+.ver{font:700 13px/1 "Pretendard Variable",Pretendard,sans-serif;padding:6px 9px;border-radius:8px;background:var(--soft);color:var(--blue);white-space:nowrap}
+.soonchip{font:700 13px/1 "Pretendard Variable",Pretendard,sans-serif;padding:6px 9px;border-radius:8px;background:var(--coralbg);color:var(--coral)}
+.pitch{margin:4px 0 0;color:var(--mute);font-size:15px}
+.card ul{margin:0;padding:0;list-style:none;display:grid;gap:7px}
+.card li{position:relative;padding-left:20px;font-size:15.5px}
+.card li::before{content:"";position:absolute;left:3px;top:.62em;width:8px;height:8px;border-radius:3px;background:var(--blue);opacity:.75}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
+.meta span{font-size:13.5px;padding:5px 10px;border-radius:8px;border:1px solid var(--line);color:var(--mute);white-space:nowrap}
+.dl{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.btn.b{background:var(--blue);color:#fff;flex:1}
+:root[data-theme=dark] .btn.b{color:#0b1022}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .btn.b{color:#0b1022}}
+.btn.b:hover{filter:brightness(1.08)}
+.old{font-size:14px;color:var(--mute);white-space:nowrap;padding:12px 4px;text-underline-offset:3px}.old:hover{color:var(--blue)}
+.note{font-size:14px;color:var(--coral);margin:0}
+</style>
+<section class="band progs" id="programs"><div class="wrap">
+  <div class="sec-h">
+    <h2>프로그램 내려받기</h2>
+    <p>내려받기 → 구글 드라이브에서 최신 설치 파일이 열림 → 다운로드 누르면 끝. 지난 버전은 프로그램마다 ‘버전 폴더’에 그대로 보관.</p>
+  </div>
+  <p class="tabnote"><i class="tf">💻</i> Windows 10·11 전용 설치 파일</p>
+  <div class="grid pcg" id="grid-pc"></div>
+</div></section>
+
+<style>
+.inst{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.ib{border:1px solid var(--line);border-radius:22px;padding:26px 24px;background:var(--card)}
+.ib h3{font-size:24px;font-weight:800;display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.ib h3 .tf{font-size:30px}
+.ib ol{margin:0;padding-left:1.4em;display:grid;gap:12px}
+.ib li::marker{font-family:Paperlogy;font-weight:800;color:var(--blue)}
+.ib li b{font-weight:700}
+.warn{display:flex;gap:10px;align-items:flex-start;margin-top:18px;padding:14px 16px;border-radius:14px;background:var(--coralbg);font-size:15px}
+.warn .tf{font-size:20px;margin-top:2px}
+@media(max-width:760px){.inst{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="install"><div class="wrap">
+  <div class="sec-h">
+    <h2>설치는 이렇게</h2>
+    <p>가족용으로 직접 배포하는 프로그램이라 처음 한 번은 보안 경고가 뜸. 아래 순서대로 누르면 문제없음.</p>
+  </div>
+  <div class="inst">
+    <div class="ib"><h3><i class="tf">💻</i>설치 순서</h3><ol>
+      <li><b>내려받기</b> 누르기 → 구글 드라이브에서 최신 설치 파일 열림</li>
+      <li>오른쪽 위 <b>다운로드</b> 아이콘 누르기</li>
+      <li>받은 파일 실행 → 설치 화면 안내대로 진행</li>
+      <li>바탕 화면 바로 가기로 실행</li>
+    </ol><div class="warn"><i class="tf">🔄</i><span>새 버전이 나오면 같은 방법으로 받아 덮어 설치.</span></div></div>
+    <div class="ib"><h3><i class="tf">⚠️</i>경고 창이 뜨면</h3><ol>
+      <li>100MB가 넘는 파일은 ‘바이러스 검사를 할 수 없음’ 안내 → <b>무시하고 다운로드</b></li>
+      <li>‘Windows의 PC 보호’ 창 → <b>추가 정보</b> → <b>실행</b></li>
+      <li>브라우저가 ‘흔히 다운로드되는 파일이 아님’이라고 하면 <b>유지</b> 선택</li>
+    </ol><div class="warn"><i class="tf">🔒</i><span>가족용으로 직접 만든 프로그램이라 서명이 없어 뜨는 경고. 이 페이지와 드라이브 링크로 받은 파일만 설치.</span></div></div></div>
+  </div>
+</div></section>
+
+<style>
+.keep{background:var(--sky);color:#fff}
+.keep .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:20px 48px;align-items:center}
+.keep h2{font-size:clamp(28px,3.4vw,40px);font-weight:800}
+.shelf{display:grid;gap:10px}
+.row{display:flex;align-items:center;gap:14px;padding:14px 18px;border-radius:16px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22)}
+.row .tf{font-size:26px}
+.row b{font-family:Paperlogy;font-weight:600;font-size:18px}
+.row span{color:#dfe7ff;font-size:15px}
+footer{padding:28px max(5vw,16px) 40px;background:var(--sky);color:#dfe7ff;border-top:1px solid rgba(255,255,255,.18)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;justify-content:space-between}
+footer .logo{color:#fff;font-size:20px}
+footer a.f{color:#fff;font-weight:700}
+@media(max-width:760px){.keep .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band keep"><div class="wrap">
+  <div><h2>버전은 지우지 않고<br>계속 쌓아 둠</h2></div>
+  <div class="shelf">
+    <div class="row"><i class="tf">⭐</i><div><b>내려받기 버튼</b><br><span>언제 눌러도 지금 쓰면 되는 최신 버전</span></div></div>
+    <div class="row"><i class="tf">🗃️</i><div><b>버전 폴더</b><br><span>프로그램마다 따로, 지난 버전까지 전부 보관 — 새 버전이 불편하면 언제든 되돌리기</span></div></div>
+    <div class="row"><i class="tf">🚀</i><div><b>새로 만들면 바로 올림</b><br><span>새 프로그램·새 버전이 나오는 대로 드라이브와 이 페이지에 추가</span></div></div>
+  </div>
+</div></section>
+<footer><div class="wrap">
+  <a class="logo" href="#top"><i class="tf">🪶</i>깃털x</a>
+  <span>만든 사람 창용 · 마지막 갱신 <span id="upd"></span></span>
+  <a class="f" href="https://drive.google.com/drive/folders/10khDnwyRGecS0rFdaZIUWvt1YLF-LKYJ" target="_blank" rel="noopener">구글 드라이브 폴더 열기</a>
+</div></footer>
+
+<script>
+{
+const UPDATED = "2026.12.07";
+const D = id => "https://drive.google.com/drive/folders/" + id;
+const F = id => "https://drive.google.com/file/d/" + id + "/view";
+// 프로그램 목록 — 새 버전이 나오면 ver·size·date·old·file(최신 파일 ID)만 고치면 됨, url은 프로그램 폴더
+const PC = [
+  {ic:"🌐", name:"깃털 브라우저", ver:"0.11.7", size:"EXE 6.9MB", date:"2026.11.27", old:13, url:D("14AaAjZIJdhayJDZb-3Sh_Shg61H1BB9K"), file:F("1aBWE1h3ZjReBvw-DSFsyzGJHq1AmS1Dw"),
+   pitch:"크롬·엣지보다 가볍고 빠른 웹 브라우저 (네이버 웨일 참고)",
+   f:["깃털 방패 — 광고·추적 차단, 한 번에 켜고 끄기","우클릭 막힌 사이트도 선택·복사","즐겨찾기·방문 기록 검색·주소창 자동 완성"]},
+  {ic:"🎬", name:"깃털 플레이어", ver:"0.4.0", size:"MSI 3.4MB", date:"2026.11.23", old:0, url:D("1IeaF9KX1MKBRe3vyX3B5XWm5CFwSCIkY"), file:F("1FaZfx1bp2U_yNZG6lgcbly6YdjmiAvLH"),
+   pitch:"광고 없는 가벼운 동영상 플레이어",
+   f:["광고·팝업 없이 바로 재생","작은 설치 용량, 빠른 실행","어두운·밝은 화면 중 선택"]},
+  {ic:"📄", name:"깃털 PDF", ver:"0.4.1", size:"MSI 29.4MB", date:"2026.12.07", old:1, url:D("1AjbogjRd9LokX3SK0Olu33Wh3zRE4uGq"), file:F("1c3UCTblulhakovsWFmiXMg-amj5GqiGf"),
+   pitch:"SumatraPDF보다 가벼운 PDF 뷰어 겸 편집기 (알PDF 참고)",
+   f:["보기 화면으로 먼저 빠르게 열림","고칠 때만 ‘편집하기’ — 형광펜·모자이크·글자 편집","쪽 추가·삭제·순서 바꾸기"]},
+  {ic:"📷", name:"사진 크기 조절기", ver:"1.2.0", size:"EXE 106.6MB", date:"2026.11.23", old:2, url:D("1w395NNYMS77mt9WmLxvSIYu697ofRQRZ"), file:F("1khIpfZnYYw5nfggSRJm0IPL_X_2js8EA"),
+   pitch:"사진 크기·용량을 간단히 줄이는 도구",
+   f:["큰 사진을 원하는 크기로 줄이기","메일·문서 첨부 전 용량 정리","설치 후 바탕 화면 바로 가기로 실행"]},
+  {soon:true, ic:"🖼️", name:"깃털뷰", pitch:"반디뷰보다 빠른 이미지 뷰어",
+   f:["다음 사진으로 넘기는 속도 최우선","다 열린 뒤 화질 열화 없음","단축키는 반디뷰와 동일"]},
+  {soon:true, ic:"🗂️", name:"깃털 탐색기", pitch:"탭으로 여러 폴더를 여는 윈도 탐색기 (Nexus File 참고)",
+   f:["Win+E로 바로 열림","파일 손실 절대 금지","메뉴는 줄이고 화면은 넓게"]}
+];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const card = p => p.soon
+  ? `<article class="card soon"><div class="ch"><div class="ic"><i class="tf">${p.ic}</i></div><div><h3>${esc(p.name)}<span class="soonchip">만드는 중</span></h3><p class="pitch">${esc(p.pitch)}</p></div></div><ul>${p.f.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></article>`
+  : `<article class="card"><div class="ch"><div class="ic"><i class="tf">${p.ic}</i></div><div><h3>${esc(p.name)}<span class="ver">v${esc(p.ver)}</span></h3><p class="pitch">${esc(p.pitch)}</p></div></div>
+     <ul>${p.f.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>
+     ${p.note?`<p class="note">${esc(p.note)}</p>`:""}
+     <div class="meta"><span>${esc(p.size)}</span><span>${esc(p.date)} 갱신</span></div>
+     <div class="dl"><a class="btn b" href="${esc(p.file)}" target="_blank" rel="noopener"><i class="tf">⬇️</i>내려받기</a><a class="old" href="${esc(p.url)}" target="_blank" rel="noopener">${p.old?`모든 버전 (이전 ${p.old}개)`:"버전 폴더"}</a></div></article>`;
+document.getElementById("grid-pc").innerHTML = PC.map(card).join("");
+const live = a => a.filter(p => !p.soon).length;
+document.getElementById("stats").innerHTML = `<li>PC 프로그램<b>${live(PC)}</b></li><li>만드는 중<b>${PC.length-live(PC)}</b></li>`;
+document.getElementById("upd").textContent = UPDATED;
+
+// 깃털 그리기 — 깃대(곡선)를 따라 깃가지를 한 올씩 그림
+const svg = document.getElementById("feather");
+let seed = 7; const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+const feather = (x0, y0, x1, y1, cx, cy, wl, wr, cls, n) => {
+  const B = t => [(1-t)**2*x0 + 2*(1-t)*t*cx + t*t*x1, (1-t)**2*y0 + 2*(1-t)*t*cy + t*t*y1];
+  const T = t => { const dx = 2*(1-t)*(cx-x0) + 2*t*(x1-cx), dy = 2*(1-t)*(cy-y0) + 2*t*(y1-cy), l = Math.hypot(dx, dy); return [dx/l, dy/l]; };
+  const start = .17, w = u => Math.sin(Math.PI * Math.min(1, u**0.72)) * (u > .92 ? (1-u)/.08*.55+.45 : 1);
+  let vl = "", vr = "", bl = "", br = "", el = [], er = [];
+  for (let i = 0; i <= n; i++) {
+    const t = start + (1-start) * i / n, u = (t-start)/(1-start), [px, py] = B(t), [tx, ty] = T(t);
+    for (const side of [-1, 1]) {
+      const W = (side < 0 ? wl : wr) * w(u) * (0.94 + rnd()*.1), a = (side < 0 ? 0.92 : 0.98) - u*.2;
+      const nx = -ty*side, ny = tx*side, dx = tx*Math.cos(a) + nx*Math.sin(a), dy = ty*Math.cos(a) + ny*Math.sin(a);
+      const gap = (i % 23 === (side < 0 ? 9 : 15)) ? .18 : 0;
+      const ex = px + dx*W, ey = py + dy*W + gap*8, mx = px + dx*W*.5 + nx*W*(.08+gap), my = py + dy*W*.5 + ny*W*(.08+gap);
+      const d = `M${px.toFixed(1)} ${py.toFixed(1)}Q${mx.toFixed(1)} ${my.toFixed(1)} ${ex.toFixed(1)} ${ey.toFixed(1)}`;
+      if (side < 0) { bl += d; el.push([ex, ey]); } else { br += d; er.push([ex, ey]); }
+    }
+  }
+  const [qx, qy] = B(start), [tx2, ty2] = B(1);
+  const poly = pts => `M${qx} ${qy}` + pts.map(p => `L${p[0].toFixed(1)} ${p[1].toFixed(1)}`).join("") + `L${tx2} ${ty2}Z`;
+  let down = "";
+  for (let k = 0; k < 16; k++) { const t = start - .02 + rnd()*.07, [px, py] = B(t), s = rnd() < .5 ? -1 : 1, L = 22 + rnd()*30, ang = s*(0.9 + rnd()*0.9) + Math.atan2(...T(t).slice().reverse()) ;
+    down += `M${px.toFixed(1)} ${py.toFixed(1)}q${(Math.cos(ang)*L*.5).toFixed(1)} ${(Math.sin(ang)*L*.5 - 6).toFixed(1)} ${(Math.cos(ang)*L).toFixed(1)} ${(Math.sin(ang)*L).toFixed(1)}`; }
+  return `<g class="${cls}"><path d="${poly(el)}" fill="url(#vl)"/><path d="${poly(er)}" fill="url(#vr)"/>
+    <path d="${bl}" stroke="#ffffff" stroke-opacity=".5" stroke-width="1.1" fill="none"/><path d="${br}" stroke="#1d47c9" stroke-opacity=".18" stroke-width="1.1" fill="none"/>
+    <path d="${down}" stroke="#ffffff" stroke-opacity=".55" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+    <path d="M${x0} ${y0}Q${cx} ${cy} ${x1} ${y1}" stroke="url(#sh)" stroke-width="5" fill="none" stroke-linecap="round"/></g>`;
+};
+svg.innerHTML = `<defs>
+  <linearGradient id="vl" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#ffffff" stop-opacity=".98"/><stop offset="1" stop-color="#e3ebff"/></linearGradient>
+  <linearGradient id="vr" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#c7d6ff"/><stop offset="1" stop-color="#9fb8ff"/></linearGradient>
+  <linearGradient id="sh" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#dbe5ff"/><stop offset=".3" stop-color="#ffffff"/><stop offset="1" stop-color="#ffffff" stop-opacity=".7"/></linearGradient></defs>
+  <g opacity=".28">${feather(470, 250, 545, 150, 520, 210, 26, 18, "far", 34)}</g>
+  <g opacity=".22">${feather(60, 140, 120, 60, 80, 95, 20, 14, "far", 30)}</g>
+  <ellipse cx="300" cy="586" rx="170" ry="12" fill="#0b1f6b" opacity=".22"/>
+  <g class="float">${feather(150, 560, 520, 40, 250, 260, 128, 84, "main", 120)}</g>`;
+}
+</script>
+</body>
+</html>

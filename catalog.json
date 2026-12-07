@@ -587,6 +587,58 @@
    ]
   },
   {
+   "id": "feather-find",
+   "name": "깃털 찾기",
+   "icon": "🔍",
+   "desc": "PC 파일 이름과 문서 속 글자를 치는 대로 찾는 검색기",
+   "features": [
+    "치는 대로 바로 — 웹 검색처럼 관련도 순 결과",
+    "한글·워드·엑셀·PPT·PDF 문서 속 글자까지 (띄어쓴 그대로 찾기)",
+    "네이버 MYBOX 같은 클라우드 드라이브도 이름 검색"
+   ],
+   "detect": {
+    "names": [
+     "깃털 찾기",
+     "FeatherFind"
+    ],
+    "exe": "%LOCALAPPDATA%\\Programs\\FeatherFind\\FeatherFind.exe",
+    "regVersion": "HKCU\\Software\\FeatherFind|Version"
+   },
+   "versions": [
+    {
+     "version": "0.1.1",
+     "date": "2026-12-07",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 4358144,
+     "sha256": "f773bd0ccd3fec019de1b3290dd85d1f1a85ca8e93b9b7b61791bab6593987d3",
+     "drive": "1y22mXFOFjx4MFAg7xorzKQFmLh83mS_4",
+     "notes": [
+      "설치 후 앱 및 기능·시작 메뉴의 한글 이름이 깨지던 문제 고침",
+      "설치 파일 크기 5.6MB → 4.4MB"
+     ]
+    },
+    {
+     "version": "0.1.0",
+     "date": "2026-12-07",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 5591552,
+     "sha256": "f75b88b622ff0e5dbf3ef447caf239f24266391b20193ca59535a60d4343e993",
+     "drive": "1TRtAqoRXH8NxFB4sMA_XKSXk-0ofTJEa",
+     "notes": [
+      "첫 시험판"
+     ]
+    }
+   ]
+  },
+  {
    "id": "feather-zip",
    "name": "깃털집",
    "icon": "📦",

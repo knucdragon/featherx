@@ -1,0 +1,359 @@
+{
+ "schema": 1,
+ "updated": "2026-12-07",
+ "programs": [
+  {
+   "id": "feather-browser",
+   "name": "깃털 브라우저",
+   "icon": "🌐",
+   "desc": "가볍고 빠른 업무용 웹 브라우저",
+   "features": [
+    "깃털 방패 — 광고·추적 차단, 한 번에 켜고 끄기",
+    "우클릭 막힌 사이트도 선택·복사",
+    "즐겨찾기·방문 기록 검색·주소창 자동 완성"
+   ],
+   "detect": {
+    "names": [
+     "깃털 브라우저",
+     "FeatherBrowser",
+     "Feather Browser"
+    ],
+    "exe": "%LOCALAPPDATA%\\Programs\\FeatherBrowser\\FeatherBrowser.exe"
+   },
+   "versions": [
+    {
+     "version": "0.11.7",
+     "date": "2026-11-27",
+     "type": "exe",
+     "args": [
+      "--quiet"
+     ],
+     "size": 6960335,
+     "sha256": "a497ed392a4b32c2129e762d83493f71c503414703d6681a6877d3167c6f874f",
+     "drive": "1aBWE1h3ZjReBvw-DSFsyzGJHq1AmS1Dw"
+    },
+    {
+     "version": "0.11.6",
+     "date": "2026-11-27",
+     "type": "exe",
+     "args": [
+      "--quiet"
+     ],
+     "size": 6946991,
+     "sha256": "03f6ef3c3171d338f20cc76518538a14bd8b1c4119306c22700b5b3cd1e81c9d",
+     "drive": "1Y_ZlB4SeR1USBqGmC2jc5LGs9Um9GzM8"
+    },
+    {
+     "version": "0.11.5",
+     "date": "2026-11-25",
+     "type": "exe",
+     "args": [
+      "--quiet"
+     ],
+     "size": 6944172,
+     "sha256": "bf4fce59c2e0f3700d393d7b56489e059909493cf0a407198cf2ff23679ecf05",
+     "drive": "1noj_8H1knmqEJQqnaDJNLNQ4RfWKizwb"
+    },
+    {
+     "version": "0.11.4",
+     "date": "2026-11-25",
+     "type": "exe",
+     "args": [
+      "--quiet"
+     ],
+     "size": 6940207,
+     "sha256": "c8211b66bd69d3e4803283436dc0fdc8ee7539adb4666a572f4f983276b85677",
+     "drive": "1WpOrvxKFTYf0u4CqY45z0BAAtI47oTgI"
+    },
+    {
+     "version": "0.11.3",
+     "date": "2026-11-25",
+     "type": "exe",
+     "args": [
+      "--quiet"
+     ],
+     "size": 6932901,
+     "sha256": "eeb54cd43cba303419178537ea59fa87a5b0430387800dc32cb7be49c4bd6d12",
+     "drive": "1fRBMCbpt050IVDB5XB48W4fowu7XxW3a"
+    },
+    {
+     "version": "0.11.2",
+     "date": "2026-11-25",
+     "type": "exe",
+     "args": [
+      "--quiet"
+     ],
+     "size": 6931203,
+     "sha256": "607e85e53da56d93bf9e0c620dce12c1424156ab836d3ee73c19209afbe1eacd",
+     "drive": "1KdKU_UdZwsSYbBr6nvFX18h6R1yo3blp"
+    },
+    {
+     "version": "0.11.1",
+     "date": "2026-11-25",
+     "type": "exe",
+     "args": [
+      "--quiet"
+     ],
+     "size": 6931394,
+     "sha256": "5ba225d93f8d49706bea79c8dc6e20a56159c76853163c6585a8073641cd162b",
+     "drive": "1sVgBxQT3XxDl0eiobLjvjdHHtndo-2kz"
+    },
+    {
+     "version": "0.11.0",
+     "date": "2026-11-25",
+     "type": "exe",
+     "args": [
+      "--quiet"
+     ],
+     "size": 6927475,
+     "sha256": "dfe32596edb00562645b643e6b09e8304c11d9066920c504b65e50c5d6fe11b9",
+     "drive": "1VDgRFr3VUL1qrIEYRPhoVfpIFGCMTHRn"
+    },
+    {
+     "version": "0.10.5",
+     "date": "2026-11-25",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 6644736,
+     "sha256": "7e82f1af8eaae0e0efcc050b96452c9ea645277fc4d1acb6c316ce1dca91680f",
+     "drive": "14KhpNLNTVSqqB8m3tZio7Vz1w-ItbtbF"
+    },
+    {
+     "version": "0.10.4",
+     "date": "2026-11-25",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 6639616,
+     "sha256": "c74368aea16614ee942981a0353a8a248ae9b847b53a76db6910a9ad51963f19",
+     "drive": "1wt3Vm1L-esQjKpaSJiht7QGT98tcM_HF"
+    },
+    {
+     "version": "0.10.3",
+     "date": "2026-11-25",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 6639616,
+     "sha256": "eebf5384c3f60ec9f6d2d095d4c4cdc74134522b4bfa45192b4adaa2e829f4ac",
+     "drive": "1gY3q9qWXrVrKXIE4KC5zbGnc8mp-FGJx"
+    },
+    {
+     "version": "0.10.2",
+     "date": "2026-11-25",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 6638592,
+     "sha256": "df93a286781a4b0b2dd7d78a9208112d018f1ba8abc17817977e0974550de143",
+     "drive": "1iJ9XMy_m1NxOuL3-wXcQopNtuqCNHy92"
+    },
+    {
+     "version": "0.10.1",
+     "date": "2026-11-25",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 6633984,
+     "sha256": "1db0d1a6cc9ee2d9910f67a0e95ace6a24fbff8ab84a11bd0fb53c6c8993c512",
+     "drive": "12VJcZ8FhkxUB_WTHKGpzFG4e-W-2Vvx8"
+    },
+    {
+     "version": "0.10.0",
+     "date": "2026-11-25",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 6587392,
+     "sha256": "4843d9603d787396ca570854c97d451aaf68805fb05c41e82b58dad856a62784",
+     "drive": "1ZF3SPmtoQMcLjvk6BRZvfZ8QOkuFvubY"
+    }
+   ]
+  },
+  {
+   "id": "feather-player",
+   "name": "깃털 플레이어",
+   "icon": "🎬",
+   "desc": "광고 없는 가벼운 동영상 플레이어",
+   "features": [
+    "광고·팝업 없이 바로 재생",
+    "작은 설치 용량, 빠른 실행",
+    "어두운·밝은 화면 중 선택"
+   ],
+   "detect": {
+    "names": [
+     "깃털 플레이어",
+     "FeatherPlayer",
+     "Feather Player"
+    ],
+    "exe": "%LOCALAPPDATA%\\Programs\\FeatherPlayer\\FeatherPlayer.exe",
+    "regVersion": "HKCU\\Software\\FeatherPlayer|Version"
+   },
+   "versions": [
+    {
+     "version": "0.4.0",
+     "date": "2026-11-23",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 3419136,
+     "sha256": "2c7652e31647ee47534c63f83b912720b9cbbdba8ffb7d05f13d2b773cf8b28d",
+     "drive": "1FaZfx1bp2U_yNZG6lgcbly6YdjmiAvLH"
+    }
+   ]
+  },
+  {
+   "id": "feather-pdf",
+   "name": "깃털 PDF",
+   "icon": "📄",
+   "desc": "가볍게 열리는 PDF 뷰어 겸 편집기",
+   "features": [
+    "보기 화면으로 먼저 빠르게 열림",
+    "고칠 때만 ‘편집하기’ — 형광펜·모자이크·글자 편집",
+    "쪽 추가·삭제·순서 바꾸기"
+   ],
+   "detect": {
+    "names": [
+     "깃털 PDF",
+     "FeatherPDF",
+     "Feather PDF"
+    ],
+    "exe": "%LOCALAPPDATA%\\Programs\\FeatherPDF\\FeatherPDF.exe",
+    "regVersion": "HKCU\\Software\\FeatherPDF\\Install|Version"
+   },
+   "versions": [
+    {
+     "version": "0.4.2",
+     "date": "2026-12-07",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 29745664,
+     "sha256": "4f7f50683c14e3877d070479046da73a1c5a50aae80c08efcc78c5b6b9a14bb4",
+     "drive": "1opj5v3c40nfmIk47smVhZs4bUJi9Y_Fy"
+    },
+    {
+     "version": "0.4.1",
+     "date": "2026-12-07",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 29447680,
+     "sha256": "c99fe985a290b11ab559811f286b6168f2e86a95c6e32889bfdc318b4902cf5e",
+     "drive": "1c3UCTblulhakovsWFmiXMg-amj5GqiGf"
+    },
+    {
+     "version": "0.4.0",
+     "date": "2026-12-07",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 29445120,
+     "sha256": "1c98fe5df6cb2eda6a0d5db853638e4c90f1873f337b1b42163c6107e0169130",
+     "drive": "1hcv2pMq2Z_LHAQ1vwcof7bqrH56Q-652"
+    }
+   ]
+  },
+  {
+   "id": "photo-resizer",
+   "name": "사진 크기 조절기",
+   "icon": "📷",
+   "desc": "사진 크기·용량을 간단히 줄이는 도구",
+   "features": [
+    "큰 사진을 원하는 크기로 줄이기",
+    "메일·문서 첨부 전 용량 정리",
+    "설치 후 바탕 화면 바로 가기로 실행"
+   ],
+   "detect": {
+    "names": [
+     "사진 크기 조절기",
+     "PhotoResizer",
+     "Photo Resizer"
+    ],
+    "exe": "%LOCALAPPDATA%\\Programs\\PhotoResizer\\PhotoResizer.exe"
+   },
+   "versions": [
+    {
+     "version": "1.2.0",
+     "date": "2026-11-23",
+     "type": "nsis",
+     "args": [
+      "/S"
+     ],
+     "size": 106579596,
+     "sha256": "fa0b90539089049bad42bd24110ea02d2abfdf34b6cbd2ea798bd65cc54bad61",
+     "drive": "1khIpfZnYYw5nfggSRJm0IPL_X_2js8EA"
+    },
+    {
+     "version": "1.1.0",
+     "date": "2026-11-23",
+     "type": "nsis",
+     "args": [
+      "/S"
+     ],
+     "size": 106585588,
+     "sha256": "f5c3a37994d413ce4f3f05e117bdc284f82347508cc9da905070322550eafe0c",
+     "drive": "1I2bVvhhFfUtQu0z4DRbri0ms5tbtq1m7"
+    },
+    {
+     "version": "1.0.0",
+     "date": "2026-11-23",
+     "type": "nsis",
+     "args": [
+      "/S"
+     ],
+     "size": 106587723,
+     "sha256": "52e8ce3c402ff9e4034081964a87451603f7dc85ffb1daf5226535d816c97a83",
+     "drive": "1aQZ65XiHILKsEqYlhPlV-FjzQU5cuguC"
+    }
+   ]
+  },
+  {
+   "id": "feather-view",
+   "name": "깃털뷰",
+   "icon": "🖼️",
+   "desc": "빠르게 열리고 넘어가는 이미지 뷰어",
+   "soon": true,
+   "features": [
+    "다음 사진으로 넘기는 속도 최우선",
+    "다 열린 뒤 화질 열화 없음",
+    "익숙한 이미지 뷰어 단축키 그대로"
+   ],
+   "versions": []
+  },
+  {
+   "id": "feather-explorer",
+   "name": "깃털 탐색기",
+   "icon": "🗂️",
+   "desc": "탭으로 여러 폴더를 여는 윈도 탐색기",
+   "soon": true,
+   "features": [
+    "Win+E로 바로 열림",
+    "파일 손실 절대 금지",
+    "메뉴는 줄이고 화면은 넓게"
+   ],
+   "versions": []
+  }
+ ]
+}

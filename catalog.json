@@ -690,6 +690,20 @@
    },
    "versions": [
     {
+     "version": "0.4.23",
+     "date": "2026-12-08",
+     "type": "exe",
+     "args": [
+      "/quiet"
+     ],
+     "size": 5771776,
+     "sha256": "28886f0da4860ea7faaf025df5174947b9d046b06eeff0fcaa1d4ac7bcfc0c32",
+     "drive": "1FgETEpShM7TypLvNOphkMdnwz7uGvQfZ",
+     "notes": [
+      "윈도 11 오른쪽 클릭 첫 화면에 깃털집 (설정 → 켜기, 관리자 승인 한 번)"
+     ]
+    },
+    {
      "version": "0.4.20",
      "date": "2026-12-07",
      "type": "exe",

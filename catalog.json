@@ -399,8 +399,8 @@
    "desc": "탭으로 여러 폴더를 여는 윈도 탐색기",
    "features": [
     "탭으로 여러 폴더를 한 창에서",
-    "Ctrl+Alt+E로 어디서든 열기, Win+E 연결도 선택",
-    "복사·이동 중 취소해도 파일 손실 없음"
+    "Space로 빠른 미리보기(PDF·한글·그림·ZIP), Shift로 퀵메뉴",
+    "복사·이동 중 취소해도 파일 손실 없음, 알림 한 번 눌러 되돌리기"
    ],
    "detect": {
     "names": [
@@ -411,6 +411,17 @@
     "exe": "%LOCALAPPDATA%\\Programs\\FeatherExplorer\\FeatherExplorer.exe"
    },
    "versions": [
+    {
+     "version": "0.2.16",
+     "date": "2026-12-07",
+     "type": "exe",
+     "args": [
+      "/quiet"
+     ],
+     "size": 4411904,
+     "sha256": "87a23b5307decfcd3a267f58b7e297408a5779f60e3df3bdb41183dff6bd8ee6",
+     "drive": "1hCtEraQfD6dmHbrrNaXMfh1fEOpQoyWh"
+    },
     {
      "version": "0.2.13",
      "date": "2026-12-07",

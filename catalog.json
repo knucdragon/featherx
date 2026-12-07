@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "programs": [
   {
    "id": "feather-launcher",
@@ -608,8 +608,8 @@
    "desc": "PC 파일 이름과 문서 속 글자를 치는 대로 찾는 검색기",
    "features": [
     "치는 대로 바로 — 웹 검색처럼 관련도 순 결과",
-    "한글·워드·엑셀·PPT·PDF 문서 속 글자까지 (띄어쓴 그대로 찾기)",
-    "네이버 MYBOX 같은 클라우드 드라이브도 이름 검색"
+    "한글·워드·엑셀·PPT·PDF 문서 속 글자, 캡처·스캔 속 글자까지 (띄어쓴 그대로)",
+    "고속 색인(관리자 승인 한 번)·네이버 MYBOX 같은 클라우드 드라이브도 이름 검색"
    ],
    "detect": {
     "names": [
@@ -620,6 +620,23 @@
     "regVersion": "HKCU\\Software\\FeatherFind|Version"
    },
    "versions": [
+    {
+     "version": "0.2.0",
+     "date": "2026-12-08",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 4448256,
+     "sha256": "7108e25c727512dc8b23cd0fc0012d73f738b19e9a042fec975428c6e513423c",
+     "drive": "1WBeA4rpFRKQvflE4t6eAkeCkE4YWTX_P",
+     "notes": [
+      "캡처·사진·스캔 PDF 속 글자도 찾음 (윈도 내장 글자 판독)",
+      "고속 색인: 관리자 승인 한 번이면 수십만 개 파일도 몇 초 만에, 꺼 둔 동안 바뀐 것도 바로 반영",
+      "깃털 탐색기 검색 상자에서 PC 전체 검색 (깃털 탐색기 새 판과 함께)"
+     ]
+    },
     {
      "version": "0.1.1",
      "date": "2026-12-07",

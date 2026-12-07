@@ -585,6 +585,43 @@
      "drive": "11Dh-fir_toWNWxsdFhOA-D8go2wrG2w-"
     }
    ]
+  },
+  {
+   "id": "feather-zip",
+   "name": "깃털집",
+   "icon": "📦",
+   "desc": "빨리 풀리고 작게 묶는 압축 프로그램",
+   "features": [
+    "코어 수만큼 동시에 풀어 빠름, ZIP·7Z·RAR·EGG·ALZ 등 풀기",
+    "탐색기 오른쪽 클릭으로 바로 압축·풀기, EGG·ALZ를 ZIP으로 바꾸기",
+    "풀다가 끊기거나 손상돼도 깨진 파일을 남기지 않음, 암호 기억"
+   ],
+   "detect": {
+    "names": [
+     "깃털집",
+     "FeatherZip"
+    ],
+    "exe": "%LOCALAPPDATA%\\Programs\\FeatherZip\\FeatherZip.exe",
+    "regVersion": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\FeatherZip|DisplayVersion"
+   },
+   "versions": [
+    {
+     "version": "0.3.9",
+     "date": "2026-12-07",
+     "type": "exe",
+     "args": [
+      "/quiet"
+     ],
+     "size": 5398528,
+     "sha256": "d86fff0176df01c9d5532c1e3c51528b4ffa35be0677131f3303c5bd8ddc46fd",
+     "drive": "19QB84y8NfJNRyTmCwEnEIr-8Fc4Q4kmf",
+     "notes": [
+      "첫 공개: ZIP·7Z·RAR·EGG·ALZ 풀기",
+      "탐색기 오른쪽 클릭 압축·풀기",
+      "암호 기억·ZIP으로 바꾸기"
+     ]
+    }
+   ]
   }
  ]
 }

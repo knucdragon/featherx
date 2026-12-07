@@ -603,7 +603,7 @@
   },
   {
    "id": "feather-find",
-   "name": "깃털 찾기",
+   "name": "깃털파인더",
    "icon": "🔍",
    "desc": "PC 파일 이름과 문서 속 글자를 치는 대로 찾는 검색기",
    "features": [
@@ -613,6 +613,7 @@
    ],
    "detect": {
     "names": [
+     "깃털파인더",
      "깃털 찾기",
      "FeatherFind"
     ],
@@ -620,6 +621,21 @@
     "regVersion": "HKCU\\Software\\FeatherFind|Version"
    },
    "versions": [
+    {
+     "version": "0.2.1",
+     "date": "2026-12-08",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 4448256,
+     "sha256": "9138894a99794d719cd298ba3f67322fc87c43907634fe8a7aee2a997805b52a",
+     "drive": "1eldd9ovtpx-3GBUPXkMznkzlWgsSIzAU",
+     "notes": [
+      "이름을 '깃털 찾기' → '깃털파인더'로 바꿈 (설정·색인은 그대로 이어짐)"
+     ]
+    },
     {
      "version": "0.2.0",
      "date": "2026-12-08",
@@ -773,7 +789,7 @@
    "desc": "찍는 즉시 저장되고 그림 속 글자까지 찾는 화면 캡처",
    "features": [
     "PrtScn 한 번에 영역·창·스크롤 캡처, 고른 자리에서 바로 표시·복사",
-    "저장한 캡처의 글자를 판독 — 보관함·깃털 찾기에서 글자로 찾기",
+    "저장한 캡처의 글자를 판독 — 보관함·깃털파인더에서 글자로 찾기",
     "주민·계좌번호 등 개인정보 가림, 한글 문서에 그림 번호와 함께 넣기"
    ],
    "detect": {

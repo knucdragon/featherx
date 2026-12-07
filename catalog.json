@@ -660,8 +660,8 @@
    "desc": "빨리 풀리고 작게 묶는 압축 프로그램",
    "features": [
     "코어 수만큼 동시에 풀어 빠름, ZIP·7Z·RAR·EGG(AZO 포함)·ALZ 등 풀기",
-    "탐색기 오른쪽 클릭으로 바로 압축·풀기, EGG·ALZ를 ZIP으로 바꾸기",
-    "풀다가 끊기거나 손상돼도 깨진 파일을 남기지 않음, 암호 기억"
+    "탐색기 오른쪽 클릭으로 압축·풀기, ZIP으로 바꾸기·나눠 압축·자동 풀림 EXE",
+    "망가진 ZIP 복구·백신 검사·그림 미리보기, 깨진 파일을 남기지 않음"
    ],
    "detect": {
     "names": [
@@ -672,6 +672,22 @@
     "regVersion": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\FeatherZip|DisplayVersion"
    },
    "versions": [
+    {
+     "version": "0.4.20",
+     "date": "2026-12-07",
+     "type": "exe",
+     "args": [
+      "/quiet"
+     ],
+     "size": 5673984,
+     "sha256": "fa15fd49bfd3d16be1929fd47d7d5c4d2643d34d1a6fe473d88d06fcce634db0",
+     "drive": "1uDCRhM-gW4JW-jRVIQSmIYGkk9v8nSSc",
+     "notes": [
+      "압축 파일 안 그림 미리보기",
+      "망가진 ZIP 복구·백신 검사·해시 값 확인",
+      "자동 풀림 EXE 만들기"
+     ]
+    },
     {
      "version": "0.3.12",
      "date": "2026-12-07",

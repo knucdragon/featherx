@@ -365,13 +365,66 @@
    "name": "깃털 탐색기",
    "icon": "🗂️",
    "desc": "탭으로 여러 폴더를 여는 윈도 탐색기",
-   "soon": true,
    "features": [
-    "Win+E로 바로 열림",
-    "파일 손실 절대 금지",
-    "메뉴는 줄이고 화면은 넓게"
+    "탭으로 여러 폴더를 한 창에서",
+    "Ctrl+Alt+E로 어디서든 열기, Win+E 연결도 선택",
+    "복사·이동 중 취소해도 파일 손실 없음"
    ],
-   "versions": []
+   "detect": {
+    "names": [
+     "깃털 탐색기",
+     "FeatherExplorer",
+     "Feather Explorer"
+    ],
+    "exe": "%LOCALAPPDATA%\\Programs\\FeatherExplorer\\FeatherExplorer.exe"
+   },
+   "versions": [
+    {
+     "version": "0.2.11",
+     "date": "2026-12-07",
+     "type": "exe",
+     "args": [
+      "/quiet"
+     ],
+     "size": 4308480,
+     "sha256": "e6e6163f3b241bfd829819612436fdf486ae2266cc7c74a9a329498654bfdf90",
+     "drive": "1nl_trnB-89VBKBh408jETpz6ZKxJQF3n"
+    },
+    {
+     "version": "0.2.8",
+     "date": "2026-12-07",
+     "type": "exe",
+     "args": [
+      "/quiet"
+     ],
+     "size": 4286464,
+     "sha256": "37d681036e7a5dab8fa208a770bfaae196385b5ceeffe9af17a3b9cf2948f739",
+     "drive": "1aEJlzkaEZ5p-PiVW-IQfo4aEBQ2K_fZ-"
+    },
+    {
+     "version": "0.2.7",
+     "date": "2026-12-07",
+     "type": "exe",
+     "args": [
+      "/quiet"
+     ],
+     "size": 4264448,
+     "sha256": "c835f13dd79572a6852d3e23117588832cc63748a85700ab2cdae34f7761bfd4",
+     "drive": "1BWUYIgZPWbaSEduGfCH5i_qGf4SuArBd"
+    },
+    {
+     "version": "0.1.5",
+     "date": "2026-12-07",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 3072000,
+     "sha256": "b3bc4618ef6eb0d88130d258bc7be003f43c5759f0175a47445d26dbc1323468",
+     "drive": "11Dh-fir_toWNWxsdFhOA-D8go2wrG2w-"
+    }
+   ]
   }
  ]
 }

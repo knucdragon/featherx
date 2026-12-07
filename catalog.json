@@ -706,6 +706,22 @@
    },
    "versions": [
     {
+     "version": "0.4.25",
+     "date": "2026-12-08",
+     "type": "exe",
+     "args": [
+      "/quiet"
+     ],
+     "size": 5793792,
+     "sha256": "24a4e625bd8b4a35f616eb6bf9026a4cea53de47b6c3c85e53794e34ac693b2b",
+     "drive": "1byL8_cXfwCMJz43NY1eGj4-b63DsvK-A",
+     "notes": [
+      "큰 암호 압축 파일도 적은 메모리로 풀기",
+      "작업 중 꺼지거나 이름이 '(2)'로 붙던 문제 등 오류 정리",
+      "압축 파일 안 같은 이름 파일도 모두 풀림"
+     ]
+    },
+    {
      "version": "0.4.23",
      "date": "2026-12-08",
      "type": "exe",

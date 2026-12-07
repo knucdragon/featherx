@@ -651,6 +651,41 @@
      ]
     }
    ]
+  },
+  {
+   "id": "feather-capture",
+   "name": "깃털 캡처",
+   "icon": "📸",
+   "desc": "찍는 즉시 저장되고 그림 속 글자까지 찾는 화면 캡처",
+   "features": [
+    "PrtScn 한 번에 영역·창·스크롤 캡처, 고른 자리에서 바로 표시·복사",
+    "저장한 캡처의 글자를 판독 — 보관함·깃털 찾기에서 글자로 찾기",
+    "주민·계좌번호 등 개인정보 가림, 한글 문서에 그림 번호와 함께 넣기"
+   ],
+   "detect": {
+    "names": [
+     "깃털 캡처",
+     "FeatherCapture"
+    ],
+    "exe": "%LOCALAPPDATA%\\Programs\\FeatherCapture\\FeatherCapture.exe"
+   },
+   "versions": [
+    {
+     "version": "0.1.4",
+     "date": "2026-12-07",
+     "type": "exe",
+     "args": [
+      "/quiet"
+     ],
+     "size": 5396992,
+     "sha256": "ffc1c2a3b62a8baefb7e67c28405b0b33be5d293a67653c2e4bc3308da51e149",
+     "drive": "1JNKVhB5BV5G9JIMkwsFciJmn80UZ6NgB",
+     "notes": [
+      "첫 시험판",
+      "영역·스크롤·단계 캡처, 그림 속 글자 검색"
+     ]
+    }
+   ]
   }
  ]
 }

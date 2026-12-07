@@ -311,9 +311,9 @@
    "icon": "🗓️",
    "desc": "바탕 화면에 붙어 있는 업무용 달력",
    "features": [
-    "일정·할 일·날짜 메모·형광펜을 달력 한 장에",
-    "마감 7·3·1일 전 단계 알림, 일정 겹침 경고",
-    "PC 여러 대 자동 동기화, 회의 화면 공유 때 가림 모드"
+    "일정·할 일·날짜 메모·형광펜을 종이 달력 한 장에",
+    "날짜 칸에 마우스를 올려 ＋로 바로 넣기, 한 줄 빠른 입력",
+    "마감 단계 알림·가림 모드·PC 여러 대 동기화"
    ],
    "detect": {
     "names": [
@@ -323,6 +323,18 @@
     "exe": "%LOCALAPPDATA%\\Programs\\FeatherCalendar\\FeatherCalendar.exe"
    },
    "versions": [
+    {
+     "version": "0.2.0",
+     "date": "2026-12-07",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 60919808,
+     "sha256": "e44112933d8803e4402b53f0c98e098c62f01b366a88e0e9a85500a2ce1f3aa1",
+     "drive": "1xx-nBbU95LI_i7MullS02xszxccMMmA-"
+    },
     {
      "version": "0.1.10",
      "date": "2026-12-07",

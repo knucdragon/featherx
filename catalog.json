@@ -352,13 +352,33 @@
    "name": "깃털뷰",
    "icon": "🖼️",
    "desc": "빠르게 열리고 넘어가는 이미지 뷰어",
-   "soon": true,
    "features": [
     "다음 사진으로 넘기는 속도 최우선",
     "다 열린 뒤 화질 열화 없음",
     "익숙한 이미지 뷰어 단축키 그대로"
    ],
-   "versions": []
+   "detect": {
+    "names": [
+     "깃털뷰",
+     "FeatherView",
+     "Feather View"
+    ],
+    "exe": "%LOCALAPPDATA%\\Programs\\FeatherView\\FeatherView.exe"
+   },
+   "versions": [
+    {
+     "version": "0.6.0",
+     "date": "2026-12-07",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 9566208,
+     "sha256": "9b70070de0a436e9f3f0aad6ae0d10c252bb5aa66fceca554321051b1d778ed4",
+     "drive": "1Zd0hor6Qe4-gKuYOdYBokZqwJPp02VYW"
+    }
+   ]
   },
   {
    "id": "feather-explorer",
@@ -379,6 +399,17 @@
     "exe": "%LOCALAPPDATA%\\Programs\\FeatherExplorer\\FeatherExplorer.exe"
    },
    "versions": [
+    {
+     "version": "0.2.13",
+     "date": "2026-12-07",
+     "type": "exe",
+     "args": [
+      "/quiet"
+     ],
+     "size": 4399616,
+     "sha256": "4741a5b19237b95e05af3be2d6aa72014660ece29f4413a0611ec361ea346183",
+     "drive": "16rkAsoHTXobifqPNoKli6IaQzte8wMq3"
+    },
     {
      "version": "0.2.11",
      "date": "2026-12-07",

@@ -592,7 +592,7 @@
    "icon": "📦",
    "desc": "빨리 풀리고 작게 묶는 압축 프로그램",
    "features": [
-    "코어 수만큼 동시에 풀어 빠름, ZIP·7Z·RAR·EGG·ALZ 등 풀기",
+    "코어 수만큼 동시에 풀어 빠름, ZIP·7Z·RAR·EGG(AZO 포함)·ALZ 등 풀기",
     "탐색기 오른쪽 클릭으로 바로 압축·풀기, EGG·ALZ를 ZIP으로 바꾸기",
     "풀다가 끊기거나 손상돼도 깨진 파일을 남기지 않음, 암호 기억"
    ],
@@ -605,6 +605,20 @@
     "regVersion": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\FeatherZip|DisplayVersion"
    },
    "versions": [
+    {
+     "version": "0.3.12",
+     "date": "2026-12-07",
+     "type": "exe",
+     "args": [
+      "/quiet"
+     ],
+     "size": 5406720,
+     "sha256": "88d18360a790bc6f2071bc9133f8de78207076d11136322667db4a6de2285181",
+     "drive": "1p6PpwIe44_eoiN8Wk8yYRt2-9bxh8SD1",
+     "notes": [
+      "알집 AZO 방식까지 EGG 모두 풀림"
+     ]
+    },
     {
      "version": "0.3.11",
      "date": "2026-12-07",

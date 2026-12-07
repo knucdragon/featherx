@@ -10,6 +10,24 @@
    "desc": "깃털x PC 프로그램 설치·업데이트·새 버전 알림",
    "versions": [
     {
+     "version": "0.3.0",
+     "date": "2026-12-07",
+     "type": "nsis",
+     "args": [
+      "/P",
+      "/R"
+     ],
+     "size": 2712466,
+     "sha256": "44e741a8ab24ad657e735ac197785307343a0e23c99114cf9514dee5989f501c",
+     "drive": "1kf-mXvvhqPTfUKqqHZ6IPfV7t0i4U46G",
+     "notes": [
+      "설치된 프로그램 바로 실행",
+      "켜져 있는 프로그램은 닫은 뒤 업데이트",
+      "받기 취소·드라이브에서 직접 받기",
+      "런처 자동 업데이트·작업 기록"
+     ]
+    },
+    {
      "version": "0.2.0",
      "date": "2026-12-07",
      "type": "nsis",
@@ -19,7 +37,12 @@
      ],
      "size": 2688710,
      "sha256": "c468c1aace19ad160b6cf178bf4cb1571c7096d60fafdb6d2e1b1c6b878888af",
-     "drive": "1gb9IWipYE2NyRik-LlSMLK3eLZno3h_h"
+     "drive": "1gb9IWipYE2NyRik-LlSMLK3eLZno3h_h",
+     "notes": [
+      "알림 영역 상주·윈도 시작 시 자동 실행",
+      "1시간마다 새 버전 확인·윈도 알림",
+      "런처 무인 업데이트 후 자동 재실행"
+     ]
     },
     {
      "version": "0.1.0",
@@ -357,7 +380,12 @@
      ],
      "size": 60547072,
      "sha256": "3ffe8b26195735c5b602ffe43a7eef9f023ae33f5af00a208af32c07656e6096",
-     "drive": "1vJqhAJL-tRDVp-N3HPj_kbHWTZm3eziJ"
+     "drive": "1vJqhAJL-tRDVp-N3HPj_kbHWTZm3eziJ",
+     "notes": [
+      "껐다 켜면 설정이 사라지던 문제 수정",
+      "반복 일정·할 일 수정 때 요일·알림이 사라지던 문제 수정",
+      "구글에 못 올린 일정은 '내 일정'으로 보관"
+     ]
     }
    ]
   },
@@ -487,7 +515,12 @@
      ],
      "size": 4411904,
      "sha256": "87a23b5307decfcd3a267f58b7e297408a5779f60e3df3bdb41183dff6bd8ee6",
-     "drive": "1hCtEraQfD6dmHbrrNaXMfh1fEOpQoyWh"
+     "drive": "1hCtEraQfD6dmHbrrNaXMfh1fEOpQoyWh",
+     "notes": [
+      "빠른 미리보기",
+      "퀵메뉴",
+      "눌러서 되돌리기"
+     ]
     },
     {
      "version": "0.2.13",

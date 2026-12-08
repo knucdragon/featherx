@@ -130,8 +130,8 @@ a{color:inherit}
     <article class="pc"><i class="tf">⚡</i><h3>빠르게</h3><p>켜는 순간, 여는 순간이 기준. 기다리는 시간이 줄면 그만큼 일이 빨라짐.</p><div class="ex"><b>깃털 PDF</b> 평소엔 보기 화면으로 빠르게 열고, 편집은 ‘편집하기’를 누를 때만</div></article>
     <article class="pc"><i class="tf">🛡️</i><h3>광고 없이</h3><p>광고·팝업·추적 없음. 업무 화면에 끼어드는 것 없이 하던 일에만 집중.</p><div class="ex"><b>깃털 브라우저</b> 깃털 방패로 광고·추적 차단 · <b>깃털 플레이어</b> 광고 없음</div></article>
     <article class="pc"><i class="tf">🚀</i><h3>업무 효율화</h3><p>자주 하는 작업은 한 번에, 반복 작업은 줄이게 설계. 기능은 실제 업무 동선에 맞춰 고름.</p><div class="ex"><b>깃털 탐색기</b> 여러 폴더를 탭으로 한 창에서 · <b>사진 크기 조절기</b> 첨부 전 용량 정리</div></article>
-    <article class="pc"><i class="tf">💎</i><h3>덜어내도 품질은 그대로</h3><p>가벼워지려고 화질·호환성·파일 안전을 내주지 않음. 이 셋은 타협 대상이 아님.</p><div class="ex"><b>깃털뷰</b> 다 열린 뒤 화질 열화 없음 · <b>깃털 탐색기</b> 파일 손실 절대 금지</div></article>
-    <article class="pc"><i class="tf">💬</i><h3>함께 쓰고 함께 고침</h3><p>팀원이 쓰면서 불편한 점을 알려 주면 바로 고쳐 새 버전으로 올림. 나눠 주는 설치본엔 개인정보를 넣지 않음.</p><div class="ex"><b>깃털 브라우저</b> 배포본에 개인 즐겨찾기·메일 정보가 들어가지 않게 확인</div></article>
+    <article class="pc"><i class="tf">💎</i><h3>덜어내도 품질은 그대로</h3><p>가벼워지려고 화질·호환성·파일 안전을 내주지 않음. 이 셋은 타협 대상이 아님.</p><div class="ex"><b>깃털뷰</b> 다 열린 뒤엔 원본 화질 그대로 · <b>깃털 탐색기</b> 복사·이동을 취소해도 파일은 그대로</div></article>
+    <article class="pc"><i class="tf">💬</i><h3>함께 쓰고 함께 고침</h3><p>팀원이 쓰면서 불편한 점을 알려 주면 고쳐서 새 버전으로 내놓음. 새 버전이 나오면 깃털 런처가 알려 줌.</p><div class="ex"><b>깃털 캡처</b> 첫 시험판부터 팀원 의견을 받아 다음 판에 반영</div></article>
   </div>
 </div></section>
 
@@ -217,38 +217,21 @@ a{color:inherit}
       <li>오른쪽 위 <b>다운로드</b> 아이콘 누르기</li>
       <li>받은 파일 실행 → 설치(관리자 권한 필요 없음)</li>
       <li>깃털 런처에서 필요한 프로그램 <b>설치</b> — 업데이트도 런처에서</li>
-    </ol><div class="warn"><i class="tf">🔔</i><span>깃털 런처는 윈도 시작 때 알림 영역에서 조용히 실행 — 1시간마다 확인해 새 버전이 나오면 알림으로 알려 주고, 런처 자신도 버튼 한 번으로 업데이트됨.</span></div></div>
+    </ol><div class="warn"><i class="tf">🔔</i><span>깃털 런처는 윈도를 켜면 알림 영역에서 조용히 실행 — 새 버전이 나오면 알림으로 알려 주고, 런처 자신도 버튼 한 번으로 업데이트됨.</span></div></div>
     <div class="ib"><h3><i class="tf">⚠️</i>경고 창이 뜨면</h3><ol>
       <li>‘Windows의 PC 보호’ 창 → <b>추가 정보</b> → <b>실행</b></li>
       <li>브라우저가 ‘흔히 다운로드되는 파일이 아님’이라고 하면 <b>유지</b> 선택</li>
-      <li>런처가 설치하는 프로그램은 받은 뒤 검증값(SHA-256)을 확인하고 설치 — 따로 경고 없음</li>
+      <li>런처로 설치하는 프로그램은 받은 파일이 원본 그대로인지 확인한 뒤 설치 — 따로 경고 없음</li>
     </ol><div class="warn"><i class="tf">🔒</i><span>팀 내부용으로 직접 만든 프로그램이라 코드 서명이 없어 뜨는 경고. 이 페이지와 드라이브 링크로 받은 파일만 설치.</span></div></div></div>
   </div>
 </div></section>
 
 <style>
-.keep{background:var(--sky);color:#fff}
-.keep .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:20px 48px;align-items:center}
-.keep h2{font-size:clamp(28px,3.4vw,40px);font-weight:800}
-.shelf{display:grid;gap:10px}
-.row{display:flex;align-items:center;gap:14px;padding:14px 18px;border-radius:16px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22)}
-.row .tf{font-size:26px}
-.row b{font-family:Paperlogy;font-weight:600;font-size:18px}
-.row span{color:#dfe7ff;font-size:15px}
 footer{padding:28px max(5vw,16px) 40px;background:var(--sky);color:#dfe7ff;border-top:1px solid rgba(255,255,255,.18)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;justify-content:space-between}
 footer .logo{color:#fff;font-size:20px}
 footer a.f{color:#fff;font-weight:700}
-@media(max-width:760px){.keep .wrap{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="band keep"><div class="wrap">
-  <div><h2>버전은 지우지 않고<br>계속 쌓아 둠</h2></div>
-  <div class="shelf">
-    <div class="row"><i class="tf">🪶</i><div><b>깃털 런처</b><br><span>설치된 버전 확인, 새 버전 알림, 모두 업데이트를 한 번에</span></div></div>
-    <div class="row"><i class="tf">⏪</i><div><b>이전 버전 설치</b><br><span>지난 버전까지 전부 보관 — 새 버전이 불편하면 런처에서 골라 되돌리기</span></div></div>
-    <div class="row"><i class="tf">🚀</i><div><b>새로 만들면 바로 올림</b><br><span>새 프로그램·새 버전이 나오는 대로 런처 목록에 바로 추가</span></div></div>
-  </div>
-</div></section>
 <footer><div class="wrap">
   <a class="logo" href="#top"><i class="tf">🪶</i>깃털x</a>
   <span>만든 사람 이창용 (기술사업팀) · 마지막 갱신 <span id="upd"></span></span>
@@ -260,8 +243,7 @@ footer a.f{color:#fff;font-weight:700}
 const UPDATED = "2026.12.08";
 const D = id => "https://drive.google.com/drive/folders/" + id;
 const F = id => "https://drive.google.com/file/d/" + id + "/view";
-// 프로그램 목록 — 새 버전이 나오면 ver·size·date·old·file(최신 파일 ID)만 고치면 됨, url은 프로그램 폴더
-// 소개 순서 고정: 깃털집·깃털 PDF·깃털 캘린더 → 깃털 캡처·깃털 탐색기·깃털파인더 → 깃털 브라우저·깃털 플레이어·깃털뷰 → 사진 크기 조절기(맨 아래). 새 프로그램은 사진 크기 조절기 바로 위에 넣음
+// 프로그램 목록 (소개 순서대로)
 const PC = [
   {ic:"📦", name:"깃털집", ver:"0.6.30", size:"EXE 5.8MB", date:"2026.12.08", old:7, url:D("1ATKCqo9Yw8VscXb7mbCPvGoeMGiLoecr"), file:F("12tKMvYjRBmVFg2zQsbvXI7q20HyuHnLW"),
    pitch:"빨리 풀리고 작게 묶는 압축 프로그램",
@@ -302,11 +284,11 @@ const card = p => p.soon
   : `<article class="card"><div class="ch"><div class="ic"><i class="tf">${p.ic}</i></div><div><h3>${esc(p.name)}<span class="ver">v${esc(p.ver)}</span></h3><p class="pitch">${esc(p.pitch)}</p></div></div>
      <ul>${p.f.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>
      ${p.note?`<p class="note">${esc(p.note)}</p>`:""}
-     <div class="meta"><span>최신 v${esc(p.ver)}</span><span>${esc(p.size)}</span><span>${esc(p.date)} 갱신</span>${p.old?`<span>이전 버전 ${p.old}개</span>`:""}</div>
+     <div class="meta"><span>최신 v${esc(p.ver)}</span><span>${esc(p.size)}</span><span>${esc(p.date)} 갱신</span></div>
 </article>`;
 document.getElementById("grid-pc").innerHTML = PC.map(card).join("");
 const live = a => a.filter(p => !p.soon).length;
-document.getElementById("stats").innerHTML = `<li>PC 프로그램<b>${live(PC)}</b></li><li>만드는 중<b>${PC.length-live(PC)}</b></li>`;
+document.getElementById("stats").innerHTML = `<li>PC 프로그램<b>${live(PC)}</b></li>` + (PC.length-live(PC) ? `<li>만드는 중<b>${PC.length-live(PC)}</b></li>` : "");
 document.getElementById("upd").textContent = UPDATED;
 
 // 깃털 런처 버튼 — catalog.json의 최신 런처 버전·크기·파일로 맞춤 (읽지 못하면 적어 둔 값 그대로)

@@ -310,6 +310,22 @@
    },
    "versions": [
     {
+     "version": "0.2.6",
+     "date": "2026-12-08",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 60973056,
+     "sha256": "a6870423fcf1791070c18304dc04169b43d7c60fc02895070edcc51fcaaab594",
+     "drive": "1L2aB7X5MULrqLsxzs0MXAVxxoC5STq6M",
+     "notes": [
+      "구글 캘린더 연결 바로 사용 (설정 › 구글 캘린더 › 구글 계정 연결하기)",
+      "첫 연결 때 '확인되지 않은 앱' 화면이 뜨면 [고급] → [깃털x(으)로 이동]"
+     ]
+    },
+    {
      "version": "0.2.3",
      "date": "2026-12-08",
      "type": "msi",

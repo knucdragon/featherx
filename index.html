@@ -184,7 +184,7 @@ a{color:inherit}
     <p>프로그램은 깃털 런처에서 골라 설치·업데이트·이전 버전 설치·제거까지 한 번에. 새 버전이 나오면 런처가 윈도 알림으로 알려 줌.</p>
   </div>
   <div class="lshow">
-    <figure class="shot"><img src="launcher-v031.webp" alt="깃털 런처 화면 — 프로그램별 아이콘과 설치·업데이트·실행 버튼, 설치된 버전 표시" width="1560" height="1383" loading="lazy"><figcaption><i class="tf">🪶</i> 깃털 런처 화면</figcaption></figure>
+    <figure class="shot"><img src="launcher-v031b.webp" alt="깃털 런처 화면 — 프로그램별 아이콘과 설치·업데이트·실행 버튼, 설치된 버전 표시" width="1560" height="1182" loading="lazy"><figcaption><i class="tf">🪶</i> 깃털 런처 화면</figcaption></figure>
     <aside class="lpanel" aria-label="깃털 런처 내려받기">
       <div class="lp-h"><div class="ic img"><img src="icons/launcher.webp" alt="" width="64" height="64"></div><div><b>깃털 런처</b><span>이것 하나만 설치하면 끝</span></div></div>
       <ul><li>설치·업데이트·제거를 한 곳에서</li><li>새 버전이 나오면 윈도 알림</li><li>불편하면 이전 버전으로 되돌리기</li></ul>
@@ -248,37 +248,37 @@ const F = id => "https://drive.google.com/file/d/" + id + "/view";
 // 프로그램 목록 (소개 순서대로)
 const PC = [
   {ic:"📦", img:"icons/zip.webp", name:"깃털집", ver:"0.6.30", size:"EXE 5.8MB", date:"2026.12.08", old:7, url:D("1ATKCqo9Yw8VscXb7mbCPvGoeMGiLoecr"), file:F("12tKMvYjRBmVFg2zQsbvXI7q20HyuHnLW"),
-   pitch:"빨리 풀리고 작게 묶는 압축 프로그램",
-   f:["코어 수만큼 동시에 풀어 빠름, ZIP·7Z·RAR·EGG(AZO 포함)·ALZ 등 풀기","탐색기 오른쪽 클릭으로 압축·풀기, ZIP으로 바꾸기·나눠 압축·자동 풀림 EXE","망가진 ZIP 복구·백신 검사·그림 미리보기, 깨진 파일을 남기지 않음"]},
+   pitch:"빠르게 풀고 작게 묶는 압축 프로그램",
+   f:["여러 코어로 빠르게 풀기","EGG·ALZ·RAR까지 한 번에","오른쪽 클릭으로 압축·풀기"]},
   {ic:"📄", img:"icons/pdf.webp", name:"깃털 PDF", ver:"0.4.3", size:"MSI 29.8MB", date:"2026.12.08", old:3, url:D("1AjbogjRd9LokX3SK0Olu33Wh3zRE4uGq"), file:F("1tbl7A5QOUtLs9wVn79ajARlNYC2wobRe"),
-   pitch:"가볍게 열리는 PDF 뷰어 겸 편집기",
-   f:["보기 화면으로 먼저 빠르게 열림","고칠 때만 ‘편집하기’ — 형광펜·모자이크·글자 편집","쪽 추가·삭제·순서 바꾸기"]},
+   pitch:"가볍게 열리는 PDF 뷰어·편집기",
+   f:["보기는 빠르게, 편집은 필요할 때만","형광펜·모자이크·글자 편집","쪽 추가·삭제·순서 바꾸기"]},
   {ic:"🗓️", img:"icons/calendar.webp", name:"깃털 캘린더", ver:"0.2.3", size:"MSI 58.1MB", date:"2026.12.08", old:3, url:D("1Nn8BMs0MT4nwAQNTmKY8HRm22BZT7K0U"), file:F("1SkbL8frxYDudD9FxpSHSJSG1WvPzvPbx"),
-   pitch:"바탕 화면에 붙어 있는 업무용 달력",
-   f:["일정·할 일·날짜 메모·형광펜을 종이 달력 한 장에","날짜 칸에 ＋로 바로 넣기·한 줄 빠른 입력·쓰는 중 자동 보관","마감 단계 알림·가림 모드·PC 여러 대 동기화"],
-   note:"구글 캘린더 연결은 다음 버전부터 사용 가능"},
+   pitch:"바탕 화면에 붙어 있는 업무 달력",
+   f:["일정·할 일·메모를 달력 한 장에","한 줄로 빠르게 입력","마감 알림·PC 여러 대 동기화"],
+   note:"구글 캘린더 연결은 다음 버전부터"},
   {ic:"📸", img:"icons/capture.webp", name:"깃털 캡처", ver:"0.1.5", size:"EXE 5.4MB", date:"2026.12.08", old:1, url:D("1iqjs00j3rpcYwJ0FNxHH-IclXEDQk8u8"), file:F("1uRENvAbiFYV3wKigA1ISYwtCkQG5L1EO"),
-   pitch:"찍는 즉시 저장되고 그림 속 글자까지 찾는 화면 캡처",
-   f:["PrtScn 한 번에 영역·창·스크롤 캡처, 고른 자리에서 바로 표시·복사","저장한 캡처의 글자를 판독 — 보관함·깃털파인더에서 글자로 찾기","주민·계좌번호 등 개인정보 가림, 한글 문서에 그림 번호와 함께 넣기"],
-   note:"첫 시험판 — 쓰다가 불편한 점을 알려 주면 다음 판에 반영"},
+   pitch:"찍는 즉시 저장되는 화면 캡처",
+   f:["PrtScn 한 번에 영역·창·스크롤","캡처 속 글자로 다시 찾기","주민·계좌번호 가림"],
+   note:"첫 시험판 — 의견 환영"},
   {ic:"🗂️", img:"icons/explorer.webp", name:"깃털 탐색기", ver:"0.2.21", size:"EXE 4.4MB", date:"2026.12.07", old:7, url:D("1Di05CUm7475xsYLiEj1bCQ5pJpw9bnqd"), file:F("1ri-jTmUfH4eWDFl_nzUUH0zqPmmtoKAa"),
-   pitch:"탭으로 여러 폴더를 여는 윈도 탐색기",
-   f:["윈도 탐색기와 같은 배치(탐색 창·검색·명령 줄)에 탭 추가","Space로 빠른 미리보기(PDF·한글·그림·ZIP), Shift로 퀵메뉴","복사·이동 중 취소해도 파일 손실 없음, 알림 한 번 눌러 되돌리기"]},
+   pitch:"탭으로 여러 폴더를 한 창에서",
+   f:["익숙한 윈도 탐색기 배치 그대로","Space로 빠른 미리보기","작업을 취소해도 파일은 안전"]},
   {ic:"🔍", img:"icons/find.webp", name:"깃털파인더", ver:"0.3.0", size:"MSI 4.7MB", date:"2026.12.08", old:5, url:D("1GqEHmT8fk4T6xiP0x4LkgxqJ8yy6nHid"), file:F("1dOeM_bFx7vcTfnazG0H51VPeMqasYxbP"),
-   pitch:"파일 이름과 문서 속 글자를 치는 대로 찾는 검색기",
-   f:["치는 대로 바로 — 웹 검색처럼 관련도 순 결과","한글·워드·엑셀·PPT·PDF 문서 속 글자, 캡처·스캔 속 글자까지 — 그림은 찾은 자리에 형광펜","고속 색인(관리자 승인 한 번)·네이버 MYBOX 같은 클라우드 드라이브도 이름 검색"]},
+   pitch:"치는 대로 바로 찾는 PC 검색기",
+   f:["파일 이름 검색 순식간에","문서·캡처 속 글자까지","클라우드 드라이브도 검색"]},
   {ic:"🌐", img:"icons/browser.webp", name:"깃털 브라우저", ver:"0.11.7", size:"EXE 6.9MB", date:"2026.11.27", old:13, url:D("14AaAjZIJdhayJDZb-3Sh_Shg61H1BB9K"), file:F("1aBWE1h3ZjReBvw-DSFsyzGJHq1AmS1Dw"),
-   pitch:"가볍고 빠른 업무용 웹 브라우저",
-   f:["깃털 방패 — 광고·추적 차단, 한 번에 켜고 끄기","우클릭 막힌 사이트도 선택·복사","즐겨찾기·방문 기록 검색·주소창 자동 완성"]},
+   pitch:"가볍고 빠른 업무용 브라우저",
+   f:["광고·추적 차단","우클릭 막힌 사이트도 복사","주소창 자동 완성"]},
   {ic:"🎬", img:"icons/player.webp", name:"깃털 플레이어", ver:"0.4.0", size:"MSI 3.4MB", date:"2026.11.23", old:0, url:D("1IeaF9KX1MKBRe3vyX3B5XWm5CFwSCIkY"), file:F("1FaZfx1bp2U_yNZG6lgcbly6YdjmiAvLH"),
    pitch:"광고 없는 가벼운 동영상 플레이어",
-   f:["광고·팝업 없이 바로 재생","작은 설치 용량, 빠른 실행","어두운·밝은 화면 중 선택"]},
+   f:["광고 없이 바로 재생","작은 용량·빠른 실행","밝은·어두운 화면 선택"]},
   {ic:"🖼️", img:"icons/view.webp", name:"깃털뷰", ver:"0.6.0", size:"MSI 9.6MB", date:"2026.12.07", old:0, url:D("1lLoor3jdTEL9ae0Z-yk8Svt6S-Bna_EE"), file:F("1Zd0hor6Qe4-gKuYOdYBokZqwJPp02VYW"),
-   pitch:"빠르게 열리고 넘어가는 이미지 뷰어",
-   f:["다음 사진으로 넘기는 속도 최우선","다 열린 뒤 화질 열화 없음","익숙한 이미지 뷰어 단축키 그대로"]},
+   pitch:"빠르게 넘어가는 이미지 뷰어",
+   f:["다음 사진으로 바로 넘김","원본 화질 그대로","익숙한 단축키"]},
   {ic:"📷", img:"icons/photo-resizer.webp", name:"사진 크기 조절기", ver:"1.2.0", size:"EXE 106.6MB", date:"2026.11.23", old:2, url:D("1w395NNYMS77mt9WmLxvSIYu697ofRQRZ"), file:F("1khIpfZnYYw5nfggSRJm0IPL_X_2js8EA"),
    pitch:"사진 크기·용량을 간단히 줄이는 도구",
-   f:["큰 사진을 원하는 크기로 줄이기","메일·문서 첨부 전 용량 정리","설치 후 바탕 화면 바로 가기로 실행"]}
+   f:["원하는 크기로 간단히 줄이기","메일·문서 첨부 전 용량 정리"]}
 ];
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const icon = p => p.img ? `<div class="ic img"><img src="${esc(p.img)}" alt="" width="64" height="64" loading="lazy"></div>` : `<div class="ic"><i class="tf">${p.ic}</i></div>`;

@@ -30,6 +30,26 @@ a{color:inherit}
 .band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:14px;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:pointer;white-space:nowrap}
 .btn:focus-visible,.old:focus-visible,nav a:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+/* 깃털 런처 내려받기 — 페이지 어디서든 가장 먼저 눈에 들어오는 산호색 버튼 */
+.dlx{--c1:#f45f33;--c2:#d4441b;position:relative;overflow:hidden;display:inline-flex;align-items:center;gap:14px;min-height:74px;padding:11px 30px 11px 12px;border-radius:20px;background:linear-gradient(180deg,var(--c1),var(--c2));color:#fff;text-decoration:none;box-shadow:0 0 0 5px rgba(255,255,255,.2),0 16px 32px -8px rgba(120,30,5,.6);transition:transform .15s ease,box-shadow .15s ease}
+.dlx:hover{transform:translateY(-2px);box-shadow:0 0 0 7px rgba(255,255,255,.28),0 20px 38px -8px rgba(120,30,5,.65)}
+.dlx:active{transform:translateY(0)}
+.dlx:focus-visible{outline:3px solid #fff;outline-offset:5px}
+.dlx .ar{flex:none;width:50px;height:50px;border-radius:14px;background:#fff;color:var(--c2);display:grid;place-items:center}
+.dlx .ar svg{width:26px;height:26px;animation:nudge 1.8s ease-in-out infinite}
+.dlx .t{display:flex;flex-direction:column;align-items:flex-start;line-height:1.15;white-space:nowrap}
+.dlx .t b{font-family:Paperlogy,"Pretendard Variable",sans-serif;font-weight:800;font-size:21px;letter-spacing:-.01em}
+.dlx .t small{margin-top:5px;font-size:13.5px;font-weight:600;color:#ffe4da}
+.dlx::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.38) 50%,transparent 65%) no-repeat;background-size:250% 100%;background-position:180% 0;animation:shine 5s ease-in-out 1s infinite}
+.dlx.sm{min-height:58px;padding:8px 22px 8px 9px;gap:11px;border-radius:16px;box-shadow:0 10px 22px -8px rgba(120,30,5,.55)}
+.dlx.sm .ar{width:40px;height:40px;border-radius:11px}.dlx.sm .ar svg{width:22px;height:22px}
+.dlx.sm .t b{font-size:17px}.dlx.sm .t small{font-size:12.5px;margin-top:3px}
+.dlx.sm:focus-visible{outline-color:var(--coral)}
+.pill-dl{display:inline-flex;align-items:center;gap:6px;padding:9px 16px;border-radius:999px;background:linear-gradient(180deg,#f45f33,#d4441b);color:#fff!important;font-weight:700;text-decoration:none;box-shadow:0 6px 14px -6px rgba(120,30,5,.6);white-space:nowrap}
+.pill-dl:hover{filter:brightness(1.07)}
+.pill-dl svg{width:16px;height:16px;flex:none}
+@keyframes nudge{0%,100%{transform:translateY(-2px)}50%{transform:translateY(3px)}}
+@keyframes shine{0%{background-position:180% 0}35%,100%{background-position:-80% 0}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -42,11 +62,13 @@ a{color:inherit}
 .top nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
 .top nav a{padding:10px 12px;border-radius:10px;text-decoration:none;font-weight:600;color:var(--mute)}
 .top nav a:hover{background:var(--soft);color:var(--ink)}
-@media(max-width:600px){.top .wrap{gap:4px 12px;padding-block:8px}.top nav{margin-left:0;width:100%;justify-content:space-between}.top nav a{padding:8px 6px;font-size:15px}}
+.top nav a.pill-dl{margin-left:8px;padding:9px 16px;color:#fff}
+.top nav a.pill-dl:hover{background:linear-gradient(180deg,#f45f33,#d4441b)}
+@media(max-width:600px){.top .wrap{gap:4px 12px;padding-block:8px}.top nav{margin-left:0;width:100%;justify-content:space-between;align-items:center}.top nav a{padding:8px 6px;font-size:15px}.top nav a.pill-dl{margin-left:0;padding:8px 12px}}
 </style>
 <header class="top"><div class="wrap">
   <a class="logo" href="#top"><i class="tf">🪶</i>깃털x</a>
-  <nav aria-label="바로 가기"><a href="#philosophy">개발 철학</a><a href="#programs">프로그램</a><a href="#install">설치 방법</a><a href="https://drive.google.com/file/d/1kf-mXvvhqPTfUKqqHZ6IPfV7t0i4U46G/view" target="_blank" rel="noopener">런처 받기</a></nav>
+  <nav aria-label="바로 가기"><a href="#philosophy">개발 철학</a><a href="#programs">프로그램</a><a href="#install">설치 방법</a><a class="pill-dl" data-launcher href="https://drive.google.com/file/d/1kf-mXvvhqPTfUKqqHZ6IPfV7t0i4U46G/view" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12M6.5 10.5 12 16l5.5-5.5M5 20h14"/></svg>런처 받기</a></nav>
 </div></header>
 
 <style>
@@ -58,14 +80,15 @@ a{color:inherit}
 .stats{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 0;padding:0;list-style:none}
 .stats li{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:8px 16px;font-weight:600;white-space:nowrap}
 .stats b{font-family:Paperlogy;font-weight:800;font-size:19px;margin-left:4px}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:16px 18px;margin-top:30px}
+.cta .btn.g{min-height:56px}
 .btn.w{background:#fff;color:#1d47c9}.btn.w:hover{background:#eaf0ff}
 .btn.g{background:rgba(255,255,255,.12);color:#fff;border:1.5px solid rgba(255,255,255,.55)}.btn.g:hover{background:rgba(255,255,255,.22)}
 .fig{position:relative;height:100%;min-height:420px;align-self:stretch}
 .fig svg{position:absolute;inset:-6% -18% -2% -8%;width:126%;height:108%;overflow:visible}
 .float{animation:drift 7s ease-in-out infinite;transform-origin:50% 60%;transform-box:view-box}
 @keyframes drift{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-14px) rotate(-2.2deg)}}
-@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr);min-height:0;gap:0}.hero-txt{padding-bottom:0}.fig{min-height:250px;order:2}.fig svg{inset:-4% -10% 0 -10%;width:120%;height:104%}.cta{order:3;padding-bottom:40px;margin-top:0}}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr);min-height:0;gap:0}.hero-txt{padding-bottom:0}.fig{min-height:250px;order:2}.fig svg{inset:-4% -10% 0 -10%;width:120%;height:104%}.cta{order:3;padding-bottom:40px;margin-top:26px}.cta .dlx{width:100%}}
 </style>
 <section class="band hero" id="top">
   <div class="wrap">
@@ -74,7 +97,7 @@ a{color:inherit}
       <p class="lead">기술지주 팀원이 함께 쓰는 업무용 프로그램 모음. 광고 없이 가볍고 빠르게, 어느 PC에서든 바로 설치해 업무 효율을 높이는 것이 목표. 깃털 런처 하나만 설치하면 필요한 프로그램을 골라 설치·업데이트할 수 있음.</p>
       <ul class="stats" id="stats"><li>PC 프로그램<b>4</b></li><li>만드는 중<b>2</b></li></ul>
       <div class="cta">
-        <a class="btn w" href="https://drive.google.com/file/d/1kf-mXvvhqPTfUKqqHZ6IPfV7t0i4U46G/view" target="_blank" rel="noopener"><i class="tf">⬇️</i>깃털 런처 내려받기</a>
+        <a class="dlx" data-launcher href="https://drive.google.com/file/d/1kf-mXvvhqPTfUKqqHZ6IPfV7t0i4U46G/view" target="_blank" rel="noopener"><span class="ar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12M6.5 10.5 12 16l5.5-5.5M5 20h14"/></svg></span><span class="t"><b>깃털 런처 내려받기</b><small>Windows 10·11 · <span data-lver>v0.3.0 · 2.7MB</span></small></span></a>
         <a class="btn g" href="#programs"><i class="tf">📦</i>프로그램 보기</a>
       </div>
     </div>
@@ -114,7 +137,7 @@ a{color:inherit}
 
 <style>
 .progs{background:var(--soft)}
-.shot{margin:0 0 26px}.shot img{display:block;width:100%;max-width:980px;height:auto;border-radius:18px;border:1px solid var(--line);box-shadow:0 18px 40px rgba(20,40,120,.14)}.shot figcaption{margin-top:12px;color:var(--mute);font-size:15px;display:flex;align-items:center;gap:6px;flex-wrap:wrap}.shot a{color:var(--blue);font-weight:700}
+.shot{margin:0 0 26px}.shot img{display:block;width:100%;max-width:980px;height:auto;border-radius:18px;border:1px solid var(--line);box-shadow:0 18px 40px rgba(20,40,120,.14)}.shot figcaption{margin-top:16px;max-width:980px;color:var(--mute);font-size:15px;display:flex;align-items:center;justify-content:space-between;gap:12px 20px;flex-wrap:wrap}.shot a.dlx{color:#fff}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 @media(min-width:1180px){.grid.pcg{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:700px){.grid,.grid.pcg{grid-template-columns:minmax(0,1fr)}}
@@ -144,7 +167,7 @@ a{color:inherit}
     <h2>깃털 런처로 설치하는 프로그램</h2>
     <p>프로그램은 깃털 런처에서 골라 설치·업데이트·이전 버전 설치·제거까지 한 번에. 새 버전이 나오면 런처가 윈도 알림으로 알려 줌.</p>
   </div>
-  <figure class="shot"><img src="launcher.webp" alt="깃털 런처 화면 — 프로그램별 설치·업데이트 버튼과 설치된 버전 표시" width="1560" height="1080" loading="lazy"><figcaption><i class="tf">🪶</i> 깃털 런처 화면 · Windows 10·11 전용 · <a href="https://drive.google.com/file/d/1kf-mXvvhqPTfUKqqHZ6IPfV7t0i4U46G/view" target="_blank" rel="noopener">깃털 런처 내려받기</a></figcaption></figure>
+  <figure class="shot"><img src="launcher.webp" alt="깃털 런처 화면 — 프로그램별 설치·업데이트 버튼과 설치된 버전 표시" width="1560" height="1080" loading="lazy"><figcaption><span><i class="tf">🪶</i> 깃털 런처 화면 · Windows 10·11 전용</span><a class="dlx sm" data-launcher href="https://drive.google.com/file/d/1kf-mXvvhqPTfUKqqHZ6IPfV7t0i4U46G/view" target="_blank" rel="noopener"><span class="ar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12M6.5 10.5 12 16l5.5-5.5M5 20h14"/></svg></span><span class="t"><b>깃털 런처 내려받기</b><small data-lver>v0.3.0 · 2.7MB</small></span></a></figcaption></figure>
   <div class="grid pcg" id="grid-pc"></div>
 </div></section>
 
@@ -167,7 +190,7 @@ a{color:inherit}
   </div>
   <div class="inst">
     <div class="ib"><h3><i class="tf">💻</i>설치 순서</h3><ol>
-      <li><b>깃털 런처 내려받기</b> 누르기 → 구글 드라이브에서 설치 파일 열림</li>
+      <li><a class="pill-dl" data-launcher href="https://drive.google.com/file/d/1kf-mXvvhqPTfUKqqHZ6IPfV7t0i4U46G/view" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12M6.5 10.5 12 16l5.5-5.5M5 20h14"/></svg>깃털 런처 내려받기</a> 누르기 → 구글 드라이브에서 설치 파일 열림</li>
       <li>오른쪽 위 <b>다운로드</b> 아이콘 누르기</li>
       <li>받은 파일 실행 → 설치(관리자 권한 필요 없음)</li>
       <li>깃털 런처에서 필요한 프로그램 <b>설치</b> — 업데이트도 런처에서</li>
@@ -206,7 +229,7 @@ footer a.f{color:#fff;font-weight:700}
 <footer><div class="wrap">
   <a class="logo" href="#top"><i class="tf">🪶</i>깃털x</a>
   <span>만든 사람 이창용 (기술사업팀) · 마지막 갱신 <span id="upd"></span></span>
-  <a class="f" href="https://drive.google.com/file/d/1kf-mXvvhqPTfUKqqHZ6IPfV7t0i4U46G/view" target="_blank" rel="noopener">깃털 런처 내려받기</a>
+  <a class="pill-dl" data-launcher href="https://drive.google.com/file/d/1kf-mXvvhqPTfUKqqHZ6IPfV7t0i4U46G/view" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12M6.5 10.5 12 16l5.5-5.5M5 20h14"/></svg>깃털 런처 내려받기</a>
 </div></footer>
 
 <script>
@@ -261,6 +284,14 @@ document.getElementById("grid-pc").innerHTML = PC.map(card).join("");
 const live = a => a.filter(p => !p.soon).length;
 document.getElementById("stats").innerHTML = `<li>PC 프로그램<b>${live(PC)}</b></li><li>만드는 중<b>${PC.length-live(PC)}</b></li>`;
 document.getElementById("upd").textContent = UPDATED;
+
+// 깃털 런처 버튼 — catalog.json의 최신 런처 버전·크기·파일로 맞춤 (읽지 못하면 적어 둔 값 그대로)
+fetch("catalog.json", {cache: "no-cache"}).then(r => r.json()).then(c => {
+  const v = ((c.programs || []).find(p => p.id === "feather-launcher") || {}).versions?.[0];
+  if (!v || !v.drive) return;
+  document.querySelectorAll("a[data-launcher]").forEach(a => a.href = F(v.drive));
+  document.querySelectorAll("[data-lver]").forEach(e => e.textContent = `v${v.version} · ${(v.size / 1e6).toFixed(1)}MB`);
+}).catch(() => {});
 
 // 깃털 그리기 — 깃대(곡선)를 따라 깃가지를 한 올씩 그림
 const svg = document.getElementById("feather");

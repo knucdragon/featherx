@@ -335,7 +335,7 @@
    "desc": "바탕 화면에 붙어 있는 업무용 달력",
    "features": [
     "일정·할 일·날짜 메모·형광펜을 종이 달력 한 장에",
-    "날짜 칸에 마우스를 올려 ＋로 바로 넣기, 한 줄 빠른 입력",
+    "날짜 칸에 ＋로 바로 넣기·한 줄 빠른 입력·쓰는 중 자동 보관",
     "마감 단계 알림·가림 모드·PC 여러 대 동기화"
    ],
    "detect": {
@@ -346,6 +346,23 @@
     "exe": "%LOCALAPPDATA%\\Programs\\FeatherCalendar\\FeatherCalendar.exe"
    },
    "versions": [
+    {
+     "version": "0.2.3",
+     "date": "2026-12-08",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 60968960,
+     "sha256": "bb062267d2e393ad1974112f77f5a4deb3c64cf8e1ba96d3880031b10335c0aa",
+     "drive": "1SkbL8frxYDudD9FxpSHSJSG1WvPzvPbx",
+     "notes": [
+      "쓰는 중인 일정·할 일 자동 보관 (꺼져도 이어 쓰기)",
+      "저장 실패로 꺼지던 문제·구글 새 일정 형광펜 누락 등 고침",
+      "체크 상자·달 칸 일정 줄·알림 글 다듬기"
+     ]
+    },
     {
      "version": "0.2.0",
      "date": "2026-12-07",

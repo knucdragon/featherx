@@ -646,6 +646,22 @@
    },
    "versions": [
     {
+     "version": "0.3.3",
+     "date": "2026-12-08",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 5582848,
+     "sha256": "7f25b0357f8ffe8bcdb91f5b91a175d1c686651701bb6fb630a878fc8813a064",
+     "drive": "1faxqb39erNenkd7G935P1pEfui4DS8YQ",
+     "notes": [
+      "작은 캡처도 그림 속 글자로 찾음, 형광펜은 맞은 글자만큼",
+      "OpenGL이 없는 PC에서도 창이 뜸"
+     ]
+    },
+    {
      "version": "0.3.1",
      "date": "2026-12-08",
      "type": "msi",

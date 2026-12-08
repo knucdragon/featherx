@@ -639,6 +639,23 @@
    },
    "versions": [
     {
+     "version": "0.3.0",
+     "date": "2026-12-08",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 4726784,
+     "sha256": "4a01d4562b5b7637ed46e0830d270dfeff99e5afb2cc946be822674050453c13",
+     "drive": "1dOeM_bFx7vcTfnazG0H51VPeMqasYxbP",
+     "notes": [
+      "이름 검색이 더 빨라짐 — 100만 개 파일도 순식간에, 내용 검색은 찾는 대로 바로 보여 줌",
+      "한 줄 목록(이름·위치·날짜·크기) + 오른쪽 미리 보기 창(Alt+P)",
+      "자주 연 파일을 위로, 숨겨 두면 메모리를 돌려줌"
+     ]
+    },
+    {
      "version": "0.2.2",
      "date": "2026-12-08",
      "type": "msi",

@@ -92,6 +92,22 @@
    },
    "versions": [
     {
+     "version": "0.6.31",
+     "date": "2026-12-08",
+     "type": "exe",
+     "args": [
+      "/quiet"
+     ],
+     "size": 5816320,
+     "sha256": "721ff2b39b7d372588435eaa93cb25b8f23a21cbe99fce375a47e63eedc025ac",
+     "drive": "1v_CDu2Vn1NlR3oxkWAKhGDEZrjrZMIiQ",
+     "notes": [
+      "손상된 압축 파일을 열 때 꺼지던 문제 수정",
+      "손상된 파일이 메모리를 크게 쓰지 않게",
+      "안정성 점검·수정"
+     ]
+    },
+    {
      "version": "0.6.30",
      "date": "2026-12-08",
      "type": "exe",

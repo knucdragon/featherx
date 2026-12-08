@@ -291,6 +291,23 @@
    },
    "versions": [
     {
+     "version": "0.4.3",
+     "date": "2026-12-08",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 29751808,
+     "sha256": "2a04ad4580903f8e7a8057acb64bf3d790e98ba856b43f47d17aeb538b46a47b",
+     "drive": "1tbl7A5QOUtLs9wVn79ajARlNYC2wobRe",
+     "notes": [
+      "모자이크 세기 4단계(약하게~아주 강하게)",
+      "글자를 골라 바로 모자이크, 오른쪽 단추로 끌면 모자이크",
+      "자주 쓰는 기능을 모아 두는 빠른 도구(+)"
+     ]
+    },
+    {
      "version": "0.4.2",
      "date": "2026-12-07",
      "type": "msi",

@@ -739,6 +739,22 @@
    },
    "versions": [
     {
+     "version": "0.6.30",
+     "date": "2026-12-08",
+     "type": "exe",
+     "args": [
+      "/quiet"
+     ],
+     "size": 5810176,
+     "sha256": "559ca8115a038e3f71e612236718c12457580b409a6729bf25a0ef1668853374",
+     "drive": "12tKMvYjRBmVFg2zQsbvXI7q20HyuHnLW",
+     "notes": [
+      "풀고 나면 열려 있던 탐색기 창에서 바로 골라 보여 줌",
+      "Ctrl+C로 꺼내 붙여 넣기, zip 기본 앱 한 번에 바꾸기",
+      "큰 파일 풀기 더 빠르게, 오류 수정"
+     ]
+    },
+    {
      "version": "0.5.28",
      "date": "2026-12-08",
      "type": "exe",

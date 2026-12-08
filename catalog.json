@@ -310,6 +310,23 @@
    },
    "versions": [
     {
+     "version": "0.2.7",
+     "date": "2026-12-08",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 60981248,
+     "sha256": "ea0c20944921f69144dd7fabe925f70643e6c391b96a1e1fee770df26c56b6c3",
+     "drive": "1aFgRrODw9d0ZMkd7XewRmihwV2h7NElt",
+     "notes": [
+      "없는 날짜·시각(매월 0일, 13월 등)을 써도 멈추지 않게",
+      "구글 반복 일정의 끝나는 날을 정확하게",
+      "구글 로그인이 풀려도 저절로 다시 이어짐"
+     ]
+    },
+    {
      "version": "0.2.6",
      "date": "2026-12-08",
      "type": "msi",

@@ -457,6 +457,21 @@
    },
    "versions": [
     {
+     "version": "0.1.7",
+     "date": "2026-12-08",
+     "type": "exe",
+     "args": [
+      "/quiet"
+     ],
+     "size": 5396992,
+     "sha256": "083035882cd49a85307aa1dea5c84555e25bd3431fa12241128c5cfce45e376d",
+     "drive": "1hBWjeTYeu8F0zgDt-eWx-hqYybsBIOwC",
+     "notes": [
+      "저장할 때 파일 이름 끝에 (2)가 붙던 문제 고침",
+      "깃털파인더 연동 점검"
+     ]
+    },
+    {
      "version": "0.1.5",
      "date": "2026-12-08",
      "type": "exe",
@@ -630,6 +645,22 @@
     "regVersion": "HKCU\\Software\\FeatherFind|Version"
    },
    "versions": [
+    {
+     "version": "0.3.1",
+     "date": "2026-12-08",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 4730880,
+     "sha256": "0a3a2319dca05a458185f9b69be3bd9393436031f111780123cad4777ca4cea2",
+     "drive": "1zwCO9T31mOiV1CzTGTtymrXkuYlvsoff",
+     "notes": [
+      "깃털 캡처에서 읽은 글자 바로 검색",
+      "같은 파일의 내용 결과는 한 줄로 정리"
+     ]
+    },
     {
      "version": "0.3.0",
      "date": "2026-12-08",

@@ -237,6 +237,23 @@
    },
    "versions": [
     {
+     "version": "0.4.4",
+     "date": "2026-12-08",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 29748224,
+     "sha256": "f9f28a92d45e21ac71d24a0d6a3c8ba82aa31e9ec4c09386f6279b5da97abf7f",
+     "drive": "1KdmW_MsCPIHZvOQ9CvcUwGVmaH7A44s8",
+     "notes": [
+      "모자이크 가장자리 깔끔하게",
+      "좁은 창 도구 배치 손질",
+      "전체 점검 오류 수정"
+     ]
+    },
+    {
      "version": "0.4.3",
      "date": "2026-12-08",
      "type": "msi",

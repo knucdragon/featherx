@@ -343,6 +343,23 @@
    },
    "versions": [
     {
+     "version": "0.3.2",
+     "date": "2026-12-09",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 62803968,
+     "sha256": "c32a71ead22cc51571cf0ec32368cf393c472820a28cd5acb07427aaef4120fa",
+     "drive": "1AmQMEoH0jNfxbHec8l8ZJ7rgufT3VE4H",
+     "notes": [
+      "글자를 또렷하게: 본문 글꼴을 나눔고딕으로",
+      "창·팝업·빠른 입력에서 ClearType가 다시 켜짐",
+      "바탕화면 달력은 종이 진하기 100%에서 가장 또렷함"
+     ]
+    },
+    {
      "version": "0.3.0",
      "date": "2026-12-09",
      "type": "msi",

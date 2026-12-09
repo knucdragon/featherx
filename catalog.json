@@ -343,6 +343,23 @@
    },
    "versions": [
     {
+     "version": "0.4.6",
+     "date": "2026-12-09",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 62976000,
+     "sha256": "024b22ab1eed143650f3cc95af0491952ae99cb41e10ef161f1ec914a9077cc0",
+     "drive": "1FKECs1hKMqYQNsrvW48GbW6PWjozOeKK",
+     "notes": [
+      "창 테두리: 창끼리 겹칠 때 뒤 창 글자가 잘려 깨져 보이던 문제 고침",
+      "네이버 연결 안내 창이 설정 창 옆에 열림",
+      "스킨 고르기(정돈·칸·처음 모양)·투명도 바로 바꾸기 포함"
+     ]
+    },
+    {
      "version": "0.4.5",
      "date": "2026-12-09",
      "type": "msi",

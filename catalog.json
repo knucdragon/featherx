@@ -331,8 +331,8 @@
    "desc": "바탕 화면에 붙어 있는 업무 달력",
    "features": [
     "일정·할 일·메모를 달력 한 장에",
-    "한 줄로 빠르게 입력",
-    "마감 알림·PC 여러 대 동기화"
+    "구글·네이버 캘린더와 양쪽 맞춤",
+    "한 줄로 빠르게 입력·마감 알림"
    ],
    "detect": {
     "names": [
@@ -342,6 +342,23 @@
     "exe": "%LOCALAPPDATA%\\Programs\\FeatherCalendar\\FeatherCalendar.exe"
    },
    "versions": [
+    {
+     "version": "0.4.1",
+     "date": "2026-12-09",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 62947328,
+     "sha256": "cfeee6a41e80ca0ea0233044fb20067b1d60a9fef3d28ba1bf19263691dfadee",
+     "drive": "1m93bMBTahpXOGWbIR91L62xE3whQDaJr",
+     "notes": [
+      "네이버 캘린더 연결: 아이디 + 애플리케이션 비밀번호로 양쪽 맞춤",
+      "일정 넣을 곳을 한 번에 고름: 내 할 일·구글·네이버·구글+네이버",
+      "네이버 연결 따라 하기 안내: 장면마다 누를 곳을 짚어 줌"
+     ]
+    },
     {
      "version": "0.3.2",
      "date": "2026-12-09",

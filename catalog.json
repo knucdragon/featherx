@@ -343,6 +343,23 @@
    },
    "versions": [
     {
+     "version": "0.3.0",
+     "date": "2026-12-09",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 61001728,
+     "sha256": "7f93476f9271e7afd0ace801e6ad40b76b51c6d8585af813e555f12016c7b4d9",
+     "drive": "1KR-Loode8fRlTieuXEIsQ2fgt6yhX83M",
+     "notes": [
+      "일정을 넣을 때 '구글 캘린더에 넣기 / 내 할 일로 넣기' 고르기",
+      "구글(휴대폰·웹)에서 바뀐 일정이 30초 안에 반영",
+      "깃털에만 있던 일정을 구글 캘린더로 옮기기"
+     ]
+    },
+    {
      "version": "0.2.7",
      "date": "2026-12-08",
      "type": "msi",

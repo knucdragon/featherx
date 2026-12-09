@@ -1,1099 +1,1100 @@
 {
-  "schema": 1,
-  "updated": "2026-12-08",
-  "programs": [
+ "schema": 1,
+ "updated": "2026-12-09",
+ "programs": [
+  {
+   "id": "feather-launcher",
+   "name": "깃털 런처",
+   "icon": "🪶",
+   "img": "icons/launcher.webp",
+   "self": true,
+   "desc": "깃털x PC 프로그램 설치·업데이트·새 버전 알림",
+   "versions": [
     {
-      "id": "feather-launcher",
-      "name": "깃털 런처",
-      "icon": "🪶",
-      "img": "icons/launcher.webp",
-      "self": true,
-      "desc": "깃털x PC 프로그램 설치·업데이트·새 버전 알림",
-      "versions": [
-        {
-          "version": "0.3.1",
-          "date": "2026-12-08",
-          "type": "nsis",
-          "args": [
-            "/P",
-            "/R"
-          ],
-          "size": 2711445,
-          "sha256": "5d17f7ab39350beca9540f48de95bc19f0fbb73d78fc9b82e9e033a4b539c5b7",
-          "drive": "1eidlyz1TAoteq4e4b7a1MeanlMos6n00",
-          "notes": [
-            "프로그램 목록에 각 프로그램의 실제 아이콘 표시"
-          ]
-        },
-        {
-          "version": "0.3.0",
-          "date": "2026-12-07",
-          "type": "nsis",
-          "args": [
-            "/P",
-            "/R"
-          ],
-          "size": 2712466,
-          "sha256": "44e741a8ab24ad657e735ac197785307343a0e23c99114cf9514dee5989f501c",
-          "drive": "1kf-mXvvhqPTfUKqqHZ6IPfV7t0i4U46G",
-          "notes": [
-            "설치된 프로그램 바로 실행",
-            "켜져 있는 프로그램은 닫은 뒤 업데이트",
-            "받기 취소·드라이브에서 직접 받기",
-            "런처 자동 업데이트·작업 기록"
-          ]
-        },
-        {
-          "version": "0.2.0",
-          "date": "2026-12-07",
-          "type": "nsis",
-          "args": [
-            "/P",
-            "/R"
-          ],
-          "size": 2688710,
-          "sha256": "c468c1aace19ad160b6cf178bf4cb1571c7096d60fafdb6d2e1b1c6b878888af",
-          "drive": "1gb9IWipYE2NyRik-LlSMLK3eLZno3h_h",
-          "notes": [
-            "알림 영역 상주·윈도 시작 시 자동 실행",
-            "1시간마다 새 버전 확인·윈도 알림",
-            "런처 무인 업데이트 후 자동 재실행"
-          ]
-        },
-        {
-          "version": "0.1.0",
-          "date": "2026-12-07",
-          "type": "nsis",
-          "args": [],
-          "size": 2601791,
-          "sha256": "c87b720f34f35aee131d7f3a6fa3e833b20aba224a2e5a66f19d8cf8a58763f8",
-          "drive": "1YSIRBWAwuFof_LgylaC4x7ig7N4EdfrC"
-        }
-      ]
+     "version": "0.3.1",
+     "date": "2026-12-08",
+     "type": "nsis",
+     "args": [
+      "/P",
+      "/R"
+     ],
+     "size": 2711445,
+     "sha256": "5d17f7ab39350beca9540f48de95bc19f0fbb73d78fc9b82e9e033a4b539c5b7",
+     "drive": "1eidlyz1TAoteq4e4b7a1MeanlMos6n00",
+     "notes": [
+      "프로그램 목록에 각 프로그램의 실제 아이콘 표시"
+     ]
     },
     {
-      "id": "feather-zip",
-      "name": "깃털집",
-      "icon": "📦",
-      "img": "icons/zip.webp",
-      "desc": "빠르게 풀고 작게 묶는 압축 프로그램",
-      "features": [
-        "여러 코어로 빠르게 풀기",
-        "EGG·ALZ·RAR까지 한 번에",
-        "오른쪽 클릭으로 압축·풀기"
-      ],
-      "detect": {
-        "names": [
-          "깃털집",
-          "FeatherZip"
-        ],
-        "exe": "%LOCALAPPDATA%\\Programs\\FeatherZip\\FeatherZip.exe",
-        "regVersion": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\FeatherZip|DisplayVersion"
-      },
-      "versions": [
-        {
-          "version": "0.6.31",
-          "date": "2026-12-08",
-          "type": "exe",
-          "args": [
-            "/quiet"
-          ],
-          "size": 5816320,
-          "sha256": "721ff2b39b7d372588435eaa93cb25b8f23a21cbe99fce375a47e63eedc025ac",
-          "drive": "1v_CDu2Vn1NlR3oxkWAKhGDEZrjrZMIiQ",
-          "notes": [
-            "손상된 압축 파일을 열 때 꺼지던 문제 수정",
-            "손상된 파일이 메모리를 크게 쓰지 않게",
-            "안정성 점검·수정"
-          ]
-        },
-        {
-          "version": "0.6.30",
-          "date": "2026-12-08",
-          "type": "exe",
-          "args": [
-            "/quiet"
-          ],
-          "size": 5810176,
-          "sha256": "559ca8115a038e3f71e612236718c12457580b409a6729bf25a0ef1668853374",
-          "drive": "12tKMvYjRBmVFg2zQsbvXI7q20HyuHnLW",
-          "notes": [
-            "풀고 나면 탐색기에서 바로 보여 줌",
-            "큰 파일 풀기 더 빠르게"
-          ]
-        },
-        {
-          "version": "0.5.28",
-          "date": "2026-12-08",
-          "type": "exe",
-          "args": [
-            "/quiet"
-          ],
-          "size": 5810176,
-          "sha256": "31ebe584598f9450d131c05a2e8d5d700658cc7067f40598c358d94db3d63a4b",
-          "drive": "1Ch4Te2UD7nnvpYOA48bJA1YnT88Z-D6W",
-          "notes": [
-            "풀기 단추 한 번으로 바로 풀기, 처음 화면에 최근 연 압축 파일",
-            "같은 이름일 때 크기·날짜 비교, 압축 암호는 두 번 넣어 확인",
-            "낮은 화면에서도 설정 창 단추가 보임, 창 크기·위치 기억"
-          ]
-        },
-        {
-          "version": "0.4.25",
-          "date": "2026-12-08",
-          "type": "exe",
-          "args": [
-            "/quiet"
-          ],
-          "size": 5793792,
-          "sha256": "24a4e625bd8b4a35f616eb6bf9026a4cea53de47b6c3c85e53794e34ac693b2b",
-          "drive": "1byL8_cXfwCMJz43NY1eGj4-b63DsvK-A",
-          "notes": [
-            "큰 암호 압축 파일도 적은 메모리로 풀기",
-            "작업 중 꺼지거나 이름이 '(2)'로 붙던 문제 등 오류 정리",
-            "압축 파일 안 같은 이름 파일도 모두 풀림"
-          ]
-        },
-        {
-          "version": "0.4.23",
-          "date": "2026-12-08",
-          "type": "exe",
-          "args": [
-            "/quiet"
-          ],
-          "size": 5771776,
-          "sha256": "28886f0da4860ea7faaf025df5174947b9d046b06eeff0fcaa1d4ac7bcfc0c32",
-          "drive": "1FgETEpShM7TypLvNOphkMdnwz7uGvQfZ",
-          "notes": [
-            "윈도 11 오른쪽 클릭 첫 화면에 깃털집 (설정 → 켜기, 관리자 승인 한 번)"
-          ]
-        },
-        {
-          "version": "0.4.20",
-          "date": "2026-12-07",
-          "type": "exe",
-          "args": [
-            "/quiet"
-          ],
-          "size": 5673984,
-          "sha256": "fa15fd49bfd3d16be1929fd47d7d5c4d2643d34d1a6fe473d88d06fcce634db0",
-          "drive": "1uDCRhM-gW4JW-jRVIQSmIYGkk9v8nSSc",
-          "notes": [
-            "압축 파일 안 그림 미리보기",
-            "망가진 ZIP 복구·백신 검사·해시 값 확인",
-            "자동 풀림 EXE 만들기"
-          ]
-        },
-        {
-          "version": "0.3.12",
-          "date": "2026-12-07",
-          "type": "exe",
-          "args": [
-            "/quiet"
-          ],
-          "size": 5406720,
-          "sha256": "88d18360a790bc6f2071bc9133f8de78207076d11136322667db4a6de2285181",
-          "drive": "1p6PpwIe44_eoiN8Wk8yYRt2-9bxh8SD1",
-          "notes": [
-            "알집 AZO 방식까지 EGG 모두 풀림"
-          ]
-        },
-        {
-          "version": "0.3.11",
-          "date": "2026-12-07",
-          "type": "exe",
-          "args": [
-            "/quiet"
-          ],
-          "size": 5398528,
-          "sha256": "b2c4b0cb11f178b7d0105d8c34bd10747dd98795dcb63a58d46b3ed9325acfe4",
-          "drive": "1Q8RZvLEwufn8Oq8YguejiOTrXVyWynr2",
-          "notes": [
-            "나눠 압축(10MB·25MB 등 메일 첨부 크기)",
-            "낮은 화면에서도 창이 잘리지 않음"
-          ]
-        },
-        {
-          "version": "0.3.9",
-          "date": "2026-12-07",
-          "type": "exe",
-          "args": [
-            "/quiet"
-          ],
-          "size": 5398528,
-          "sha256": "d86fff0176df01c9d5532c1e3c51528b4ffa35be0677131f3303c5bd8ddc46fd",
-          "drive": "19QB84y8NfJNRyTmCwEnEIr-8Fc4Q4kmf",
-          "notes": [
-            "첫 공개: ZIP·7Z·RAR·EGG·ALZ 풀기",
-            "탐색기 오른쪽 클릭 압축·풀기",
-            "암호 기억·ZIP으로 바꾸기"
-          ]
-        }
-      ]
+     "version": "0.3.0",
+     "date": "2026-12-07",
+     "type": "nsis",
+     "args": [
+      "/P",
+      "/R"
+     ],
+     "size": 2712466,
+     "sha256": "44e741a8ab24ad657e735ac197785307343a0e23c99114cf9514dee5989f501c",
+     "drive": "1kf-mXvvhqPTfUKqqHZ6IPfV7t0i4U46G",
+     "notes": [
+      "설치된 프로그램 바로 실행",
+      "켜져 있는 프로그램은 닫은 뒤 업데이트",
+      "받기 취소·드라이브에서 직접 받기",
+      "런처 자동 업데이트·작업 기록"
+     ]
     },
     {
-      "id": "feather-pdf",
-      "name": "깃털 PDF",
-      "icon": "📄",
-      "img": "icons/pdf.webp",
-      "desc": "가볍게 열리는 PDF 뷰어·편집기",
-      "features": [
-        "보기는 빠르게, 편집은 필요할 때만",
-        "형광펜·모자이크·글자 편집",
-        "쪽 추가·삭제·순서 바꾸기"
-      ],
-      "detect": {
-        "names": [
-          "깃털 PDF",
-          "FeatherPDF",
-          "Feather PDF"
-        ],
-        "exe": "%LOCALAPPDATA%\\Programs\\FeatherPDF\\FeatherPDF.exe",
-        "regVersion": "HKCU\\Software\\FeatherPDF\\Install|Version"
-      },
-      "versions": [
-        {
-          "version": "0.4.4",
-          "date": "2026-12-08",
-          "type": "msi",
-          "args": [
-            "/passive",
-            "/norestart"
-          ],
-          "size": 29748224,
-          "sha256": "f9f28a92d45e21ac71d24a0d6a3c8ba82aa31e9ec4c09386f6279b5da97abf7f",
-          "drive": "1KdmW_MsCPIHZvOQ9CvcUwGVmaH7A44s8",
-          "notes": [
-            "모자이크 가장자리 깔끔하게",
-            "좁은 창 도구 배치 손질",
-            "전체 점검 오류 수정"
-          ]
-        },
-        {
-          "version": "0.4.3",
-          "date": "2026-12-08",
-          "type": "msi",
-          "args": [
-            "/passive",
-            "/norestart"
-          ],
-          "size": 29751808,
-          "sha256": "2a04ad4580903f8e7a8057acb64bf3d790e98ba856b43f47d17aeb538b46a47b",
-          "drive": "1tbl7A5QOUtLs9wVn79ajARlNYC2wobRe",
-          "notes": [
-            "모자이크 세기 조절",
-            "글자 골라 바로 모자이크"
-          ]
-        },
-        {
-          "version": "0.4.2",
-          "date": "2026-12-07",
-          "type": "msi",
-          "args": [
-            "/passive",
-            "/norestart"
-          ],
-          "size": 29745664,
-          "sha256": "4f7f50683c14e3877d070479046da73a1c5a50aae80c08efcc78c5b6b9a14bb4",
-          "drive": "1opj5v3c40nfmIk47smVhZs4bUJi9Y_Fy"
-        },
-        {
-          "version": "0.4.1",
-          "date": "2026-12-07",
-          "type": "msi",
-          "args": [
-            "/passive",
-            "/norestart"
-          ],
-          "size": 29447680,
-          "sha256": "c99fe985a290b11ab559811f286b6168f2e86a95c6e32889bfdc318b4902cf5e",
-          "drive": "1c3UCTblulhakovsWFmiXMg-amj5GqiGf"
-        },
-        {
-          "version": "0.4.0",
-          "date": "2026-12-07",
-          "type": "msi",
-          "args": [
-            "/passive",
-            "/norestart"
-          ],
-          "size": 29445120,
-          "sha256": "1c98fe5df6cb2eda6a0d5db853638e4c90f1873f337b1b42163c6107e0169130",
-          "drive": "1hcv2pMq2Z_LHAQ1vwcof7bqrH56Q-652"
-        }
-      ]
+     "version": "0.2.0",
+     "date": "2026-12-07",
+     "type": "nsis",
+     "args": [
+      "/P",
+      "/R"
+     ],
+     "size": 2688710,
+     "sha256": "c468c1aace19ad160b6cf178bf4cb1571c7096d60fafdb6d2e1b1c6b878888af",
+     "drive": "1gb9IWipYE2NyRik-LlSMLK3eLZno3h_h",
+     "notes": [
+      "알림 영역 상주·윈도 시작 시 자동 실행",
+      "1시간마다 새 버전 확인·윈도 알림",
+      "런처 무인 업데이트 후 자동 재실행"
+     ]
     },
     {
-      "id": "feather-calendar",
-      "name": "깃털 캘린더",
-      "icon": "🗓️",
-      "img": "icons/calendar.webp",
-      "desc": "바탕 화면에 붙어 있는 업무 달력",
-      "features": [
-        "일정·할 일·메모를 달력 한 장에",
-        "한 줄로 빠르게 입력",
-        "마감 알림·PC 여러 대 동기화"
-      ],
-      "detect": {
-        "names": [
-          "깃털 캘린더",
-          "FeatherCalendar"
-        ],
-        "exe": "%LOCALAPPDATA%\\Programs\\FeatherCalendar\\FeatherCalendar.exe"
-      },
-      "versions": [
-        {
-          "version": "0.2.7",
-          "date": "2026-12-08",
-          "type": "msi",
-          "args": [
-            "/passive",
-            "/norestart"
-          ],
-          "size": 60981248,
-          "sha256": "ea0c20944921f69144dd7fabe925f70643e6c391b96a1e1fee770df26c56b6c3",
-          "drive": "1aFgRrODw9d0ZMkd7XewRmihwV2h7NElt",
-          "notes": [
-            "없는 날짜·시각(매월 0일, 13월 등)을 써도 멈추지 않게",
-            "구글 반복 일정의 끝나는 날을 정확하게",
-            "구글 로그인이 풀려도 저절로 다시 이어짐"
-          ]
-        },
-        {
-          "version": "0.2.6",
-          "date": "2026-12-08",
-          "type": "msi",
-          "args": [
-            "/passive",
-            "/norestart"
-          ],
-          "size": 60973056,
-          "sha256": "a6870423fcf1791070c18304dc04169b43d7c60fc02895070edcc51fcaaab594",
-          "drive": "1L2aB7X5MULrqLsxzs0MXAVxxoC5STq6M",
-          "notes": [
-            "구글 캘린더 연결 바로 사용 (설정 › 구글 캘린더 › 구글 계정 연결하기)",
-            "첫 연결 때 '확인되지 않은 앱' 화면이 뜨면 [고급] → [깃털x(으)로 이동]"
-          ]
-        },
-        {
-          "version": "0.2.3",
-          "date": "2026-12-08",
-          "type": "msi",
-          "args": [
-            "/passive",
-            "/norestart"
-          ],
-          "size": 60968960,
-          "sha256": "bb062267d2e393ad1974112f77f5a4deb3c64cf8e1ba96d3880031b10335c0aa",
-          "drive": "1SkbL8frxYDudD9FxpSHSJSG1WvPzvPbx",
-          "notes": [
-            "쓰던 일정 자동 보관",
-            "오류 수정"
-          ]
-        },
-        {
-          "version": "0.2.0",
-          "date": "2026-12-07",
-          "type": "msi",
-          "args": [
-            "/passive",
-            "/norestart"
-          ],
-          "size": 60919808,
-          "sha256": "e44112933d8803e4402b53f0c98e098c62f01b366a88e0e9a85500a2ce1f3aa1",
-          "drive": "1xx-nBbU95LI_i7MullS02xszxccMMmA-",
-          "notes": [
-            "새 디자인"
-          ]
-        },
-        {
-          "version": "0.1.10",
-          "date": "2026-12-07",
-          "type": "msi",
-          "args": [
-            "/passive",
-            "/norestart"
-          ],
-          "size": 60510208,
-          "sha256": "b2aa812b37354887079fe49d54771eb978fb0d7e4e7457fd2252db1114224ade",
-          "drive": "1OVa5PGrUOSu6-YqWzSdT2w4XSuvPdJIN"
-        },
-        {
-          "version": "0.1.9",
-          "date": "2026-12-07",
-          "type": "msi",
-          "args": [
-            "/passive",
-            "/norestart"
-          ],
-          "size": 60547072,
-          "sha256": "3ffe8b26195735c5b602ffe43a7eef9f023ae33f5af00a208af32c07656e6096",
-          "drive": "1vJqhAJL-tRDVp-N3HPj_kbHWTZm3eziJ",
-          "notes": [
-            "껐다 켜면 설정이 사라지던 문제 수정",
-            "반복 일정·할 일 수정 때 요일·알림이 사라지던 문제 수정",
-            "구글에 못 올린 일정은 '내 일정'으로 보관"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "feather-capture",
-      "name": "깃털 캡처",
-      "icon": "📸",
-      "img": "icons/capture.webp",
-      "desc": "찍는 즉시 저장되는 화면 캡처",
-      "features": [
-        "PrtScn 한 번에 영역·창·스크롤",
-        "캡처 속 글자로 다시 찾기",
-        "주민·계좌번호 가림"
-      ],
-      "detect": {
-        "names": [
-          "깃털 캡처",
-          "FeatherCapture"
-        ],
-        "exe": "%LOCALAPPDATA%\\Programs\\FeatherCapture\\FeatherCapture.exe"
-      },
-      "versions": [
-        {
-          "version": "0.1.7",
-          "date": "2026-12-08",
-          "type": "exe",
-          "args": [
-            "/quiet"
-          ],
-          "size": 5396992,
-          "sha256": "083035882cd49a85307aa1dea5c84555e25bd3431fa12241128c5cfce45e376d",
-          "drive": "1hBWjeTYeu8F0zgDt-eWx-hqYybsBIOwC",
-          "notes": [
-            "저장할 때 파일 이름 끝에 (2)가 붙던 문제 고침",
-            "깃털파인더 연동 점검"
-          ]
-        },
-        {
-          "version": "0.1.5",
-          "date": "2026-12-08",
-          "type": "exe",
-          "args": [
-            "/quiet"
-          ],
-          "size": 5392896,
-          "sha256": "05f85b58b1efdaa99ce82bc55ddda85ee068ec432bc3a1b74b115edfe03304bc",
-          "drive": "1uRENvAbiFYV3wKigA1ISYwtCkQG5L1EO",
-          "notes": [
-            "깃털파인더에서 캡처 찾기 개선"
-          ]
-        },
-        {
-          "version": "0.1.4",
-          "date": "2026-12-07",
-          "type": "exe",
-          "args": [
-            "/quiet"
-          ],
-          "size": 5396992,
-          "sha256": "ffc1c2a3b62a8baefb7e67c28405b0b33be5d293a67653c2e4bc3308da51e149",
-          "drive": "1JNKVhB5BV5G9JIMkwsFciJmn80UZ6NgB",
-          "notes": [
-            "첫 시험판",
-            "영역·스크롤·단계 캡처, 그림 속 글자 검색"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "feather-explorer",
-      "name": "깃털 탐색기",
-      "icon": "🗂️",
-      "img": "icons/explorer.webp",
-      "desc": "탭으로 여러 폴더를 한 창에서",
-      "features": [
-        "익숙한 윈도 탐색기 배치 그대로",
-        "Space로 빠른 미리보기",
-        "작업을 취소해도 파일은 안전"
-      ],
-      "detect": {
-        "names": [
-          "깃털 탐색기",
-          "FeatherExplorer",
-          "Feather Explorer"
-        ],
-        "exe": "%LOCALAPPDATA%\\Programs\\FeatherExplorer\\FeatherExplorer.exe"
-      },
-      "versions": [
-        {
-          "version": "0.2.21",
-          "date": "2026-12-07",
-          "type": "exe",
-          "args": [
-            "/quiet"
-          ],
-          "size": 4439040,
-          "sha256": "787923198237b3059fb85702a8147a5eaef26757c067a44c12f4cfcca67ce31f",
-          "drive": "1ri-jTmUfH4eWDFl_nzUUH0zqPmmtoKAa",
-          "notes": [
-            "퀵메뉴에서 바로 압축·풀기"
-          ]
-        },
-        {
-          "version": "0.2.20",
-          "date": "2026-12-07",
-          "type": "exe",
-          "args": [
-            "/quiet"
-          ],
-          "size": 4439040,
-          "sha256": "272016bbce25bc1ffd8673c48a552a6bd671d6c1f5a9d7276342d39a1b634b93",
-          "drive": "1KWlF4cBjX6kdCUsOny4grOBCUL_ISIY0",
-          "notes": [
-            "윈도 탐색기와 같은 배치"
-          ]
-        },
-        {
-          "version": "0.2.16",
-          "date": "2026-12-07",
-          "type": "exe",
-          "args": [
-            "/quiet"
-          ],
-          "size": 4411904,
-          "sha256": "87a23b5307decfcd3a267f58b7e297408a5779f60e3df3bdb41183dff6bd8ee6",
-          "drive": "1hCtEraQfD6dmHbrrNaXMfh1fEOpQoyWh",
-          "notes": [
-            "빠른 미리보기",
-            "퀵메뉴",
-            "눌러서 되돌리기"
-          ]
-        },
-        {
-          "version": "0.2.13",
-          "date": "2026-12-07",
-          "type": "exe",
-          "args": [
-            "/quiet"
-          ],
-          "size": 4399616,
-          "sha256": "4741a5b19237b95e05af3be2d6aa72014660ece29f4413a0611ec361ea346183",
-          "drive": "16rkAsoHTXobifqPNoKli6IaQzte8wMq3"
-        },
-        {
-          "version": "0.2.11",
-          "date": "2026-12-07",
-          "type": "exe",
-          "args": [
-            "/quiet"
-          ],
-          "size": 4308480,
-          "sha256": "e6e6163f3b241bfd829819612436fdf486ae2266cc7c74a9a329498654bfdf90",
-          "drive": "1nl_trnB-89VBKBh408jETpz6ZKxJQF3n"
-        },
-        {
-          "version": "0.2.8",
-          "date": "2026-12-07",
-          "type": "exe",
-          "args": [
-            "/quiet"
-          ],
-          "size": 4286464,
-          "sha256": "37d681036e7a5dab8fa208a770bfaae196385b5ceeffe9af17a3b9cf2948f739",
-          "drive": "1aEJlzkaEZ5p-PiVW-IQfo4aEBQ2K_fZ-"
-        },
-        {
-          "version": "0.2.7",
-          "date": "2026-12-07",
-          "type": "exe",
-          "args": [
-            "/quiet"
-          ],
-          "size": 4264448,
-          "sha256": "c835f13dd79572a6852d3e23117588832cc63748a85700ab2cdae34f7761bfd4",
-          "drive": "1BWUYIgZPWbaSEduGfCH5i_qGf4SuArBd"
-        },
-        {
-          "version": "0.1.5",
-          "date": "2026-12-07",
-          "type": "msi",
-          "args": [
-            "/passive",
-            "/norestart"
-          ],
-          "size": 3072000,
-          "sha256": "b3bc4618ef6eb0d88130d258bc7be003f43c5759f0175a47445d26dbc1323468",
-          "drive": "11Dh-fir_toWNWxsdFhOA-D8go2wrG2w-"
-        }
-      ]
-    },
-    {
-      "id": "feather-find",
-      "name": "깃털파인더",
-      "icon": "🔍",
-      "img": "icons/find.webp",
-      "desc": "치는 대로 바로 찾는 PC 검색기",
-      "features": [
-        "파일 이름 검색 순식간에",
-        "문서·캡처 속 글자까지",
-        "클라우드 드라이브도 검색"
-      ],
-      "detect": {
-        "names": [
-          "깃털파인더",
-          "깃털 찾기",
-          "FeatherFind"
-        ],
-        "exe": "%LOCALAPPDATA%\\Programs\\FeatherFind\\FeatherFind.exe",
-        "regVersion": "HKCU\\Software\\FeatherFind|Version"
-      },
-      "versions": [
-        {
-          "version": "0.3.5",
-          "date": "2026-12-09",
-          "type": "msi",
-          "args": [
-            "/passive",
-            "/norestart"
-          ],
-          "size": 5615616,
-          "sha256": "fba6b6133d6184adf470866b8d87d5bd5f1d7c7b705a4cc93385d3683ea28f5e",
-          "drive": "1kZBo6DIc9Our6YW4j4Xk1z6soenbmOcM",
-          "notes": [
-            "작은 캡처도 그림 속 글자로 찾음, 형광펜은 맞은 글자만큼",
-            "OpenGL이 없는 PC에서도 창이 뜸"
-          ]
-        },
-        {
-          "version": "0.3.3",
-          "date": "2026-12-08",
-          "type": "msi",
-          "args": [
-            "/passive",
-            "/norestart"
-          ],
-          "size": 5582848,
-          "sha256": "7f25b0357f8ffe8bcdb91f5b91a175d1c686651701bb6fb630a878fc8813a064",
-          "drive": "1faxqb39erNenkd7G935P1pEfui4DS8YQ",
-          "notes": [
-            "작은 캡처도 그림 속 글자로 찾음, 형광펜은 맞은 글자만큼",
-            "OpenGL이 없는 PC에서도 창이 뜸"
-          ]
-        },
-        {
-          "version": "0.3.1",
-          "date": "2026-12-08",
-          "type": "msi",
-          "args": [
-            "/passive",
-            "/norestart"
-          ],
-          "size": 4730880,
-          "sha256": "0a3a2319dca05a458185f9b69be3bd9393436031f111780123cad4777ca4cea2",
-          "drive": "1zwCO9T31mOiV1CzTGTtymrXkuYlvsoff",
-          "notes": [
-            "깃털 캡처에서 읽은 글자 바로 검색",
-            "같은 파일의 내용 결과는 한 줄로 정리"
-          ]
-        },
-        {
-          "version": "0.3.0",
-          "date": "2026-12-08",
-          "type": "msi",
-          "args": [
-            "/passive",
-            "/norestart"
-          ],
-          "size": 4726784,
-          "sha256": "4a01d4562b5b7637ed46e0830d270dfeff99e5afb2cc946be822674050453c13",
-          "drive": "1dOeM_bFx7vcTfnazG0H51VPeMqasYxbP",
-          "notes": [
-            "검색 더 빠르게",
-            "미리 보기 창 추가"
-          ]
-        },
-        {
-          "version": "0.2.2",
-          "date": "2026-12-08",
-          "type": "msi",
-          "args": [
-            "/passive",
-            "/norestart"
-          ],
-          "size": 4677632,
-          "sha256": "43daa76c6fa9b5202b7865fce390f17f9bd3475268ccd6b3efa796d5d960a78b",
-          "drive": "1Ec6q0WMfvh9tm1TgHCrtH0W14HUyQz_G",
-          "notes": [
-            "그림 속 글자로 찾은 결과에 작은 그림을 띄우고 검색어 자리에 형광펜",
-            "마우스를 올리면 그림 전체와 깃털 캡처 정보(앱·창 제목·주소·찍은 때)"
-          ]
-        },
-        {
-          "version": "0.2.1",
-          "date": "2026-12-08",
-          "type": "msi",
-          "args": [
-            "/passive",
-            "/norestart"
-          ],
-          "size": 4448256,
-          "sha256": "9138894a99794d719cd298ba3f67322fc87c43907634fe8a7aee2a997805b52a",
-          "drive": "1eldd9ovtpx-3GBUPXkMznkzlWgsSIzAU",
-          "notes": [
-            "이름을 '깃털 찾기' → '깃털파인더'로 바꿈 (설정·색인은 그대로 이어짐)"
-          ]
-        },
-        {
-          "version": "0.2.0",
-          "date": "2026-12-08",
-          "type": "msi",
-          "args": [
-            "/passive",
-            "/norestart"
-          ],
-          "size": 4448256,
-          "sha256": "7108e25c727512dc8b23cd0fc0012d73f738b19e9a042fec975428c6e513423c",
-          "drive": "1WBeA4rpFRKQvflE4t6eAkeCkE4YWTX_P",
-          "notes": [
-            "캡처·사진·스캔 PDF 속 글자도 찾음 (윈도 내장 글자 판독)",
-            "고속 색인: 관리자 승인 한 번이면 수십만 개 파일도 몇 초 만에, 꺼 둔 동안 바뀐 것도 바로 반영",
-            "깃털 탐색기 검색 상자에서 PC 전체 검색 (깃털 탐색기 새 판과 함께)"
-          ]
-        },
-        {
-          "version": "0.1.1",
-          "date": "2026-12-07",
-          "type": "msi",
-          "args": [
-            "/passive",
-            "/norestart"
-          ],
-          "size": 4358144,
-          "sha256": "f773bd0ccd3fec019de1b3290dd85d1f1a85ca8e93b9b7b61791bab6593987d3",
-          "drive": "1y22mXFOFjx4MFAg7xorzKQFmLh83mS_4",
-          "notes": [
-            "설치 후 앱 및 기능·시작 메뉴의 한글 이름이 깨지던 문제 고침",
-            "설치 파일 크기 5.6MB → 4.4MB"
-          ]
-        },
-        {
-          "version": "0.1.0",
-          "date": "2026-12-07",
-          "type": "msi",
-          "args": [
-            "/passive",
-            "/norestart"
-          ],
-          "size": 5591552,
-          "sha256": "f75b88b622ff0e5dbf3ef447caf239f24266391b20193ca59535a60d4343e993",
-          "drive": "1TRtAqoRXH8NxFB4sMA_XKSXk-0ofTJEa",
-          "notes": [
-            "첫 시험판"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "feather-browser",
-      "name": "깃털 브라우저",
-      "icon": "🌐",
-      "img": "icons/browser.webp",
-      "desc": "가볍고 빠른 업무용 브라우저",
-      "features": [
-        "광고·추적 차단",
-        "우클릭 막힌 사이트도 복사",
-        "주소창 자동 완성"
-      ],
-      "detect": {
-        "names": [
-          "깃털 브라우저",
-          "FeatherBrowser",
-          "Feather Browser"
-        ],
-        "exe": "%LOCALAPPDATA%\\Programs\\FeatherBrowser\\FeatherBrowser.exe"
-      },
-      "versions": [
-        {
-          "version": "0.11.7",
-          "date": "2026-11-27",
-          "type": "exe",
-          "args": [
-            "--quiet"
-          ],
-          "size": 6960335,
-          "sha256": "a497ed392a4b32c2129e762d83493f71c503414703d6681a6877d3167c6f874f",
-          "drive": "1aBWE1h3ZjReBvw-DSFsyzGJHq1AmS1Dw"
-        },
-        {
-          "version": "0.11.6",
-          "date": "2026-11-27",
-          "type": "exe",
-          "args": [
-            "--quiet"
-          ],
-          "size": 6946991,
-          "sha256": "03f6ef3c3171d338f20cc76518538a14bd8b1c4119306c22700b5b3cd1e81c9d",
-          "drive": "1Y_ZlB4SeR1USBqGmC2jc5LGs9Um9GzM8"
-        },
-        {
-          "version": "0.11.5",
-          "date": "2026-11-25",
-          "type": "exe",
-          "args": [
-            "--quiet"
-          ],
-          "size": 6944172,
-          "sha256": "bf4fce59c2e0f3700d393d7b56489e059909493cf0a407198cf2ff23679ecf05",
-          "drive": "1noj_8H1knmqEJQqnaDJNLNQ4RfWKizwb"
-        },
-        {
-          "version": "0.11.4",
-          "date": "2026-11-25",
-          "type": "exe",
-          "args": [
-            "--quiet"
-          ],
-          "size": 6940207,
-          "sha256": "c8211b66bd69d3e4803283436dc0fdc8ee7539adb4666a572f4f983276b85677",
-          "drive": "1WpOrvxKFTYf0u4CqY45z0BAAtI47oTgI"
-        },
-        {
-          "version": "0.11.3",
-          "date": "2026-11-25",
-          "type": "exe",
-          "args": [
-            "--quiet"
-          ],
-          "size": 6932901,
-          "sha256": "eeb54cd43cba303419178537ea59fa87a5b0430387800dc32cb7be49c4bd6d12",
-          "drive": "1fRBMCbpt050IVDB5XB48W4fowu7XxW3a"
-        },
-        {
-          "version": "0.11.2",
-          "date": "2026-11-25",
-          "type": "exe",
-          "args": [
-            "--quiet"
-          ],
-          "size": 6931203,
-          "sha256": "607e85e53da56d93bf9e0c620dce12c1424156ab836d3ee73c19209afbe1eacd",
-          "drive": "1KdKU_UdZwsSYbBr6nvFX18h6R1yo3blp"
-        },
-        {
-          "version": "0.11.1",
-          "date": "2026-11-25",
-          "type": "exe",
-          "args": [
-            "--quiet"
-          ],
-          "size": 6931394,
-          "sha256": "5ba225d93f8d49706bea79c8dc6e20a56159c76853163c6585a8073641cd162b",
-          "drive": "1sVgBxQT3XxDl0eiobLjvjdHHtndo-2kz"
-        },
-        {
-          "version": "0.11.0",
-          "date": "2026-11-25",
-          "type": "exe",
-          "args": [
-            "--quiet"
-          ],
-          "size": 6927475,
-          "sha256": "dfe32596edb00562645b643e6b09e8304c11d9066920c504b65e50c5d6fe11b9",
-          "drive": "1VDgRFr3VUL1qrIEYRPhoVfpIFGCMTHRn"
-        },
-        {
-          "version": "0.10.5",
-          "date": "2026-11-25",
-          "type": "msi",
-          "args": [
-            "/passive",
-            "/norestart"
-          ],
-          "size": 6644736,
-          "sha256": "7e82f1af8eaae0e0efcc050b96452c9ea645277fc4d1acb6c316ce1dca91680f",
-          "drive": "14KhpNLNTVSqqB8m3tZio7Vz1w-ItbtbF"
-        },
-        {
-          "version": "0.10.4",
-          "date": "2026-11-25",
-          "type": "msi",
-          "args": [
-            "/passive",
-            "/norestart"
-          ],
-          "size": 6639616,
-          "sha256": "c74368aea16614ee942981a0353a8a248ae9b847b53a76db6910a9ad51963f19",
-          "drive": "1wt3Vm1L-esQjKpaSJiht7QGT98tcM_HF"
-        },
-        {
-          "version": "0.10.3",
-          "date": "2026-11-25",
-          "type": "msi",
-          "args": [
-            "/passive",
-            "/norestart"
-          ],
-          "size": 6639616,
-          "sha256": "eebf5384c3f60ec9f6d2d095d4c4cdc74134522b4bfa45192b4adaa2e829f4ac",
-          "drive": "1gY3q9qWXrVrKXIE4KC5zbGnc8mp-FGJx"
-        },
-        {
-          "version": "0.10.2",
-          "date": "2026-11-25",
-          "type": "msi",
-          "args": [
-            "/passive",
-            "/norestart"
-          ],
-          "size": 6638592,
-          "sha256": "df93a286781a4b0b2dd7d78a9208112d018f1ba8abc17817977e0974550de143",
-          "drive": "1iJ9XMy_m1NxOuL3-wXcQopNtuqCNHy92"
-        },
-        {
-          "version": "0.10.1",
-          "date": "2026-11-25",
-          "type": "msi",
-          "args": [
-            "/passive",
-            "/norestart"
-          ],
-          "size": 6633984,
-          "sha256": "1db0d1a6cc9ee2d9910f67a0e95ace6a24fbff8ab84a11bd0fb53c6c8993c512",
-          "drive": "12VJcZ8FhkxUB_WTHKGpzFG4e-W-2Vvx8"
-        },
-        {
-          "version": "0.10.0",
-          "date": "2026-11-25",
-          "type": "msi",
-          "args": [
-            "/passive",
-            "/norestart"
-          ],
-          "size": 6587392,
-          "sha256": "4843d9603d787396ca570854c97d451aaf68805fb05c41e82b58dad856a62784",
-          "drive": "1ZF3SPmtoQMcLjvk6BRZvfZ8QOkuFvubY"
-        }
-      ]
-    },
-    {
-      "id": "feather-player",
-      "name": "깃털 플레이어",
-      "icon": "🎬",
-      "img": "icons/player.webp",
-      "desc": "광고 없는 가벼운 동영상 플레이어",
-      "features": [
-        "광고 없이 바로 재생",
-        "작은 용량·빠른 실행",
-        "밝은·어두운 화면 선택"
-      ],
-      "detect": {
-        "names": [
-          "깃털 플레이어",
-          "FeatherPlayer",
-          "Feather Player"
-        ],
-        "exe": "%LOCALAPPDATA%\\Programs\\FeatherPlayer\\FeatherPlayer.exe",
-        "regVersion": "HKCU\\Software\\FeatherPlayer|Version"
-      },
-      "versions": [
-        {
-          "version": "0.4.0",
-          "date": "2026-11-23",
-          "type": "msi",
-          "args": [
-            "/passive",
-            "/norestart"
-          ],
-          "size": 3419136,
-          "sha256": "2c7652e31647ee47534c63f83b912720b9cbbdba8ffb7d05f13d2b773cf8b28d",
-          "drive": "1FaZfx1bp2U_yNZG6lgcbly6YdjmiAvLH"
-        }
-      ]
-    },
-    {
-      "id": "feather-view",
-      "name": "깃털뷰",
-      "icon": "🖼️",
-      "img": "icons/view.webp",
-      "desc": "빠르게 넘어가는 이미지 뷰어",
-      "features": [
-        "다음 사진으로 바로 넘김",
-        "원본 화질 그대로",
-        "익숙한 단축키"
-      ],
-      "detect": {
-        "names": [
-          "깃털뷰",
-          "FeatherView",
-          "Feather View"
-        ],
-        "exe": "%LOCALAPPDATA%\\Programs\\FeatherView\\FeatherView.exe"
-      },
-      "versions": [
-        {
-          "version": "0.6.0",
-          "date": "2026-12-07",
-          "type": "msi",
-          "args": [
-            "/passive",
-            "/norestart"
-          ],
-          "size": 9566208,
-          "sha256": "9b70070de0a436e9f3f0aad6ae0d10c252bb5aa66fceca554321051b1d778ed4",
-          "drive": "1Zd0hor6Qe4-gKuYOdYBokZqwJPp02VYW"
-        }
-      ]
-    },
-    {
-      "id": "photo-resizer",
-      "name": "사진 크기 조절기",
-      "icon": "📷",
-      "img": "icons/photo-resizer.webp",
-      "desc": "사진 크기·용량을 간단히 줄이는 도구",
-      "features": [
-        "원하는 크기로 간단히 줄이기",
-        "메일·문서 첨부 전 용량 정리"
-      ],
-      "detect": {
-        "names": [
-          "사진 크기 조절기",
-          "PhotoResizer",
-          "Photo Resizer"
-        ],
-        "exe": "%LOCALAPPDATA%\\Programs\\PhotoResizer\\PhotoResizer.exe"
-      },
-      "versions": [
-        {
-          "version": "1.2.0",
-          "date": "2026-11-23",
-          "type": "nsis",
-          "args": [
-            "/S"
-          ],
-          "size": 106579596,
-          "sha256": "fa0b90539089049bad42bd24110ea02d2abfdf34b6cbd2ea798bd65cc54bad61",
-          "drive": "1khIpfZnYYw5nfggSRJm0IPL_X_2js8EA"
-        },
-        {
-          "version": "1.1.0",
-          "date": "2026-11-23",
-          "type": "nsis",
-          "args": [
-            "/S"
-          ],
-          "size": 106585588,
-          "sha256": "f5c3a37994d413ce4f3f05e117bdc284f82347508cc9da905070322550eafe0c",
-          "drive": "1I2bVvhhFfUtQu0z4DRbri0ms5tbtq1m7"
-        },
-        {
-          "version": "1.0.0",
-          "date": "2026-11-23",
-          "type": "nsis",
-          "args": [
-            "/S"
-          ],
-          "size": 106587723,
-          "sha256": "52e8ce3c402ff9e4034081964a87451603f7dc85ffb1daf5226535d816c97a83",
-          "drive": "1aQZ65XiHILKsEqYlhPlV-FjzQU5cuguC"
-        }
-      ]
+     "version": "0.1.0",
+     "date": "2026-12-07",
+     "type": "nsis",
+     "args": [],
+     "size": 2601791,
+     "sha256": "c87b720f34f35aee131d7f3a6fa3e833b20aba224a2e5a66f19d8cf8a58763f8",
+     "drive": "1YSIRBWAwuFof_LgylaC4x7ig7N4EdfrC"
     }
-  ]
+   ]
+  },
+  {
+   "id": "feather-zip",
+   "name": "깃털집",
+   "icon": "📦",
+   "img": "icons/zip.webp",
+   "desc": "빠르게 풀고 작게 묶는 압축 프로그램",
+   "features": [
+    "여러 코어로 빠르게 풀기",
+    "EGG·ALZ·RAR까지 한 번에",
+    "오른쪽 클릭으로 압축·풀기"
+   ],
+   "detect": {
+    "names": [
+     "깃털집",
+     "FeatherZip"
+    ],
+    "exe": "%LOCALAPPDATA%\\Programs\\FeatherZip\\FeatherZip.exe",
+    "regVersion": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\FeatherZip|DisplayVersion"
+   },
+   "versions": [
+    {
+     "version": "0.6.31",
+     "date": "2026-12-08",
+     "type": "exe",
+     "args": [
+      "/quiet"
+     ],
+     "size": 5816320,
+     "sha256": "721ff2b39b7d372588435eaa93cb25b8f23a21cbe99fce375a47e63eedc025ac",
+     "drive": "1v_CDu2Vn1NlR3oxkWAKhGDEZrjrZMIiQ",
+     "notes": [
+      "손상된 압축 파일을 열 때 꺼지던 문제 수정",
+      "손상된 파일이 메모리를 크게 쓰지 않게",
+      "안정성 점검·수정"
+     ]
+    },
+    {
+     "version": "0.6.30",
+     "date": "2026-12-08",
+     "type": "exe",
+     "args": [
+      "/quiet"
+     ],
+     "size": 5810176,
+     "sha256": "559ca8115a038e3f71e612236718c12457580b409a6729bf25a0ef1668853374",
+     "drive": "12tKMvYjRBmVFg2zQsbvXI7q20HyuHnLW",
+     "notes": [
+      "풀고 나면 탐색기에서 바로 보여 줌",
+      "큰 파일 풀기 더 빠르게"
+     ]
+    },
+    {
+     "version": "0.5.28",
+     "date": "2026-12-08",
+     "type": "exe",
+     "args": [
+      "/quiet"
+     ],
+     "size": 5810176,
+     "sha256": "31ebe584598f9450d131c05a2e8d5d700658cc7067f40598c358d94db3d63a4b",
+     "drive": "1Ch4Te2UD7nnvpYOA48bJA1YnT88Z-D6W",
+     "notes": [
+      "풀기 단추 한 번으로 바로 풀기, 처음 화면에 최근 연 압축 파일",
+      "같은 이름일 때 크기·날짜 비교, 압축 암호는 두 번 넣어 확인",
+      "낮은 화면에서도 설정 창 단추가 보임, 창 크기·위치 기억"
+     ]
+    },
+    {
+     "version": "0.4.25",
+     "date": "2026-12-08",
+     "type": "exe",
+     "args": [
+      "/quiet"
+     ],
+     "size": 5793792,
+     "sha256": "24a4e625bd8b4a35f616eb6bf9026a4cea53de47b6c3c85e53794e34ac693b2b",
+     "drive": "1byL8_cXfwCMJz43NY1eGj4-b63DsvK-A",
+     "notes": [
+      "큰 암호 압축 파일도 적은 메모리로 풀기",
+      "작업 중 꺼지거나 이름이 '(2)'로 붙던 문제 등 오류 정리",
+      "압축 파일 안 같은 이름 파일도 모두 풀림"
+     ]
+    },
+    {
+     "version": "0.4.23",
+     "date": "2026-12-08",
+     "type": "exe",
+     "args": [
+      "/quiet"
+     ],
+     "size": 5771776,
+     "sha256": "28886f0da4860ea7faaf025df5174947b9d046b06eeff0fcaa1d4ac7bcfc0c32",
+     "drive": "1FgETEpShM7TypLvNOphkMdnwz7uGvQfZ",
+     "notes": [
+      "윈도 11 오른쪽 클릭 첫 화면에 깃털집 (설정 → 켜기, 관리자 승인 한 번)"
+     ]
+    },
+    {
+     "version": "0.4.20",
+     "date": "2026-12-07",
+     "type": "exe",
+     "args": [
+      "/quiet"
+     ],
+     "size": 5673984,
+     "sha256": "fa15fd49bfd3d16be1929fd47d7d5c4d2643d34d1a6fe473d88d06fcce634db0",
+     "drive": "1uDCRhM-gW4JW-jRVIQSmIYGkk9v8nSSc",
+     "notes": [
+      "압축 파일 안 그림 미리보기",
+      "망가진 ZIP 복구·백신 검사·해시 값 확인",
+      "자동 풀림 EXE 만들기"
+     ]
+    },
+    {
+     "version": "0.3.12",
+     "date": "2026-12-07",
+     "type": "exe",
+     "args": [
+      "/quiet"
+     ],
+     "size": 5406720,
+     "sha256": "88d18360a790bc6f2071bc9133f8de78207076d11136322667db4a6de2285181",
+     "drive": "1p6PpwIe44_eoiN8Wk8yYRt2-9bxh8SD1",
+     "notes": [
+      "알집 AZO 방식까지 EGG 모두 풀림"
+     ]
+    },
+    {
+     "version": "0.3.11",
+     "date": "2026-12-07",
+     "type": "exe",
+     "args": [
+      "/quiet"
+     ],
+     "size": 5398528,
+     "sha256": "b2c4b0cb11f178b7d0105d8c34bd10747dd98795dcb63a58d46b3ed9325acfe4",
+     "drive": "1Q8RZvLEwufn8Oq8YguejiOTrXVyWynr2",
+     "notes": [
+      "나눠 압축(10MB·25MB 등 메일 첨부 크기)",
+      "낮은 화면에서도 창이 잘리지 않음"
+     ]
+    },
+    {
+     "version": "0.3.9",
+     "date": "2026-12-07",
+     "type": "exe",
+     "args": [
+      "/quiet"
+     ],
+     "size": 5398528,
+     "sha256": "d86fff0176df01c9d5532c1e3c51528b4ffa35be0677131f3303c5bd8ddc46fd",
+     "drive": "19QB84y8NfJNRyTmCwEnEIr-8Fc4Q4kmf",
+     "notes": [
+      "첫 공개: ZIP·7Z·RAR·EGG·ALZ 풀기",
+      "탐색기 오른쪽 클릭 압축·풀기",
+      "암호 기억·ZIP으로 바꾸기"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "feather-pdf",
+   "name": "깃털 PDF",
+   "icon": "📄",
+   "img": "icons/pdf.webp",
+   "desc": "가볍게 열리는 PDF 뷰어·편집기",
+   "features": [
+    "보기는 빠르게, 편집은 필요할 때만",
+    "형광펜·모자이크·글자 편집",
+    "쪽 추가·삭제·순서 바꾸기"
+   ],
+   "detect": {
+    "names": [
+     "깃털 PDF",
+     "FeatherPDF",
+     "Feather PDF"
+    ],
+    "exe": "%LOCALAPPDATA%\\Programs\\FeatherPDF\\FeatherPDF.exe",
+    "regVersion": "HKCU\\Software\\FeatherPDF\\Install|Version"
+   },
+   "versions": [
+    {
+     "version": "0.4.4",
+     "date": "2026-12-08",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 29748224,
+     "sha256": "f9f28a92d45e21ac71d24a0d6a3c8ba82aa31e9ec4c09386f6279b5da97abf7f",
+     "drive": "1KdmW_MsCPIHZvOQ9CvcUwGVmaH7A44s8",
+     "notes": [
+      "모자이크 가장자리 깔끔하게",
+      "좁은 창 도구 배치 손질",
+      "전체 점검 오류 수정"
+     ]
+    },
+    {
+     "version": "0.4.3",
+     "date": "2026-12-08",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 29751808,
+     "sha256": "2a04ad4580903f8e7a8057acb64bf3d790e98ba856b43f47d17aeb538b46a47b",
+     "drive": "1tbl7A5QOUtLs9wVn79ajARlNYC2wobRe",
+     "notes": [
+      "모자이크 세기 조절",
+      "글자 골라 바로 모자이크"
+     ]
+    },
+    {
+     "version": "0.4.2",
+     "date": "2026-12-07",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 29745664,
+     "sha256": "4f7f50683c14e3877d070479046da73a1c5a50aae80c08efcc78c5b6b9a14bb4",
+     "drive": "1opj5v3c40nfmIk47smVhZs4bUJi9Y_Fy"
+    },
+    {
+     "version": "0.4.1",
+     "date": "2026-12-07",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 29447680,
+     "sha256": "c99fe985a290b11ab559811f286b6168f2e86a95c6e32889bfdc318b4902cf5e",
+     "drive": "1c3UCTblulhakovsWFmiXMg-amj5GqiGf"
+    },
+    {
+     "version": "0.4.0",
+     "date": "2026-12-07",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 29445120,
+     "sha256": "1c98fe5df6cb2eda6a0d5db853638e4c90f1873f337b1b42163c6107e0169130",
+     "drive": "1hcv2pMq2Z_LHAQ1vwcof7bqrH56Q-652"
+    }
+   ]
+  },
+  {
+   "id": "feather-calendar",
+   "name": "깃털 캘린더",
+   "icon": "🗓️",
+   "img": "icons/calendar.webp",
+   "desc": "바탕 화면에 붙어 있는 업무 달력",
+   "features": [
+    "일정·할 일·메모를 달력 한 장에",
+    "한 줄로 빠르게 입력",
+    "마감 알림·PC 여러 대 동기화"
+   ],
+   "detect": {
+    "names": [
+     "깃털 캘린더",
+     "FeatherCalendar"
+    ],
+    "exe": "%LOCALAPPDATA%\\Programs\\FeatherCalendar\\FeatherCalendar.exe"
+   },
+   "versions": [
+    {
+     "version": "0.2.7",
+     "date": "2026-12-08",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 60981248,
+     "sha256": "ea0c20944921f69144dd7fabe925f70643e6c391b96a1e1fee770df26c56b6c3",
+     "drive": "1aFgRrODw9d0ZMkd7XewRmihwV2h7NElt",
+     "notes": [
+      "없는 날짜·시각(매월 0일, 13월 등)을 써도 멈추지 않게",
+      "구글 반복 일정의 끝나는 날을 정확하게",
+      "구글 로그인이 풀려도 저절로 다시 이어짐"
+     ]
+    },
+    {
+     "version": "0.2.6",
+     "date": "2026-12-08",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 60973056,
+     "sha256": "a6870423fcf1791070c18304dc04169b43d7c60fc02895070edcc51fcaaab594",
+     "drive": "1L2aB7X5MULrqLsxzs0MXAVxxoC5STq6M",
+     "notes": [
+      "구글 캘린더 연결 바로 사용 (설정 › 구글 캘린더 › 구글 계정 연결하기)",
+      "첫 연결 때 '확인되지 않은 앱' 화면이 뜨면 [고급] → [깃털x(으)로 이동]"
+     ]
+    },
+    {
+     "version": "0.2.3",
+     "date": "2026-12-08",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 60968960,
+     "sha256": "bb062267d2e393ad1974112f77f5a4deb3c64cf8e1ba96d3880031b10335c0aa",
+     "drive": "1SkbL8frxYDudD9FxpSHSJSG1WvPzvPbx",
+     "notes": [
+      "쓰던 일정 자동 보관",
+      "오류 수정"
+     ]
+    },
+    {
+     "version": "0.2.0",
+     "date": "2026-12-07",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 60919808,
+     "sha256": "e44112933d8803e4402b53f0c98e098c62f01b366a88e0e9a85500a2ce1f3aa1",
+     "drive": "1xx-nBbU95LI_i7MullS02xszxccMMmA-",
+     "notes": [
+      "새 디자인"
+     ]
+    },
+    {
+     "version": "0.1.10",
+     "date": "2026-12-07",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 60510208,
+     "sha256": "b2aa812b37354887079fe49d54771eb978fb0d7e4e7457fd2252db1114224ade",
+     "drive": "1OVa5PGrUOSu6-YqWzSdT2w4XSuvPdJIN"
+    },
+    {
+     "version": "0.1.9",
+     "date": "2026-12-07",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 60547072,
+     "sha256": "3ffe8b26195735c5b602ffe43a7eef9f023ae33f5af00a208af32c07656e6096",
+     "drive": "1vJqhAJL-tRDVp-N3HPj_kbHWTZm3eziJ",
+     "notes": [
+      "껐다 켜면 설정이 사라지던 문제 수정",
+      "반복 일정·할 일 수정 때 요일·알림이 사라지던 문제 수정",
+      "구글에 못 올린 일정은 '내 일정'으로 보관"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "feather-capture",
+   "name": "깃털 캡처",
+   "icon": "📸",
+   "img": "icons/capture.webp",
+   "desc": "찍는 즉시 저장되는 화면 캡처",
+   "features": [
+    "PrtScn 한 번에 영역·창·스크롤",
+    "캡처 속 글자로 다시 찾기",
+    "주민·계좌번호 가림"
+   ],
+   "detect": {
+    "names": [
+     "깃털 캡처",
+     "FeatherCapture"
+    ],
+    "exe": "%LOCALAPPDATA%\\Programs\\FeatherCapture\\FeatherCapture.exe"
+   },
+   "versions": [
+    {
+     "version": "0.1.7",
+     "date": "2026-12-08",
+     "type": "exe",
+     "args": [
+      "/quiet"
+     ],
+     "size": 5396992,
+     "sha256": "083035882cd49a85307aa1dea5c84555e25bd3431fa12241128c5cfce45e376d",
+     "drive": "1hBWjeTYeu8F0zgDt-eWx-hqYybsBIOwC",
+     "notes": [
+      "저장할 때 파일 이름 끝에 (2)가 붙던 문제 고침",
+      "깃털파인더 연동 점검"
+     ]
+    },
+    {
+     "version": "0.1.5",
+     "date": "2026-12-08",
+     "type": "exe",
+     "args": [
+      "/quiet"
+     ],
+     "size": 5392896,
+     "sha256": "05f85b58b1efdaa99ce82bc55ddda85ee068ec432bc3a1b74b115edfe03304bc",
+     "drive": "1uRENvAbiFYV3wKigA1ISYwtCkQG5L1EO",
+     "notes": [
+      "깃털파인더에서 캡처 찾기 개선"
+     ]
+    },
+    {
+     "version": "0.1.4",
+     "date": "2026-12-07",
+     "type": "exe",
+     "args": [
+      "/quiet"
+     ],
+     "size": 5396992,
+     "sha256": "ffc1c2a3b62a8baefb7e67c28405b0b33be5d293a67653c2e4bc3308da51e149",
+     "drive": "1JNKVhB5BV5G9JIMkwsFciJmn80UZ6NgB",
+     "notes": [
+      "첫 시험판",
+      "영역·스크롤·단계 캡처, 그림 속 글자 검색"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "feather-explorer",
+   "name": "깃털 탐색기",
+   "icon": "🗂️",
+   "img": "icons/explorer.webp",
+   "desc": "탭으로 여러 폴더를 한 창에서",
+   "features": [
+    "익숙한 윈도 탐색기 배치 그대로",
+    "Space로 빠른 미리보기",
+    "작업을 취소해도 파일은 안전"
+   ],
+   "detect": {
+    "names": [
+     "깃털 탐색기",
+     "FeatherExplorer",
+     "Feather Explorer"
+    ],
+    "exe": "%LOCALAPPDATA%\\Programs\\FeatherExplorer\\FeatherExplorer.exe"
+   },
+   "versions": [
+    {
+     "version": "0.2.21",
+     "date": "2026-12-07",
+     "type": "exe",
+     "args": [
+      "/quiet"
+     ],
+     "size": 4439040,
+     "sha256": "787923198237b3059fb85702a8147a5eaef26757c067a44c12f4cfcca67ce31f",
+     "drive": "1ri-jTmUfH4eWDFl_nzUUH0zqPmmtoKAa",
+     "notes": [
+      "퀵메뉴에서 바로 압축·풀기"
+     ]
+    },
+    {
+     "version": "0.2.20",
+     "date": "2026-12-07",
+     "type": "exe",
+     "args": [
+      "/quiet"
+     ],
+     "size": 4439040,
+     "sha256": "272016bbce25bc1ffd8673c48a552a6bd671d6c1f5a9d7276342d39a1b634b93",
+     "drive": "1KWlF4cBjX6kdCUsOny4grOBCUL_ISIY0",
+     "notes": [
+      "윈도 탐색기와 같은 배치"
+     ]
+    },
+    {
+     "version": "0.2.16",
+     "date": "2026-12-07",
+     "type": "exe",
+     "args": [
+      "/quiet"
+     ],
+     "size": 4411904,
+     "sha256": "87a23b5307decfcd3a267f58b7e297408a5779f60e3df3bdb41183dff6bd8ee6",
+     "drive": "1hCtEraQfD6dmHbrrNaXMfh1fEOpQoyWh",
+     "notes": [
+      "빠른 미리보기",
+      "퀵메뉴",
+      "눌러서 되돌리기"
+     ]
+    },
+    {
+     "version": "0.2.13",
+     "date": "2026-12-07",
+     "type": "exe",
+     "args": [
+      "/quiet"
+     ],
+     "size": 4399616,
+     "sha256": "4741a5b19237b95e05af3be2d6aa72014660ece29f4413a0611ec361ea346183",
+     "drive": "16rkAsoHTXobifqPNoKli6IaQzte8wMq3"
+    },
+    {
+     "version": "0.2.11",
+     "date": "2026-12-07",
+     "type": "exe",
+     "args": [
+      "/quiet"
+     ],
+     "size": 4308480,
+     "sha256": "e6e6163f3b241bfd829819612436fdf486ae2266cc7c74a9a329498654bfdf90",
+     "drive": "1nl_trnB-89VBKBh408jETpz6ZKxJQF3n"
+    },
+    {
+     "version": "0.2.8",
+     "date": "2026-12-07",
+     "type": "exe",
+     "args": [
+      "/quiet"
+     ],
+     "size": 4286464,
+     "sha256": "37d681036e7a5dab8fa208a770bfaae196385b5ceeffe9af17a3b9cf2948f739",
+     "drive": "1aEJlzkaEZ5p-PiVW-IQfo4aEBQ2K_fZ-"
+    },
+    {
+     "version": "0.2.7",
+     "date": "2026-12-07",
+     "type": "exe",
+     "args": [
+      "/quiet"
+     ],
+     "size": 4264448,
+     "sha256": "c835f13dd79572a6852d3e23117588832cc63748a85700ab2cdae34f7761bfd4",
+     "drive": "1BWUYIgZPWbaSEduGfCH5i_qGf4SuArBd"
+    },
+    {
+     "version": "0.1.5",
+     "date": "2026-12-07",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 3072000,
+     "sha256": "b3bc4618ef6eb0d88130d258bc7be003f43c5759f0175a47445d26dbc1323468",
+     "drive": "11Dh-fir_toWNWxsdFhOA-D8go2wrG2w-"
+    }
+   ]
+  },
+  {
+   "id": "feather-find",
+   "name": "깃털파인더",
+   "icon": "🔍",
+   "img": "icons/find.webp",
+   "desc": "치는 대로 바로 찾는 PC 검색기",
+   "features": [
+    "파일 이름 검색 순식간에",
+    "문서·캡처 속 글자까지",
+    "클라우드 드라이브도 검색"
+   ],
+   "detect": {
+    "names": [
+     "깃털파인더",
+     "깃털 찾기",
+     "FeatherFind"
+    ],
+    "exe": "%LOCALAPPDATA%\\Programs\\FeatherFind\\FeatherFind.exe",
+    "regVersion": "HKCU\\Software\\FeatherFind|Version"
+   },
+   "versions": [
+    {
+     "version": "0.3.5",
+     "date": "2026-12-09",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 5615616,
+     "sha256": "fba6b6133d6184adf470866b8d87d5bd5f1d7c7b705a4cc93385d3683ea28f5e",
+     "drive": "1kZBo6DIc9Our6YW4j4Xk1z6soenbmOcM",
+     "notes": [
+      "'최근에 고친 문서'에 내가 고친 것·다른 사람이 고친 것을 각각 보일지 고름 (기본: 내 것만)",
+      "미리 보기 창에 마지막으로 저장한 사람 표시",
+      "설정 화면에 '검색으로 돌아가기' 단추"
+     ]
+    },
+    {
+     "version": "0.3.3",
+     "date": "2026-12-08",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 5582848,
+     "sha256": "7f25b0357f8ffe8bcdb91f5b91a175d1c686651701bb6fb630a878fc8813a064",
+     "drive": "1faxqb39erNenkd7G935P1pEfui4DS8YQ",
+     "notes": [
+      "작은 캡처도 그림 속 글자로 찾음, 형광펜은 맞은 글자만큼",
+      "OpenGL이 없는 PC에서도 창이 뜸"
+     ]
+    },
+    {
+     "version": "0.3.1",
+     "date": "2026-12-08",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 4730880,
+     "sha256": "0a3a2319dca05a458185f9b69be3bd9393436031f111780123cad4777ca4cea2",
+     "drive": "1zwCO9T31mOiV1CzTGTtymrXkuYlvsoff",
+     "notes": [
+      "깃털 캡처에서 읽은 글자 바로 검색",
+      "같은 파일의 내용 결과는 한 줄로 정리"
+     ]
+    },
+    {
+     "version": "0.3.0",
+     "date": "2026-12-08",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 4726784,
+     "sha256": "4a01d4562b5b7637ed46e0830d270dfeff99e5afb2cc946be822674050453c13",
+     "drive": "1dOeM_bFx7vcTfnazG0H51VPeMqasYxbP",
+     "notes": [
+      "검색 더 빠르게",
+      "미리 보기 창 추가"
+     ]
+    },
+    {
+     "version": "0.2.2",
+     "date": "2026-12-08",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 4677632,
+     "sha256": "43daa76c6fa9b5202b7865fce390f17f9bd3475268ccd6b3efa796d5d960a78b",
+     "drive": "1Ec6q0WMfvh9tm1TgHCrtH0W14HUyQz_G",
+     "notes": [
+      "그림 속 글자로 찾은 결과에 작은 그림을 띄우고 검색어 자리에 형광펜",
+      "마우스를 올리면 그림 전체와 깃털 캡처 정보(앱·창 제목·주소·찍은 때)"
+     ]
+    },
+    {
+     "version": "0.2.1",
+     "date": "2026-12-08",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 4448256,
+     "sha256": "9138894a99794d719cd298ba3f67322fc87c43907634fe8a7aee2a997805b52a",
+     "drive": "1eldd9ovtpx-3GBUPXkMznkzlWgsSIzAU",
+     "notes": [
+      "이름을 '깃털 찾기' → '깃털파인더'로 바꿈 (설정·색인은 그대로 이어짐)"
+     ]
+    },
+    {
+     "version": "0.2.0",
+     "date": "2026-12-08",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 4448256,
+     "sha256": "7108e25c727512dc8b23cd0fc0012d73f738b19e9a042fec975428c6e513423c",
+     "drive": "1WBeA4rpFRKQvflE4t6eAkeCkE4YWTX_P",
+     "notes": [
+      "캡처·사진·스캔 PDF 속 글자도 찾음 (윈도 내장 글자 판독)",
+      "고속 색인: 관리자 승인 한 번이면 수십만 개 파일도 몇 초 만에, 꺼 둔 동안 바뀐 것도 바로 반영",
+      "깃털 탐색기 검색 상자에서 PC 전체 검색 (깃털 탐색기 새 판과 함께)"
+     ]
+    },
+    {
+     "version": "0.1.1",
+     "date": "2026-12-07",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 4358144,
+     "sha256": "f773bd0ccd3fec019de1b3290dd85d1f1a85ca8e93b9b7b61791bab6593987d3",
+     "drive": "1y22mXFOFjx4MFAg7xorzKQFmLh83mS_4",
+     "notes": [
+      "설치 후 앱 및 기능·시작 메뉴의 한글 이름이 깨지던 문제 고침",
+      "설치 파일 크기 5.6MB → 4.4MB"
+     ]
+    },
+    {
+     "version": "0.1.0",
+     "date": "2026-12-07",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 5591552,
+     "sha256": "f75b88b622ff0e5dbf3ef447caf239f24266391b20193ca59535a60d4343e993",
+     "drive": "1TRtAqoRXH8NxFB4sMA_XKSXk-0ofTJEa",
+     "notes": [
+      "첫 시험판"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "feather-browser",
+   "name": "깃털 브라우저",
+   "icon": "🌐",
+   "img": "icons/browser.webp",
+   "desc": "가볍고 빠른 업무용 브라우저",
+   "features": [
+    "광고·추적 차단",
+    "우클릭 막힌 사이트도 복사",
+    "주소창 자동 완성"
+   ],
+   "detect": {
+    "names": [
+     "깃털 브라우저",
+     "FeatherBrowser",
+     "Feather Browser"
+    ],
+    "exe": "%LOCALAPPDATA%\\Programs\\FeatherBrowser\\FeatherBrowser.exe"
+   },
+   "versions": [
+    {
+     "version": "0.11.7",
+     "date": "2026-11-27",
+     "type": "exe",
+     "args": [
+      "--quiet"
+     ],
+     "size": 6960335,
+     "sha256": "a497ed392a4b32c2129e762d83493f71c503414703d6681a6877d3167c6f874f",
+     "drive": "1aBWE1h3ZjReBvw-DSFsyzGJHq1AmS1Dw"
+    },
+    {
+     "version": "0.11.6",
+     "date": "2026-11-27",
+     "type": "exe",
+     "args": [
+      "--quiet"
+     ],
+     "size": 6946991,
+     "sha256": "03f6ef3c3171d338f20cc76518538a14bd8b1c4119306c22700b5b3cd1e81c9d",
+     "drive": "1Y_ZlB4SeR1USBqGmC2jc5LGs9Um9GzM8"
+    },
+    {
+     "version": "0.11.5",
+     "date": "2026-11-25",
+     "type": "exe",
+     "args": [
+      "--quiet"
+     ],
+     "size": 6944172,
+     "sha256": "bf4fce59c2e0f3700d393d7b56489e059909493cf0a407198cf2ff23679ecf05",
+     "drive": "1noj_8H1knmqEJQqnaDJNLNQ4RfWKizwb"
+    },
+    {
+     "version": "0.11.4",
+     "date": "2026-11-25",
+     "type": "exe",
+     "args": [
+      "--quiet"
+     ],
+     "size": 6940207,
+     "sha256": "c8211b66bd69d3e4803283436dc0fdc8ee7539adb4666a572f4f983276b85677",
+     "drive": "1WpOrvxKFTYf0u4CqY45z0BAAtI47oTgI"
+    },
+    {
+     "version": "0.11.3",
+     "date": "2026-11-25",
+     "type": "exe",
+     "args": [
+      "--quiet"
+     ],
+     "size": 6932901,
+     "sha256": "eeb54cd43cba303419178537ea59fa87a5b0430387800dc32cb7be49c4bd6d12",
+     "drive": "1fRBMCbpt050IVDB5XB48W4fowu7XxW3a"
+    },
+    {
+     "version": "0.11.2",
+     "date": "2026-11-25",
+     "type": "exe",
+     "args": [
+      "--quiet"
+     ],
+     "size": 6931203,
+     "sha256": "607e85e53da56d93bf9e0c620dce12c1424156ab836d3ee73c19209afbe1eacd",
+     "drive": "1KdKU_UdZwsSYbBr6nvFX18h6R1yo3blp"
+    },
+    {
+     "version": "0.11.1",
+     "date": "2026-11-25",
+     "type": "exe",
+     "args": [
+      "--quiet"
+     ],
+     "size": 6931394,
+     "sha256": "5ba225d93f8d49706bea79c8dc6e20a56159c76853163c6585a8073641cd162b",
+     "drive": "1sVgBxQT3XxDl0eiobLjvjdHHtndo-2kz"
+    },
+    {
+     "version": "0.11.0",
+     "date": "2026-11-25",
+     "type": "exe",
+     "args": [
+      "--quiet"
+     ],
+     "size": 6927475,
+     "sha256": "dfe32596edb00562645b643e6b09e8304c11d9066920c504b65e50c5d6fe11b9",
+     "drive": "1VDgRFr3VUL1qrIEYRPhoVfpIFGCMTHRn"
+    },
+    {
+     "version": "0.10.5",
+     "date": "2026-11-25",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 6644736,
+     "sha256": "7e82f1af8eaae0e0efcc050b96452c9ea645277fc4d1acb6c316ce1dca91680f",
+     "drive": "14KhpNLNTVSqqB8m3tZio7Vz1w-ItbtbF"
+    },
+    {
+     "version": "0.10.4",
+     "date": "2026-11-25",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 6639616,
+     "sha256": "c74368aea16614ee942981a0353a8a248ae9b847b53a76db6910a9ad51963f19",
+     "drive": "1wt3Vm1L-esQjKpaSJiht7QGT98tcM_HF"
+    },
+    {
+     "version": "0.10.3",
+     "date": "2026-11-25",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 6639616,
+     "sha256": "eebf5384c3f60ec9f6d2d095d4c4cdc74134522b4bfa45192b4adaa2e829f4ac",
+     "drive": "1gY3q9qWXrVrKXIE4KC5zbGnc8mp-FGJx"
+    },
+    {
+     "version": "0.10.2",
+     "date": "2026-11-25",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 6638592,
+     "sha256": "df93a286781a4b0b2dd7d78a9208112d018f1ba8abc17817977e0974550de143",
+     "drive": "1iJ9XMy_m1NxOuL3-wXcQopNtuqCNHy92"
+    },
+    {
+     "version": "0.10.1",
+     "date": "2026-11-25",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 6633984,
+     "sha256": "1db0d1a6cc9ee2d9910f67a0e95ace6a24fbff8ab84a11bd0fb53c6c8993c512",
+     "drive": "12VJcZ8FhkxUB_WTHKGpzFG4e-W-2Vvx8"
+    },
+    {
+     "version": "0.10.0",
+     "date": "2026-11-25",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 6587392,
+     "sha256": "4843d9603d787396ca570854c97d451aaf68805fb05c41e82b58dad856a62784",
+     "drive": "1ZF3SPmtoQMcLjvk6BRZvfZ8QOkuFvubY"
+    }
+   ]
+  },
+  {
+   "id": "feather-player",
+   "name": "깃털 플레이어",
+   "icon": "🎬",
+   "img": "icons/player.webp",
+   "desc": "광고 없는 가벼운 동영상 플레이어",
+   "features": [
+    "광고 없이 바로 재생",
+    "작은 용량·빠른 실행",
+    "밝은·어두운 화면 선택"
+   ],
+   "detect": {
+    "names": [
+     "깃털 플레이어",
+     "FeatherPlayer",
+     "Feather Player"
+    ],
+    "exe": "%LOCALAPPDATA%\\Programs\\FeatherPlayer\\FeatherPlayer.exe",
+    "regVersion": "HKCU\\Software\\FeatherPlayer|Version"
+   },
+   "versions": [
+    {
+     "version": "0.4.0",
+     "date": "2026-11-23",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 3419136,
+     "sha256": "2c7652e31647ee47534c63f83b912720b9cbbdba8ffb7d05f13d2b773cf8b28d",
+     "drive": "1FaZfx1bp2U_yNZG6lgcbly6YdjmiAvLH"
+    }
+   ]
+  },
+  {
+   "id": "feather-view",
+   "name": "깃털뷰",
+   "icon": "🖼️",
+   "img": "icons/view.webp",
+   "desc": "빠르게 넘어가는 이미지 뷰어",
+   "features": [
+    "다음 사진으로 바로 넘김",
+    "원본 화질 그대로",
+    "익숙한 단축키"
+   ],
+   "detect": {
+    "names": [
+     "깃털뷰",
+     "FeatherView",
+     "Feather View"
+    ],
+    "exe": "%LOCALAPPDATA%\\Programs\\FeatherView\\FeatherView.exe"
+   },
+   "versions": [
+    {
+     "version": "0.6.0",
+     "date": "2026-12-07",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 9566208,
+     "sha256": "9b70070de0a436e9f3f0aad6ae0d10c252bb5aa66fceca554321051b1d778ed4",
+     "drive": "1Zd0hor6Qe4-gKuYOdYBokZqwJPp02VYW"
+    }
+   ]
+  },
+  {
+   "id": "photo-resizer",
+   "name": "사진 크기 조절기",
+   "icon": "📷",
+   "img": "icons/photo-resizer.webp",
+   "desc": "사진 크기·용량을 간단히 줄이는 도구",
+   "features": [
+    "원하는 크기로 간단히 줄이기",
+    "메일·문서 첨부 전 용량 정리"
+   ],
+   "detect": {
+    "names": [
+     "사진 크기 조절기",
+     "PhotoResizer",
+     "Photo Resizer"
+    ],
+    "exe": "%LOCALAPPDATA%\\Programs\\PhotoResizer\\PhotoResizer.exe"
+   },
+   "versions": [
+    {
+     "version": "1.2.0",
+     "date": "2026-11-23",
+     "type": "nsis",
+     "args": [
+      "/S"
+     ],
+     "size": 106579596,
+     "sha256": "fa0b90539089049bad42bd24110ea02d2abfdf34b6cbd2ea798bd65cc54bad61",
+     "drive": "1khIpfZnYYw5nfggSRJm0IPL_X_2js8EA"
+    },
+    {
+     "version": "1.1.0",
+     "date": "2026-11-23",
+     "type": "nsis",
+     "args": [
+      "/S"
+     ],
+     "size": 106585588,
+     "sha256": "f5c3a37994d413ce4f3f05e117bdc284f82347508cc9da905070322550eafe0c",
+     "drive": "1I2bVvhhFfUtQu0z4DRbri0ms5tbtq1m7"
+    },
+    {
+     "version": "1.0.0",
+     "date": "2026-11-23",
+     "type": "nsis",
+     "args": [
+      "/S"
+     ],
+     "size": 106587723,
+     "sha256": "52e8ce3c402ff9e4034081964a87451603f7dc85ffb1daf5226535d816c97a83",
+     "drive": "1aQZ65XiHILKsEqYlhPlV-FjzQU5cuguC"
+    }
+   ]
+  }
+ ]
 }

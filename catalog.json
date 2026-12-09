@@ -911,6 +911,23 @@
    },
    "versions": [
     {
+     "version": "0.1.9",
+     "date": "2026-12-09",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 1941504,
+     "sha256": "fd614045864b5176439ccd5b90c0eb38a6a35cb75e4fc8c790f4b934722d8a4e",
+     "drive": "1oFj5CVkQDOvogm5dU_IDZMVhLTleG6Vk",
+     "notes": [
+      "새 아이콘(빗자루 든 깃털이)",
+      "상주·자동 실행 등 안내 문구를 쉬운 말로 다듬음",
+      "홈 숫자와 메뉴 숫자를 맞춤"
+     ]
+    },
+    {
      "version": "0.1.5",
      "date": "2026-12-09",
      "type": "msi",
@@ -923,7 +940,7 @@
      "drive": "1-hdUJ-U5tKcY3Pi6LESYQYp-p8u4pNmK",
      "notes": [
       "첫 시험판",
-      "청소·프로그램 삭제·시작프로그램·떠 있는 프로그램 정리",
+      "청소·프로그램 삭제·시작프로그램·상주 프로그램 정리",
       "큰 파일·중복 파일 찾기, 은행 사이트 샌드박스"
      ]
     }

@@ -360,6 +360,22 @@
      ]
     },
     {
+     "version": "0.4.4",
+     "date": "2026-12-09",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 62963712,
+     "sha256": "9850bb3da990feed47234db192c209bf9edc947d40b24bee62a89fe2a16ddb0a",
+     "drive": "1hzMGp35ezsDFqKGZiE_l0B8960ZAmhAx",
+     "notes": [
+      "스킨 고르기: 정돈(새 기본)·칸·처음 모양 — 설정 › 화면",
+      "투명도: ⋯ 메뉴에서 끌면 바로 바뀜 (0~80%)"
+     ]
+    },
+    {
      "version": "0.4.1",
      "date": "2026-12-09",
      "type": "msi",

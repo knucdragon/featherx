@@ -893,6 +893,43 @@
    ]
   },
   {
+   "id": "feather-cleaner",
+   "name": "깃털클리너",
+   "icon": "🧹",
+   "img": "icons/clean.webp",
+   "desc": "광고 없이 가볍게 하는 PC 정리",
+   "features": [
+    "임시 파일·캐시 한 번에 청소",
+    "지워도 되는 프로그램·시작프로그램 정리",
+    "은행 보안 프로그램은 샌드박스에서"
+   ],
+   "detect": {
+    "names": [
+     "깃털클리너"
+    ],
+    "exe": "%LOCALAPPDATA%\\Programs\\FeatherClean\\FeatherClean.exe"
+   },
+   "versions": [
+    {
+     "version": "0.1.5",
+     "date": "2026-12-09",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 1880064,
+     "sha256": "a44a7f778f9eb5d72d4d268cb0944df714d3bfdd57b83baeff87970b93b237c5",
+     "drive": "1-hdUJ-U5tKcY3Pi6LESYQYp-p8u4pNmK",
+     "notes": [
+      "첫 시험판",
+      "청소·프로그램 삭제·시작프로그램·떠 있는 프로그램 정리",
+      "큰 파일·중복 파일 찾기, 은행 사이트 샌드박스"
+     ]
+    }
+   ]
+  },
+  {
    "id": "feather-browser",
    "name": "깃털 브라우저",
    "icon": "🌐",

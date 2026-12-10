@@ -656,6 +656,20 @@
    },
    "versions": [
     {
+     "version": "0.2.27",
+     "date": "2026-12-10",
+     "type": "exe",
+     "args": [
+      "/quiet"
+     ],
+     "size": 4556288,
+     "sha256": "4d6e39532c296155066f30b46e2d3bce25cd4f69937561403fd1a3b633cb0caa",
+     "drive": "1iuI_Yc4uFRok8WBYNn0tcHl1ygMaAkkB",
+     "notes": [
+      "기본 탐색기로 쓰기 (폴더 열기까지)"
+     ]
+    },
+    {
      "version": "0.2.26",
      "date": "2026-12-10",
      "type": "exe",

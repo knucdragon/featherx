@@ -11,6 +11,23 @@
    "desc": "깃털x PC 프로그램 설치·업데이트·새 버전 알림",
    "versions": [
     {
+     "version": "0.4.0",
+     "date": "2026-12-10",
+     "type": "nsis",
+     "args": [
+      "/P",
+      "/R"
+     ],
+     "size": 3135107,
+     "sha256": "bc7d8186af8f7f3c70b8454a71ceeb55e3f122ce25948f9ccc0dd683a0013833",
+     "drive": "1oQHZd-7BF_vQiQIT-hvM7Rpu46TBSDay",
+     "notes": [
+      "창을 열면 목록이 바로 뜸",
+      "알림 영역에 있을 때 메모리를 거의 안 씀",
+      "나눔고딕으로 작은 글씨도 또렷하게"
+     ]
+    },
+    {
      "version": "0.3.1",
      "date": "2026-12-08",
      "type": "nsis",

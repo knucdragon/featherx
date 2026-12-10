@@ -854,6 +854,21 @@
    },
    "versions": [
     {
+     "version": "0.3.8",
+     "date": "2026-12-10",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 5656576,
+     "sha256": "7539b68e89f4b2485acd416882b17a038ce4d9e7e2a786dba84c329e9883ae63",
+     "drive": "1TiV5OKbhgJCBc2AhGm4-87bc7hkDmemt",
+     "notes": [
+      "정렬 단추에서 '폴더·파일 섞어서 / 폴더 먼저 / 파일 먼저' 고르기 — 최근 수정순에서도 파일을 앞에 둘 수 있음, 다음에 켜도 기억함"
+     ]
+    },
+    {
      "version": "0.3.7",
      "date": "2026-12-10",
      "type": "msi",

@@ -624,6 +624,21 @@
    },
    "versions": [
     {
+     "version": "0.2.26",
+     "date": "2026-12-10",
+     "type": "exe",
+     "args": [
+      "/quiet"
+     ],
+     "size": 4551168,
+     "sha256": "77f4be8fde558c6b464e16799fce98efb3493332dbfc8535b25855ce09f08d54",
+     "drive": "13oGEGXrHwuvFJeZR4O84d5HQws-3m_Hs",
+     "notes": [
+      "설정 창에서 Win+E로 열기 켬",
+      "새 깃털이 아이콘"
+     ]
+    },
+    {
      "version": "0.2.21",
      "date": "2026-12-07",
      "type": "exe",

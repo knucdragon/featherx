@@ -688,6 +688,20 @@
    },
    "versions": [
     {
+     "version": "0.2.29",
+     "date": "2026-12-10",
+     "type": "exe",
+     "args": [
+      "/quiet"
+     ],
+     "size": 4556288,
+     "sha256": "5193536fa8cc9bab8dd1106c76feb4e92f8cc437c081a49f6b5b420525ca37bd",
+     "drive": "1zSNSxu4ZHsOqJ5_u65bwB8sLh1VbnXN8",
+     "notes": [
+      "정렬할 때 폴더 먼저·파일 먼저·섞어서 고르기"
+     ]
+    },
+    {
      "version": "0.2.27",
      "date": "2026-12-10",
      "type": "exe",

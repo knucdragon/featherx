@@ -899,9 +899,9 @@
    "img": "icons/clean.webp",
    "desc": "광고 없이 가볍게 하는 PC 정리",
    "features": [
-    "임시 파일·캐시 한 번에 청소",
-    "지워도 되는 프로그램·시작프로그램 정리",
-    "은행 보안 프로그램 한 번에 지우기·샌드박스"
+    "임시 파일·캐시 청소와 예약 정리",
+    "프로그램 삭제·업데이트, 시작프로그램·오른쪽 클릭 메뉴 정리",
+    "은행 보안 프로그램 한 번에 지우기, 쿠키·확장 프로그램 정리"
    ],
    "detect": {
     "names": [
@@ -910,6 +910,23 @@
     "exe": "%LOCALAPPDATA%\\Programs\\FeatherClean\\FeatherClean.exe"
    },
    "versions": [
+    {
+     "version": "0.1.14",
+     "date": "2026-12-10",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 1990656,
+     "sha256": "df62764f588542781b61f19830db3d2f6bb07bb1aaa00eb604d3701597d10ed6",
+     "drive": "1lFW6q3BPNRh-bjPVGd4MGomO7m0UhhCu",
+     "notes": [
+      "프로그램 업데이트 한 번에·예약 정리 추가",
+      "쿠키 정리(로그인 유지 사이트만 남김)·확장 프로그램 점검",
+      "오른쪽 클릭 메뉴 정리"
+     ]
+    },
     {
      "version": "0.1.12",
      "date": "2026-12-10",

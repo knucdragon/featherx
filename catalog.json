@@ -562,9 +562,9 @@
    "img": "icons/capture.webp",
    "desc": "찍는 즉시 저장되는 화면 캡처",
    "features": [
-    "PrtScn 한 번에 영역·창·스크롤",
-    "캡처 속 글자로 다시 찾기",
-    "주민·계좌번호 가림"
+    "실행·PrtScn 한 번에 바로 캡처",
+    "캡처 목록에서 골라 바로 편집",
+    "캡처 속 글자 검색·개인정보 가림"
    ],
    "detect": {
     "names": [
@@ -574,6 +574,21 @@
     "exe": "%LOCALAPPDATA%\\Programs\\FeatherCapture\\FeatherCapture.exe"
    },
    "versions": [
+    {
+     "version": "0.1.8",
+     "date": "2026-12-10",
+     "type": "exe",
+     "args": [
+      "/quiet"
+     ],
+     "size": 5413376,
+     "sha256": "fdf2d8506879ca5b8f9c40780a387128eb79b520a0d80cdd2869cfe8142e5b31",
+     "drive": "1PcfXx6Os1UZsD8U0lwE5esA9hm68kj9D",
+     "notes": [
+      "실행하면 바로 영역 지정",
+      "편집 창 오른쪽에 캡처 목록 — 골라서 바로 편집, 왼쪽에 편집 도구"
+     ]
+    },
     {
      "version": "0.1.7",
      "date": "2026-12-08",

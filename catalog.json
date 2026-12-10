@@ -840,6 +840,23 @@
    },
    "versions": [
     {
+     "version": "0.3.7",
+     "date": "2026-12-10",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 5648384,
+     "sha256": "98bf6ecdb9e1b02e9a5f5dfb16cdf196f95a658fd7062cb8fe31469646969295",
+     "drive": "1JHu3wKWfKGox3OxvzfTVQdS6JEnulOUJ",
+     "notes": [
+      "'조건' 창 — 종류·확장자·크기(직접 최소~최대)·수정한 날짜(시작일~종료일, 달력)로 좁히기",
+      "조건만 걸어도 맞는 파일 모두 보기, 걸어 둔 조건은 칩으로 — 누르면 풂",
+      "검색창에 바로: size:>10mb · date:지난달 · ext:pdf · -ext:tmp"
+     ]
+    },
+    {
      "version": "0.3.6",
      "date": "2026-12-10",
      "type": "msi",

@@ -901,7 +901,7 @@
    "features": [
     "임시 파일·캐시 한 번에 청소",
     "지워도 되는 프로그램·시작프로그램 정리",
-    "은행 보안 프로그램은 샌드박스에서"
+    "은행 보안 프로그램 한 번에 지우기·샌드박스"
    ],
    "detect": {
     "names": [
@@ -910,6 +910,23 @@
     "exe": "%LOCALAPPDATA%\\Programs\\FeatherClean\\FeatherClean.exe"
    },
    "versions": [
+    {
+     "version": "0.1.12",
+     "date": "2026-12-10",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 1953792,
+     "sha256": "f71844e876277b38e6efbc5d7cab9ad3d8627a4229be543bcca8e92be0f174ce",
+     "drive": "1ZHlqDJoAd_SITa-Vz6vC6kSTXSVPom4d",
+     "notes": [
+      "홈 화면 '확인 중'이 끝나지 않던 문제 고침",
+      "은행 보안 프로그램 한 번에 지우기(남은 인증서·폴더까지)",
+      "키보드·인터넷 문제 고치기"
+     ]
+    },
     {
      "version": "0.1.9",
      "date": "2026-12-09",

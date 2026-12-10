@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "programs": [
   {
    "id": "feather-launcher",
@@ -761,6 +761,21 @@
     "regVersion": "HKCU\\Software\\FeatherFind|Version"
    },
    "versions": [
+    {
+     "version": "0.3.6",
+     "date": "2026-12-10",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 5619712,
+     "sha256": "24af21eecf3ea2ab18484474e45e51cdd540bc78e8ee8830074c670f7b723987",
+     "drive": "1q4BbA_wbdujASCGDPcQmS3yzs0a2NyPv",
+     "notes": [
+      "목록(최근에 고친 문서·검색 결과)의 파일을 끌어서 클로드·탐색기·메일 등에 바로 놓기 (복사로만, 원본은 그대로)"
+     ]
+    },
     {
      "version": "0.3.5",
      "date": "2026-12-09",

@@ -557,10 +557,10 @@
   },
   {
    "id": "feather-capture",
-   "name": "깃털 캡처",
+   "name": "깃털찰칵",
    "icon": "📸",
    "img": "icons/capture.webp",
-   "desc": "찍는 즉시 저장되는 화면 캡처",
+   "desc": "찰칵 찍으면 바로 저장되는 화면 캡처",
    "features": [
     "실행·PrtScn 한 번에 바로 캡처",
     "말풍선·돋보기·워터마크 — 다시 켜도 고쳐 씀",
@@ -568,12 +568,28 @@
    ],
    "detect": {
     "names": [
+     "깃털찰칵",
      "깃털 캡처",
      "FeatherCapture"
     ],
     "exe": "%LOCALAPPDATA%\\Programs\\FeatherCapture\\FeatherCapture.exe"
    },
    "versions": [
+    {
+     "version": "0.1.11",
+     "date": "2026-12-10",
+     "type": "exe",
+     "args": [
+      "/quiet"
+     ],
+     "size": 5446144,
+     "sha256": "c0dc20721e3386a76c0859f152d3cbeb207159613070499fe0acdde89fc8af0a",
+     "drive": "1YmVo4yrgK6cZ800Hu6O_4h4I4YmWLIb6",
+     "notes": [
+      "이름이 '깃털찰칵'으로 바뀜 (빵모자 쓴 깃털이 아이콘)",
+      "캡처 영역을 고른 뒤 맨 앞 '편집 창에서 고치기'로 바로 편집 창"
+     ]
+    },
     {
      "version": "0.1.10",
      "date": "2026-12-10",

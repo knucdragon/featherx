@@ -563,7 +563,7 @@
    "desc": "찍는 즉시 저장되는 화면 캡처",
    "features": [
     "실행·PrtScn 한 번에 바로 캡처",
-    "캡처 목록에서 골라 바로 편집",
+    "말풍선·돋보기·워터마크 — 다시 켜도 고쳐 씀",
     "캡처 속 글자 검색·개인정보 가림"
    ],
    "detect": {
@@ -574,6 +574,22 @@
     "exe": "%LOCALAPPDATA%\\Programs\\FeatherCapture\\FeatherCapture.exe"
    },
    "versions": [
+    {
+     "version": "0.1.10",
+     "date": "2026-12-10",
+     "type": "exe",
+     "args": [
+      "/quiet"
+     ],
+     "size": 5454336,
+     "sha256": "46608b1641811ca2ea1e12fced789cbc1f6319c93e8df3e658497e20ed42436d",
+     "drive": "1yKkqIVI-BiV56z-GBXTC2SfjzA5NEOMh",
+     "notes": [
+      "말풍선·돋보기·스포트라이트·워터마크·스타일 즐겨찾기",
+      "그린 도형은 다시 켜도 고칠 수 있음, 같은 자리 다시 찍기",
+      "한글 그림 너비 맞춤, 목록에서 여러 장 PDF·한글·PPT로 묶기"
+     ]
+    },
     {
      "version": "0.1.8",
      "date": "2026-12-10",

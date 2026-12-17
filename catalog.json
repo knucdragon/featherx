@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-17",
  "programs": [
   {
    "id": "feather-launcher",
@@ -575,6 +575,22 @@
     "exe": "%LOCALAPPDATA%\\Programs\\FeatherCapture\\FeatherCapture.exe"
    },
    "versions": [
+    {
+     "version": "0.1.12",
+     "date": "2026-12-17",
+     "type": "exe",
+     "args": [
+      "/quiet"
+     ],
+     "size": 5454336,
+     "sha256": "3dc40e34588b2da95dc03a3baf8b0c7603c2a73e2a4bcfc8f7229dfb4a83ced6",
+     "drive": "1uhARvQWznSoxKiya9gDet4heESvvPMPt",
+     "notes": [
+      "처음 켤 때 '깃털찰칵 시작하기' — PrtScn·단축키·캡처 뒤 동작을 고름",
+      "설정에 '기본 동작' 추가 — 실행하면·영역을 고르면·캡처하면 할 일",
+      "편집 창·도구 막대의 ⚙ 단추로 설정을 쉽게 찾음"
+     ]
+    },
     {
      "version": "0.1.11",
      "date": "2026-12-10",

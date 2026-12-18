@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "programs": [
   {
    "id": "feather-launcher",
@@ -269,6 +269,18 @@
     "regVersion": "HKCU\\Software\\FeatherPDF\\Install|Version"
    },
    "versions": [
+    {
+     "version": "0.4.5",
+     "date": "2026-12-18",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 29758976,
+     "sha256": "f8bcfccb5f20734cfe95202af14ef0d77cc31706584a2023e93ce07f078e7ca3",
+     "drive": "10Trs_DGtt2-VLHj5oFH8sji1MWjg-rSE"
+    },
     {
      "version": "0.4.4",
      "date": "2026-12-08",

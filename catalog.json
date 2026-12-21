@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-18",
+ "updated": "2026-12-21",
  "programs": [
   {
    "id": "feather-launcher",
@@ -1381,6 +1381,18 @@
     "regVersion": "HKCU\\Software\\FeatherPlayer|Version"
    },
    "versions": [
+    {
+     "version": "0.5.0",
+     "date": "2026-12-21",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 3480064,
+     "sha256": "e14aa607152c2d0c9f3bceee8559c73d8a01e5eb10534012c1479dc3e058ca90",
+     "drive": "1C9jUxpswPHAx8oGDfOm182YF3Pefr_g8"
+    },
     {
      "version": "0.4.0",
      "date": "2026-11-23",

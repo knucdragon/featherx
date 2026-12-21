@@ -1383,7 +1383,7 @@
    "desc": "광고 없는 가벼운 동영상 플레이어",
    "features": [
     "광고 없이 바로 재생",
-    "작은 용량·빠른 실행",
+    "코덱에 맞춘 빠른 스킵",
     "밝은·어두운 화면 선택"
    ],
    "detect": {
@@ -1397,6 +1397,23 @@
    },
    "versions": [
     {
+     "version": "0.6.0",
+     "date": "2026-12-21",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 3533312,
+     "sha256": "0ecce39fff17264d51237ac4debb0106577682bf21ca8c9690a5c1343c83deca",
+     "drive": "15lGly8kgZC-Imf9cpWqh_DLo53VSyNMi",
+     "notes": [
+      "TS 녹화 파일을 MP4로 바꿔 스킵을 빠르게 (화질 그대로)",
+      "재생 정보(Tab)에 코덱·키프레임 표시",
+      "스킵이 느린 파일은 키프레임으로 바로 이동"
+     ]
+    },
+    {
      "version": "0.5.0",
      "date": "2026-12-21",
      "type": "msi",
@@ -1406,7 +1423,11 @@
      ],
      "size": 3480064,
      "sha256": "e14aa607152c2d0c9f3bceee8559c73d8a01e5eb10534012c1479dc3e058ca90",
-     "drive": "1C9jUxpswPHAx8oGDfOm182YF3Pefr_g8"
+     "drive": "1C9jUxpswPHAx8oGDfOm182YF3Pefr_g8",
+     "notes": [
+      "재생 정보(Tab)에 코덱·키프레임 표시",
+      "스킵이 느린 파일은 키프레임으로 바로 이동"
+     ]
     },
     {
      "version": "0.4.0",

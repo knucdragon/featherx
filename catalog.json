@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-21",
+ "updated": "2026-12-28",
  "programs": [
   {
    "id": "feather-launcher",
@@ -912,6 +912,23 @@
     "regVersion": "HKCU\\Software\\FeatherFind|Version"
    },
    "versions": [
+    {
+     "version": "0.4.0",
+     "date": "2026-12-28",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 6279168,
+     "sha256": "1f0897eb50d17094e4e105b8cac5ccc804b55595fec365bcb9888b8b6b05dad1",
+     "drive": "1JxmzYFJDeRxYvjZlLjZ04V4PwauHXbMP",
+     "notes": [
+      "AI 질문으로 찾기(시험 기능) — 검색창 옆 'AI 질문'(Alt+A)에 '작년 가을 투자심의 발표자료'처럼 묻듯이 씀",
+      "날짜·종류는 바로 알아듣고, ChatGPT로 로그인하면 비슷한 말·줄임말까지 찾음 — API 키 없이 각자 ChatGPT 플랜 사용량에서",
+      "ChatGPT에는 질문 글만 보내고 문서 내용은 PC 밖으로 보내지 않음"
+     ]
+    },
     {
      "version": "0.3.8",
      "date": "2026-12-10",

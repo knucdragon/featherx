@@ -913,6 +913,23 @@
    },
    "versions": [
     {
+     "version": "0.5.0",
+     "date": "2026-12-29",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 6316032,
+     "sha256": "c7108b3dd82beba1710761ec0b3558845c284e3843ea865c4b43e265f992706c",
+     "drive": "13br9qDZqFaoIcRBOLDCeIITKNJ7yxMrW",
+     "notes": [
+      "자연어 검색 — 검색창 옆 '자연어 검색' 스위치(Alt+A)를 켜면 검색창 테두리가 영남대 UI 색 빛으로 감싸임",
+      "말로 쓰고 Enter → 관련된 공문·보고자료를 찾아 문서마다 '관련도 00.0%'를 붙이고 관련도 순으로 보임",
+      "관련도는 PC 안에서 계산, 설정의 2단계를 켜면 ChatGPT가 위쪽 20개를 직접 읽고 함께 매김"
+     ]
+    },
+    {
      "version": "0.4.1",
      "date": "2026-12-29",
      "type": "msi",

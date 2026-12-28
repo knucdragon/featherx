@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "programs": [
   {
    "id": "feather-launcher",
@@ -912,6 +912,22 @@
     "regVersion": "HKCU\\Software\\FeatherFind|Version"
    },
    "versions": [
+    {
+     "version": "0.4.1",
+     "date": "2026-12-29",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 6291456,
+     "sha256": "07a0d5f98ef0137dfdf53955523521bfa6e6a906065feae22fb147cc6b937c3e",
+     "drive": "1CThzwT8wVxrJQJayGacBL4yXouOzSxqt",
+     "notes": [
+      "AI 2단계(설정에서 켤 때만) — 찾은 위쪽 후보의 이름·본문 일부를 ChatGPT가 읽고 질문에 가장 맞는 파일을 골라 맨 위에 'AI 추천'으로",
+      "고른 까닭을 미리 보기 창에 보임 · 켤 때 밖으로 나가는 내용을 한 번 더 확인함 (기본은 끔)"
+     ]
+    },
     {
      "version": "0.4.0",
      "date": "2026-12-28",

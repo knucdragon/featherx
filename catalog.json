@@ -913,6 +913,22 @@
    },
    "versions": [
     {
+     "version": "0.5.3",
+     "date": "2026-12-29",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 6344704,
+     "sha256": "78fb73f0bfeba9c05d7968d6bb29709df11b29f3b4c5b9fa13fe11b7f8b6f375",
+     "drive": "1yYM9dNd9s-C_naLkRRMSm8k9zPTG8WhD",
+     "notes": [
+      "검색창에 '멈춤' 단추 — 오래 걸리는 검색을 멈추고 찾은 데까지만 봄 (Esc도 같음)",
+      "PC 파일이 계속 바뀔 때 검색이 끝나지 않고 결과가 들썩이던 문제 고침 · 자연어 검색 진행 표시(3/12)"
+     ]
+    },
+    {
      "version": "0.5.2",
      "date": "2026-12-29",
      "type": "msi",

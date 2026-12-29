@@ -913,6 +913,22 @@
    },
    "versions": [
     {
+     "version": "0.5.2",
+     "date": "2026-12-29",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 6336512,
+     "sha256": "ff475cc49fa9b1b81fbea437dcaeabbfac170247c9bb73825b867322b762337f",
+     "drive": "1SSi5yyppXl7iqKJFEFo80W4uve2048XV",
+     "notes": [
+      "설정 › 검색할 위치에서 클라우드 드라이브(네이버웍스 W: 등) 결과를 고름 — 동기화된 것은 숨기기·모두 숨기기·모두 보이기",
+      "네이버웍스 1:1 동기화 폴더가 결과에 두 번 나오지 않음 · 한글 경로에서 검색이 멈출 수 있던 문제 고침"
+     ]
+    },
+    {
      "version": "0.5.1",
      "date": "2026-12-29",
      "type": "msi",

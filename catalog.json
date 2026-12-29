@@ -913,6 +913,22 @@
    },
    "versions": [
     {
+     "version": "0.5.1",
+     "date": "2026-12-29",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 6336512,
+     "sha256": "2a5c4f88eab0851b24913d18559b1379027edcb63c36be59beb03ad7d8062147",
+     "drive": "1g2zRyXXjb2eQ8SFWabk9N5tBTxTFm7ox",
+     "notes": [
+      "자연어 검색에서 회사·기관 이름 표기가 달라도 찾음 — YU네트웍스·와이유네트워크·yu네트웍처럼",
+      "영문 약자↔한글 읽기, 외래어 표기 차이, 파일 이름 오타까지 비슷한 글자로 찾음"
+     ]
+    },
+    {
      "version": "0.5.0",
      "date": "2026-12-29",
      "type": "msi",

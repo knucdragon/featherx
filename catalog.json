@@ -913,6 +913,22 @@
    },
    "versions": [
     {
+     "version": "0.5.5",
+     "date": "2026-12-30",
+     "type": "msi",
+     "args": [
+      "/passive",
+      "/norestart"
+     ],
+     "size": 6402048,
+     "sha256": "be0ead039ebb3e248efd3819eb05c69053e11ac149b766cf751dec8462e5c565",
+     "drive": "1A1KOM160ZZaU01QS_AD81c5X_UThbSnB",
+     "notes": [
+      "큰 문서도 크기 제한 없이 읽음 (아주 큰 문서는 맨 나중에) · 작은 문서 건너뛰기는 설정에서 고름",
+      "프로그램 파일(로그·설정·코드)은 기본으로 이름만 찾아 문서 검색 결과가 깨끗해짐"
+     ]
+    },
+    {
      "version": "0.5.4",
      "date": "2026-12-30",
      "type": "msi",
